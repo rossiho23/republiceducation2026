@@ -71,6 +71,21 @@ export interface QuestionItem {
   isCustom?: boolean;
 }
 
+/** 官方題庫遠端同步狀態 */
+export type QuestionSyncStatus = 'idle' | 'syncing' | 'synced' | 'fallback';
+
+/**
+ * GitHub 靜態官方題庫檔結構 (對應 public/questions.json)
+ */
+export interface OfficialQuestionBank {
+  /** 官方題庫版本號（更新題庫時遞增，例如 '2026.12.12.1'，觸發全體玩家自動刷新快取） */
+  version: string;
+  /** 最後更新時間 (ISO 8601 字串) */
+  updatedAt: string;
+  /** 官方題庫題目清單 */
+  questions: QuestionItem[];
+}
+
 /** 8-bit 懷舊旋律音符資料模型 */
 export interface AudioNote {
   freq: number;

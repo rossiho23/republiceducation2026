@@ -6,36 +6,165 @@
 
 import { defineStore } from 'pinia';
 import { ref, computed } from 'vue';
-import { QuestionItem, StageGrade, SubjectType } from '../types/quiz';
+import {
+  QuestionItem,
+  StageGrade,
+  SubjectType,
+  OfficialQuestionBank,
+  QuestionSyncStatus
+} from '../types/quiz';
 import { DEFAULT_QUESTIONS } from '../data/defaultQuestions';
+import { hydrateQuestionItem } from '../utils/questionAssetResolver';
 
 const STORAGE_KEY = 'REPUBLIC_QUIZ_CUSTOM_QUESTIONS_V1';
+const OFFICIAL_VERSION_KEY = 'REPUBLIC_QUIZ_OFFICIAL_VERSION';
+
+/**
+ * 從 LocalStorage 讀取已記錄之官方題庫版本號
+ * @returns {string} 已儲存之版本號，若無則回傳空字串
+ */
+function readSavedOfficialVersion(): string {
+  if (typeof localStorage === 'undefined') return '';
+  return localStorage.getItem(OFFICIAL_VERSION_KEY) || '';
+}
+
+/**
+ * 將已同步的官方題庫版本號寫入 LocalStorage
+ * @param {string} version 官方題庫版本號
+ * @returns {void}
+ */
+function saveOfficialVersion(version: string): void {
+  if (typeof localStorage === 'undefined') return;
+  try {
+    localStorage.setItem(OFFICIAL_VERSION_KEY, version);
+  } catch (e) {
+    console.error('寫入官方題庫版本號失敗:', e);
+  }
+}
 
 export const useQuestionStore = defineStore('questionStore', () => {
   /** 題庫集合 */
   const questions = ref<QuestionItem[]>([]);
   /** 已出過題目 ID 集合 (防止一局遊戲中重複出題) */
   const usedQuestionIds = ref<Set<string>>(new Set());
+  /** 當前生效之官方題庫版本號 */
+  const officialBankVersion = ref<string>(readSavedOfficialVersion() || 'offline-builtin');
+  /** 官方題庫最後更新時間 */
+  const officialBankUpdatedAt = ref<string>('');
+  /** 遠端靜態題庫同步狀態 */
+  const syncStatus = ref<QuestionSyncStatus>('idle');
+  /** 最近一次自遠端成功載入的官方題目快取 */
+  const latestOfficialQuestions = ref<QuestionItem[]>([]);
 
   /**
-   * 初始化題庫資料，從 LocalStorage 讀取，若無則載入預設題庫
+   * 讀取本機快取並非同步檢查遠端 `public/questions.json` 版本更新
+   * @returns {void}
    */
   function initQuestions(): void {
+    let loadedFromLocal = false;
     try {
-      const stored = localStorage.getItem(STORAGE_KEY);
-      if (stored) {
-        const parsed = JSON.parse(stored);
-        if (Array.isArray(parsed) && parsed.length > 0) {
-          questions.value = parsed;
-          return;
+      if (typeof localStorage !== 'undefined') {
+        const stored = localStorage.getItem(STORAGE_KEY);
+        if (stored) {
+          const parsed = JSON.parse(stored);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            questions.value = parsed;
+            loadedFromLocal = true;
+          }
         }
       }
     } catch (e) {
       console.warn('讀取本地題庫失敗，恢復預設題庫:', e);
     }
-    // 預設載入種子題庫
-    questions.value = [...DEFAULT_QUESTIONS];
-    saveToStorage();
+
+    if (!loadedFromLocal) {
+      // 預設先載入內建種子題庫，確保離線或首幀 0 延遲就緒
+      questions.value = [...DEFAULT_QUESTIONS];
+      saveToStorage();
+    }
+
+    // 背景自動檢查遠端官方題庫檔版本並同步給所有玩家
+    void syncOfficialQuestions(false);
+  }
+
+  /**
+   * 自 GitHub Pages 靜態資源拉取 `questions.json` 並執行版本比對與自動刷新
+   * 當遠端 `version` 與本機紀錄不同時，會自動替換官方題庫並保留單機 `isCustom === true` 的自訂題。
+   * @param {boolean} [forceReplace=false] 是否強制整批覆蓋為遠端最新官方題庫
+   * @returns {Promise<{ updated: boolean; version: string; count: number; fromRemote: boolean }>} 同步結果摘要
+   */
+  async function syncOfficialQuestions(
+    forceReplace = false
+  ): Promise<{ updated: boolean; version: string; count: number; fromRemote: boolean }> {
+    syncStatus.value = 'syncing';
+    try {
+      const baseUrl = import.meta.env.BASE_URL || '/';
+      const url = `${baseUrl}questions.json?t=${Date.now()}`;
+      const response = await fetch(url, { cache: 'no-store' });
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
+
+      const parsed = (await response.json()) as Partial<OfficialQuestionBank>;
+      if (
+        typeof parsed.version !== 'string' ||
+        parsed.version.trim().length === 0 ||
+        !Array.isArray(parsed.questions) ||
+        parsed.questions.length === 0
+      ) {
+        throw new Error('官方題庫檔格式不正確或題目為空');
+      }
+
+      const remoteVersion = parsed.version.trim();
+      const hydratedRemote = parsed.questions.map((item) => ({
+        ...hydrateQuestionItem(item),
+        isCustom: false
+      }));
+      latestOfficialQuestions.value = hydratedRemote;
+
+      const savedVersion = readSavedOfficialVersion();
+      let updated = false;
+
+      if (forceReplace) {
+        questions.value = [...hydratedRemote];
+        usedQuestionIds.value.clear();
+        saveToStorage();
+        saveOfficialVersion(remoteVersion);
+        updated = true;
+      } else if (savedVersion !== remoteVersion) {
+        // 保留使用者單機手動新增或匯入的自訂題，僅更新官方題目部分
+        const localCustom = questions.value.filter((q) => q.isCustom === true);
+        questions.value = [...localCustom, ...hydratedRemote];
+        usedQuestionIds.value.clear();
+        saveToStorage();
+        saveOfficialVersion(remoteVersion);
+        updated = true;
+      }
+
+      officialBankVersion.value = remoteVersion;
+      officialBankUpdatedAt.value = typeof parsed.updatedAt === 'string' ? parsed.updatedAt : '';
+      syncStatus.value = 'synced';
+
+      return {
+        updated,
+        version: remoteVersion,
+        count: hydratedRemote.length,
+        fromRemote: true
+      };
+    } catch (e) {
+      console.warn('拉取遠端官方題庫失敗，改以離線內建/快取題庫運行:', e);
+      syncStatus.value = 'fallback';
+      if (questions.value.length === 0) {
+        questions.value = [...DEFAULT_QUESTIONS];
+        saveToStorage();
+      }
+      return {
+        updated: false,
+        version: officialBankVersion.value,
+        count: questions.value.length,
+        fromRemote: false
+      };
+    }
   }
 
   /**
@@ -103,10 +232,16 @@ export const useQuestionStore = defineStore('questionStore', () => {
   }
 
   /**
-   * 重設題庫回內建經典種子資料
+   * 重設題庫回最新官方題庫資料（若尚未取得遠端快取則退回內建經典種子資料）
+   * @returns {void}
    */
   function resetToDefault(): void {
-    questions.value = [...DEFAULT_QUESTIONS];
+    if (latestOfficialQuestions.value.length > 0) {
+      questions.value = [...latestOfficialQuestions.value];
+      saveOfficialVersion(officialBankVersion.value);
+    } else {
+      questions.value = [...DEFAULT_QUESTIONS];
+    }
     saveToStorage();
     usedQuestionIds.value.clear();
   }
@@ -179,7 +314,11 @@ export const useQuestionStore = defineStore('questionStore', () => {
 
   return {
     questions,
+    officialBankVersion,
+    officialBankUpdatedAt,
+    syncStatus,
     initQuestions,
+    syncOfficialQuestions,
     importQuestions,
     addQuestion,
     updateQuestion,

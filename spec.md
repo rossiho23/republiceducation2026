@@ -1141,6 +1141,84 @@ sequenceDiagram
     end
 ```
 
+---
+
+## 19. GitHub 靜態官方題庫檔 (`public/questions.json`) 與全體玩家自動版本同步規格 (方案二)
+
+### 19.1 設計背景與核心目標
+1. **抽離官方題庫至靜態 JSON 檔**：
+   * 將原本直接寫死在 `src/data/defaultQuestions.ts` 中的官方題庫，額外抽離並維護於 `public/questions.json`（含 `version`、`updatedAt` 與 `questions` 陣列）。
+   * 編譯時 Vite 會自動將 `public/questions.json` 複製至 `dist/questions.json`，隨 GitHub Actions 部署上線，並透過 `${import.meta.env.BASE_URL}questions.json` 正確支援子路徑部署（`/republiceducation2026/`）。
+2. **版本號比對與全體玩家自動刷新機制**：
+   * 解決舊玩家因瀏覽器 `localStorage` (`REPUBLIC_QUIZ_CUSTOM_QUESTIONS_V1`) 快取而無法自動取得最新官方題庫的問題。
+   * 每次遊戲啟動時，`questionStore.initQuestions()` 先同步載入本機快取（0 延遲啟動），再非同步抓取遠端 `questions.json?t=<timestamp>`（`cache: 'no-store'`）並比對 `localStorage` 中的 `REPUBLIC_QUIZ_OFFICIAL_VERSION`。
+   * 若遠端版本號變更：保留使用者於單機新增的自訂題（`isCustom === true`），並將所有官方題替換為最新版本後更新本機版本紀錄與題庫快取。
+3. **離線優雅降級與內建像素資源代號**：
+   * 若遠端抓取失敗或處於離線狀態，`syncStatus` 切換為 `'fallback'`，系統自動回退使用本機快取或內建 `DEFAULT_QUESTIONS` 種子題庫。
+   * 透過 `src/utils/questionAssetResolver.ts` 將 `builtin:PIXEL_TATUNG_COOKER` 與 `builtin:PIXEL_FAMICOM` 短代號與內建 SVG Data URL 進行雙向轉換，保持 `public/questions.json` 精簡且可讀。
+4. **CMS 一鍵匯出與題庫解析器修復**：
+   * 於 `QuestionCMS.vue` 新增「🌐 匯出全體同步檔 (questions.json)」與「☁️ 檢查官方更新」功能，管理員編修後可一鍵下載標準格式的 `questions.json` 覆蓋專案檔案並推送 GitHub。
+   * 修復 `questionParser.ts` 在 Excel/CSV 匯入時將數字答案 `1~3` 誤判為 0-based 索引而錯位一格的缺陷，並補齊全部 14 個學科分類驗證。
+
+### 19.2 資料結構與儲存鍵值定義
+
+```typescript
+/** 官方題庫遠端同步狀態 */
+export type QuestionSyncStatus = 'idle' | 'syncing' | 'synced' | 'fallback';
+
+/**
+ * GitHub 靜態官方題庫檔結構 (對應 public/questions.json)
+ */
+export interface OfficialQuestionBank {
+  /** 官方題庫版本號（更新題庫時遞增，例如 '2026.12.12.1'，觸發全體玩家自動刷新快取） */
+  version: string;
+  /** 最後更新時間 (ISO 8601 字串) */
+  updatedAt: string;
+  /** 官方題庫題目清單 */
+  questions: QuestionItem[];
+}
+```
+
+* `localStorage` 鍵值對照：
+  - `REPUBLIC_QUIZ_CUSTOM_QUESTIONS_V1`：本機持久化題庫陣列（包含官方題與玩家自訂題）。
+  - `REPUBLIC_QUIZ_OFFICIAL_VERSION`：本機已同步之官方題庫版本號字串。
+
+### 19.3 自動版本同步與離線降級流程圖 (Flowchart)
+```mermaid
+flowchart TD
+    Start(["玩家開啟網頁 / 呼叫 initQuestions()"]) --> LoadLocal["同步讀取 localStorage 題庫 (若無則載入 DEFAULT_QUESTIONS)"]
+    LoadLocal --> FetchRemote["非同步 fetch('${BASE_URL}questions.json?t=...', cache: 'no-store')"]
+    FetchRemote --> CheckFetch{"是否成功取得有效 JSON?"}
+    CheckFetch -- "否 (離線或格式異常)" --> Fallback["設定 syncStatus = 'fallback'，維持本地 / DEFAULT_QUESTIONS 運作"]
+    CheckFetch -- "是" --> Hydrate["透過 hydrateQuestionItem 還原 builtin:* 像素資源並標記 isCustom=false"]
+    Hydrate --> CompareVer{"遠端 version !== localStorage('REPUBLIC_QUIZ_OFFICIAL_VERSION')?"}
+    CompareVer -- "否 (版本一致)" --> KeepLocal["保留現有題庫與自訂題，設定 syncStatus = 'synced'"]
+    CompareVer -- "是 (偵測到新版)" --> MergeCustom["保留本機 isCustom === true 自訂題 + 替換為新版官方題庫"]
+    MergeCustom --> SaveSync["寫入 localStorage 題庫與新版號，清空 usedQuestionIds，syncStatus = 'synced'"]
+```
+
+### 19.4 管理員發布題庫至全體玩家循序圖 (Sequence Diagram)
+```mermaid
+sequenceDiagram
+    autonumber
+    actor Admin as 管理員 (Admin)
+    participant CMS as 後台管理中心 (QuestionCMS.vue)
+    participant Repo as GitHub 倉庫 (public/questions.json)
+    participant Actions as GitHub Actions (Pages 部署)
+    participant Player as 全體玩家瀏覽器 (questionStore)
+
+    Admin->>CMS: 匯入 Excel/CSV/JSON 或線上編修題庫
+    Admin->>CMS: 點擊 [🌐 匯出全體同步檔 (questions.json)]
+    CMS-->>Admin: 產生含遞增 version 與 builtin:* 代號之 questions.json 下載
+    Admin->>Repo: 覆蓋專案 public/questions.json 並執行 git push origin main
+    Repo->>Actions: 觸發 .github/workflows/deploy.yml 自動建置 dist/questions.json
+    Actions-->>Player: 部署最新靜態站台至 GitHub Pages
+    Player->>Repo: 玩家開啟網頁，自動 fetch('${BASE_URL}questions.json')
+    Repo-->>Player: 回傳新版 OfficialQuestionBank (version 已更新)
+    Player->>Player: 比對版本號不同 -> 保留自訂題並自動刷新官方題庫至最新狀態
+```
+
+
 
 
 

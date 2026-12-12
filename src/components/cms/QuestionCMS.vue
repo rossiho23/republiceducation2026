@@ -150,6 +150,46 @@
 
       <!-- ================= 頁籤 1: 題庫資料管理 ================= -->
       <div v-if="activeTab === 'questions'" class="flex flex-col gap-5">
+        <!-- 全體玩家官方題庫同步狀態面板 (方案二) -->
+        <div class="bg-slate-900/95 border border-cyan-500/40 rounded-2xl p-3.5 sm:p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs">
+          <div class="flex flex-col gap-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="font-black text-cyan-300 text-sm">🌐 全體玩家官方題庫同步</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 border border-slate-600 text-yellow-300 font-mono font-bold">
+                版本：{{ questionStore.officialBankVersion }}
+              </span>
+              <span
+                class="px-2 py-0.5 rounded text-[11px] font-bold border"
+                :class="{
+                  'bg-emerald-950 text-emerald-300 border-emerald-600': questionStore.syncStatus === 'synced',
+                  'bg-amber-950 text-amber-300 border-amber-600 animate-pulse': questionStore.syncStatus === 'syncing',
+                  'bg-slate-800 text-gray-300 border-slate-600': questionStore.syncStatus === 'fallback' || questionStore.syncStatus === 'idle'
+                }"
+              >
+                {{
+                  questionStore.syncStatus === 'synced'
+                    ? '✅ 已同步最新官方題庫'
+                    : questionStore.syncStatus === 'syncing'
+                      ? '⏳ 同步檢查中...'
+                      : questionStore.syncStatus === 'fallback'
+                        ? '📦 離線內建模式'
+                        : '⏸️ 待檢查'
+                }}
+              </span>
+            </div>
+            <p class="text-[11px] text-gray-400 leading-relaxed">
+              於此編輯或匯入後，點擊【🌐 匯出全體同步檔】取得 <code class="text-cyan-300">questions.json</code>，覆蓋專案 <code class="text-cyan-300">public/questions.json</code> 並推送 GitHub，全體玩家重整網頁即自動更新。
+            </p>
+          </div>
+          <button
+            type="button"
+            @click="handleCheckOfficialSync"
+            class="btn-arcade bg-cyan-950 hover:bg-cyan-900 text-cyan-200 font-bold text-xs py-2 px-3 rounded-lg border border-cyan-600 whitespace-nowrap"
+          >
+            ☁️ 檢查官方更新
+          </button>
+        </div>
+
         <!-- 統計數據卡片 -->
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
           <div class="bg-arcade-panel border border-slate-700 rounded-xl p-3 text-center">
@@ -212,6 +252,13 @@
               📤 匯出 Excel
             </button>
             <button 
+              @click="exportOfficialBank"
+              class="btn-arcade bg-cyan-950 hover:bg-cyan-900 text-cyan-200 font-black text-xs py-2 px-3 rounded-lg border border-cyan-500/70"
+              title="匯出含最新官方版本號之 questions.json，覆蓋專案 public/questions.json 並推送 GitHub 即可讓全體玩家同步"
+            >
+              🌐 匯出全體同步檔 (questions.json)
+            </button>
+            <button 
               @click="openAddModal"
               class="btn-arcade bg-gradient-to-r from-arcade-yellow to-orange-500 text-black font-black text-xs py-2 px-4 rounded-lg"
             >
@@ -221,7 +268,7 @@
               @click="confirmResetQuestions"
               class="btn-arcade bg-red-950 text-red-300 hover:bg-red-900 font-bold text-xs py-2 px-3 rounded-lg border-red-700"
             >
-              🔄 還原預設題庫
+              🔄 還原官方最新題庫
             </button>
           </div>
         </div>
@@ -256,10 +303,15 @@
               <option value="數學">數學</option>
               <option value="自然">自然</option>
               <option value="社會">社會</option>
+              <option value="歷史">歷史</option>
+              <option value="地理">地理</option>
+              <option value="綜合">綜合</option>
+              <option value="藝能">藝能</option>
+              <option value="時事冷知識">時事冷知識</option>
               <option value="流行音樂">流行音樂</option>
               <option value="體育運動">體育運動</option>
-              <option value="時事冷知識">時事冷知識</option>
-              <option value="藝能">藝能</option>
+              <option value="健康教育">健康教育</option>
+              <option value="美術">美術</option>
               <option value="課外">課外</option>
             </select>
           </div>
@@ -549,10 +601,15 @@
                 <option value="數學">數學</option>
                 <option value="自然">自然</option>
                 <option value="社會">社會</option>
+                <option value="歷史">歷史</option>
+                <option value="地理">地理</option>
+                <option value="綜合">綜合</option>
+                <option value="藝能">藝能</option>
+                <option value="時事冷知識">時事冷知識</option>
                 <option value="流行音樂">流行音樂</option>
                 <option value="體育運動">體育運動</option>
-                <option value="時事冷知識">時事冷知識</option>
-                <option value="藝能">藝能</option>
+                <option value="健康教育">健康教育</option>
+                <option value="美術">美術</option>
                 <option value="課外">課外</option>
               </select>
             </div>
@@ -748,7 +805,14 @@ import { ref, computed, onMounted } from 'vue';
 import { useQuestionStore } from '../../stores/questionStore';
 import { useCharacterStore } from '../../stores/characterStore';
 import { QuestionItem, StageGrade, SubjectType, DifficultyType, TeacherProfile } from '../../types/quiz';
-import { parseExcelFile, parseCSVText, parseJSONText, downloadExcelTemplate, exportToExcel } from '../../utils/questionParser';
+import {
+  parseExcelFile,
+  parseCSVText,
+  parseJSONText,
+  downloadExcelTemplate,
+  exportToExcel,
+  exportOfficialQuestionBankJSON
+} from '../../utils/questionParser';
 import { soundEngine } from '../../utils/audioEngine';
 import NewsIntroModal from '../game/NewsIntroModal.vue';
 
@@ -987,6 +1051,35 @@ function exportExcel(): void {
   showNotice('當前題庫已成功匯出至 Excel 檔案！', false);
 }
 
+/**
+ * 匯出全體玩家同步用官方題庫檔 (questions.json)
+ * @returns {void}
+ */
+function exportOfficialBank(): void {
+  const bank = exportOfficialQuestionBankJSON(questionStore.questions);
+  showNotice(
+    `已匯出全體同步題庫檔 questions.json（版本號：${bank.version}，共 ${bank.questions.length} 題），請覆蓋專案 public/questions.json 並推送至 GitHub！`,
+    false
+  );
+}
+
+/**
+ * 手動檢查遠端官方題庫檔更新並進行版本同步
+ * @returns {Promise<void>}
+ */
+async function handleCheckOfficialSync(): Promise<void> {
+  const res = await questionStore.syncOfficialQuestions(false);
+  if (!res.fromRemote) {
+    showNotice('目前無法連線取得遠端官方題庫，維持本機快取／內建題庫運作。', true);
+    return;
+  }
+  if (res.updated) {
+    showNotice(`已自動同步最新官方題庫（版本：${res.version}，共 ${res.count} 題官方題）！`, false);
+  } else {
+    showNotice(`目前已是最新官方題庫（版本：${res.version}）。`, false);
+  }
+}
+
 function deleteQuestion(id: string): void {
   if (confirm('確定要從題庫中刪除這道題目嗎？')) {
     questionStore.deleteQuestion(id);
@@ -994,10 +1087,19 @@ function deleteQuestion(id: string): void {
   }
 }
 
-function confirmResetQuestions(): void {
-  if (confirm('確定要將題庫還原為官方經典預設資料嗎？自訂題庫將會被重設！')) {
-    questionStore.resetToDefault();
-    showNotice('題庫已成功重設還原為內建經典題庫！', false);
+/**
+ * 確認並將題庫還原為遠端最新官方題庫（離線時自動退回內建經典題庫）
+ * @returns {Promise<void>}
+ */
+async function confirmResetQuestions(): Promise<void> {
+  if (confirm('確定要將題庫還原為最新官方題庫嗎？單機自訂題庫將會被清空重設！')) {
+    const res = await questionStore.syncOfficialQuestions(true);
+    if (res.fromRemote) {
+      showNotice(`已成功還原為最新官方題庫（版本：${res.version}，共 ${res.count} 題）！`, false);
+    } else {
+      questionStore.resetToDefault();
+      showNotice('已重設還原為內建經典題庫！', false);
+    }
   }
 }
 

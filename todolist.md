@@ -308,6 +308,21 @@
 - [x] 更新 `RELEASE_NOTES.md` (`v2.7.1`)，提交變更並推送至遠端 GitHub 倉庫，同步發布 GitHub 官方 Release `v2.7.1`
 - [x] 產出本地開發日誌至 `log/20261212_1.md`
 
+## 階段四十：GitHub 靜態題庫檔 (`public/questions.json`) 與全體玩家自動版本同步實作 (方案二)
+- [x] 更新 `spec.md` 新增第 19 節：靜態題庫檔結構、自動版本同步機制與 Mermaid 流程／循序圖
+- [x] 使用 CLI 指令建立 `src/utils/questionAssetResolver.ts` 與 `public/questions.json` 檔案架構
+- [x] 擴充 `src/types/quiz.ts` 新增 `OfficialQuestionBank` 與 `QuestionSyncStatus` 型別定義
+- [x] 實作 `src/utils/questionAssetResolver.ts` 處理 `builtin:*` 內建像素圖片代號雙向轉換
+- [x] 產出 `public/questions.json`（完整收錄內建 35 題與版本標記）
+- [x] 修復 `src/utils/questionParser.ts` 數字答案 `1~4` 解析錯位、補齊 14 學科並新增 `exportOfficialQuestionBankJSON`
+- [x] 升級 `src/stores/questionStore.ts` 實作 `syncOfficialQuestions` 自動版本比對、保留自訂題刷新與離線降級機制
+- [x] 升級 `src/components/cms/QuestionCMS.vue` 新增同步狀態面板、檢查更新、匯出全體同步檔與完整 14 學科選單
+- [x] 執行 `npm run build` 與 Node 驗證腳本確認型別、打包及解析邏輯 100% 通過
+- [x] 更新 `report.md` 與 `README.md` 交付文件
+- [x] 更新 `RELEASE_NOTES.md` (`v2.8.0`)，提交變更並推送至遠端 GitHub 倉庫，同步發布 GitHub 官方 Release `v2.8.0`
+- [x] 產出本地開發日誌至 `log/20261212_2.md`
+
+
 
 
 

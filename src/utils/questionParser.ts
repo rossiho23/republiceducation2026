@@ -5,10 +5,38 @@
  */
 
 import * as XLSX from 'xlsx';
-import { QuestionItem, SubjectType, StageGrade, DifficultyType } from '../types/quiz';
+import { QuestionItem, SubjectType, StageGrade, DifficultyType, OfficialQuestionBank } from '../types/quiz';
+import { hydrateQuestionItem, serializeQuestionForBank } from './questionAssetResolver';
 
-/** 有效學科清單 */
-const VALID_SUBJECTS: SubjectType[] = ['國文', '數學', '自然', '社會', '藝能', '時事冷知識'];
+/** 有效學科清單（完整對齊 SubjectType 14 學科） */
+const VALID_SUBJECTS: SubjectType[] = [
+  '國文',
+  '數學',
+  '自然',
+  '社會',
+  '歷史',
+  '地理',
+  '綜合',
+  '藝能',
+  '時事冷知識',
+  '流行音樂',
+  '體育運動',
+  '健康教育',
+  '美術',
+  '課外'
+];
+
+/** 正確答案輸入值（1~4 或 A~D）對應至選項陣列索引 (0~3) 之對照表 */
+const ANSWER_INDEX_MAP: Record<string, number> = {
+  '1': 0,
+  '2': 1,
+  '3': 2,
+  '4': 3,
+  A: 0,
+  B: 1,
+  C: 2,
+  D: 3
+};
 
 /** 有效學程清單 */
 const VALID_STAGES: StageGrade[] = ['國小', '國中', '高中', '大學', '通用'];
@@ -50,17 +78,8 @@ function validateAndTransformRow(raw: Record<string, unknown>, rowNum: number): 
     return { error: `第 ${rowNum} 行：四個選項 (A, B, C, D) 必須填寫齊全` };
   }
 
-  // 解析正確解答索引 (支援 0~3、1~4、A~D)
-  let correctIndex = -1;
-  if (['0', '1', '2', '3'].includes(answerRaw)) {
-    correctIndex = parseInt(answerRaw, 10);
-  } else if (['1', '2', '3', '4'].includes(answerRaw)) {
-    // 假設 1~4 對應 0~3
-    correctIndex = parseInt(answerRaw, 10) - 1;
-  } else if (answerRaw === 'A') correctIndex = 0;
-  else if (answerRaw === 'B') correctIndex = 1;
-  else if (answerRaw === 'C') correctIndex = 2;
-  else if (answerRaw === 'D') correctIndex = 3;
+  // 解析正確解答索引 (支援 1~4 或 A~D，嚴格對應至 0~3 避免錯位)
+  const correctIndex = ANSWER_INDEX_MAP[answerRaw] ?? -1;
 
   if (correctIndex < 0 || correctIndex > 3) {
     return { error: `第 ${rowNum} 行：正確答案格式不正確 (請填 1~4 或 A~D)，當前填寫為「${answerRaw}」` };
@@ -179,9 +198,9 @@ export function parseJSONText(jsonText: string): ParseResult {
     const questions: QuestionItem[] = [];
     for (let i = 0; i < arr.length; i++) {
       const row = arr[i];
-      // 支援既有 QuestionItem 格式或中文格式
+      // 支援既有 QuestionItem / OfficialQuestionBank 格式或中文欄位格式
       if (row.question && Array.isArray(row.options) && row.options.length === 4 && typeof row.correctIndex === 'number') {
-        questions.push({
+        const hydrated = hydrateQuestionItem({
           id: row.id || `custom-${Date.now()}-${i}`,
           subject: row.subject || '時事冷知識',
           stage: row.stage || '通用',
@@ -189,9 +208,17 @@ export function parseJSONText(jsonText: string): ParseResult {
           options: [row.options[0], row.options[1], row.options[2], row.options[3]],
           correctIndex: row.correctIndex,
           explanation: row.explanation,
+          timeLimit: typeof row.timeLimit === 'number' ? row.timeLimit : undefined,
           difficulty: row.difficulty || '普通',
+          questionType: row.questionType,
+          audioMelodyId: row.audioMelodyId,
+          visualImageUrl: row.visualImageUrl,
+          isTrapReverse: row.isTrapReverse,
+          isBlackout: row.isBlackout,
+          isDoubleDamage: row.isDoubleDamage,
           isCustom: true
         });
+        questions.push(hydrated);
       } else {
         const { item, error } = validateAndTransformRow(row, i + 1);
         if (error) return { success: false, error };
@@ -291,6 +318,52 @@ export function exportToExcel(questions: QuestionItem[], filename = '民國教�
   const wb = XLSX.utils.book_new();
   XLSX.utils.book_append_sheet(wb, ws, '題庫');
   XLSX.writeFile(wb, filename);
+}
+
+/**
+ * 依據當前本地時間產生遞增式官方題庫版本號 (YYYY.MM.DD.HHmm)
+ * @returns {string} 版本號字串，例如 2026.12.12.1605
+ */
+export function generateOfficialBankVersion(): string {
+  const now = new Date();
+  const pad = (n: number): string => String(n).padStart(2, '0');
+  const yyyy = now.getFullYear();
+  const mm = pad(now.getMonth() + 1);
+  const dd = pad(now.getDate());
+  const hh = pad(now.getHours());
+  const min = pad(now.getMinutes());
+  return `${yyyy}.${mm}.${dd}.${hh}${min}`;
+}
+
+/**
+ * 匯出題庫為 GitHub 全體同步用靜態官方題庫檔 (questions.json)
+ * 自動正規化內建像素圖片代號並附帶新版本號，覆蓋專案 `public/questions.json` 並推送後全體玩家即自動更新。
+ * @param {QuestionItem[]} questions 當前題目清單
+ * @param {string} [version] 指定版本號（未指定則依時間自動產生）
+ * @returns {OfficialQuestionBank} 匯出的官方題庫物件（含新版本號與時間戳）
+ */
+export function exportOfficialQuestionBankJSON(
+  questions: QuestionItem[],
+  version?: string
+): OfficialQuestionBank {
+  const bank: OfficialQuestionBank = {
+    version: version && version.trim() ? version.trim() : generateOfficialBankVersion(),
+    updatedAt: new Date().toISOString(),
+    questions: questions.map(serializeQuestionForBank)
+  };
+
+  const jsonStr = JSON.stringify(bank, null, 2);
+  const blob = new Blob([jsonStr], { type: 'application/json;charset=utf-8;' });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.setAttribute('download', 'questions.json');
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+  URL.revokeObjectURL(url);
+
+  return bank;
 }
 
 /**

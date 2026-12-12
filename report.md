@@ -186,6 +186,21 @@
    * 已執行 `npm run build`（`vue-tsc && vite build`）確認 TypeScript 型別檢查與 Vite 正式建置通過（Exit code 0，83 modules transformed）。
    * 同步更新 `RELEASE_NOTES.md`（`v2.7.1`），提交變更並推送至遠端 GitHub 倉庫（`origin/main`）與發布官方 Release `v2.7.1`。
 
+### 2.17 GitHub 靜態官方題庫檔 (`public/questions.json`) 與全體玩家自動版本同步實作 (方案二)
+1. **靜態題庫抽離與內建像素資源代號化**：
+   * 新增 `public/questions.json`（完整收錄 35 題官方題目並附帶 `version` 與 `updatedAt` 欄位），並於 `src/types/quiz.ts` 擴充 `OfficialQuestionBank` 與 `QuestionSyncStatus` 型別定義。
+   * 新增 `src/utils/questionAssetResolver.ts`，實作 `builtin:PIXEL_TATUNG_COOKER` 與 `builtin:PIXEL_FAMICOM` 等內建 SVG 像素資源代號與 Data URL 雙向轉換（`hydrateQuestionItem`、`serializeQuestionForBank`）。
+2. **全體玩家自動版本比對與離線降級 (`questionStore.ts`)**：
+   * `initQuestions()` 於同步載入本機快取後，非同步呼叫 `syncOfficialQuestions()` 拉取 `${import.meta.env.BASE_URL}questions.json?t=...`（`cache: 'no-store'`）並比對 `localStorage('REPUBLIC_QUIZ_OFFICIAL_VERSION')`。
+   * 當偵測到新版號時，保留單機自訂題（`isCustom === true`）並自動更新官方題庫；若處於離線或連線異常則自動降級（`fallback`）至本機快取或 `DEFAULT_QUESTIONS`。
+3. **CMS 同步面板、一鍵匯出與解析器缺陷修復 (`QuestionCMS.vue` & `questionParser.ts`)**：
+   * 於 `QuestionCMS.vue` 新增「🌐 全體玩家官方題庫同步」狀態列、「☁️ 檢查官方更新」與「🌐 匯出全體同步檔 (questions.json)」按鈕，並補齊全部 14 個學科選項。
+   * 修復 `questionParser.ts` 在解析 Excel/CSV 時將數字答案 `1~3` 誤判為 0-based 索引而錯位一格的問題，改為精準對應 `1~4` 與 `A~D` 至 `0~3`，並同步補全 `VALID_SUBJECTS` 14 學科及 `parseJSONText` 進階欄位保留。
+4. **驗證與發布結果**：
+   * 執行 `npm run build`（`vue-tsc && vite build`）通過（Exit code 0，84 modules transformed），確認產出 `dist/questions.json`。
+   * 執行自動化 Node 驗證腳本確認 `public/questions.json` 與 `dist/questions.json` 內容一致、35 題與 `DEFAULT_QUESTIONS` 雙向還原無損、且 `1~4`／`A~D` 答案解析與 14 學科皆正確通過。
+   * 同步更新 `RELEASE_NOTES.md`（`v2.8.0`），提交變更並推送至遠端 GitHub 倉庫（`origin/main`），同步發布官方 Release `v2.8.0`。
+
 ---
 
 ## 3. 開發過程中遇到的問題與解決方案

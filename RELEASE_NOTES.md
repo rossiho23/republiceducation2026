@@ -4,6 +4,28 @@
 
 ---
 
+## [v2.8.0] - 2026-12-12
+
+### 🚀 新功能與機制升級 (New Features)
+- **GitHub 靜態官方題庫檔 (`public/questions.json`) 與全體玩家自動版本同步 (方案二)**：
+  - 抽離官方題庫至靜態檔案 `public/questions.json`（含 `version` 版本號與 `updatedAt` 更新時間，完整收錄 35 題官方題目），部署至 GitHub Pages 後供全體玩家自動拉取。
+  - 升級 `questionStore.ts`：遊戲啟動先零延遲載入本地快取，背景自動拉取 `${BASE_URL}questions.json` 比對 `localStorage('REPUBLIC_QUIZ_OFFICIAL_VERSION')`；偵測到新版本時自動刷新全體玩家官方題庫，同時**保留玩家單機自訂題 (`isCustom === true`)**，離線時自動降級使用內建／快取題庫。
+  - 新增 `src/utils/questionAssetResolver.ts`：封裝 `builtin:PIXEL_TATUNG_COOKER` 與 `builtin:PIXEL_FAMICOM` 等內建 16-Bit 視覺像素資源代號與 SVG Data URL 雙向轉換，保持 `questions.json` 簡潔易維護。
+  - 擴充 `src/types/quiz.ts` 新增 `OfficialQuestionBank` 與 `QuestionSyncStatus` 型別定義。
+
+### 🎨 視覺風格與街機美學優化 (UI / UX)
+- **教務處後台 (`QuestionCMS.vue`) 全體同步面板與一鍵匯出升級**：
+  - 題庫管理頂部新增「🌐 全體玩家官方題庫同步」狀態列，即時顯示官方題庫版本號、同步狀態徽章與「☁️ 檢查官方更新」按鈕。
+  - 工具列新增「🌐 匯出全體同步檔 (`questions.json`)」按鈕，自動產生遞增時間版本號並正規化內建圖片代號，覆蓋專案 `public/questions.json` 推送 GitHub 後全體玩家重整即自動生效。
+  - 篩選與線上新增題目下拉選單補齊完整 14 個學科分類。
+
+### 🐛 問題修復與相容性強化 (Bug Fixes)
+- **修復 Excel / CSV 匯入數字答案 `1~4` 錯位缺陷 (`questionParser.ts`)**：
+  - 修正原版同時檢查 `0~3` 與 `1~4` 造成填寫 `1`、`2`、`3` 被誤判為 0-based 索引而錯位一格的問題，改為嚴格對應 `1~4` 與 `A~D` 至 `0~3`。
+  - 補全 `VALID_SUBJECTS` 涵蓋全部 14 學科（避免匯入歷史、地理、流行音樂、體育運動等科目被錯誤歸類為時事冷知識），並強化 `parseJSONText` 完整保留 `AUDIO_GUESS`、`VISUAL_ZOOM` 等進階題型欄位。
+
+---
+
 ## [v2.7.1] - 2026-12-12
 
 ### 🎨 視覺風格與街機美學優化 (UI / UX)
