@@ -1053,7 +1053,7 @@ sequenceDiagram
 ### 18.1 設計背景與核心目標 (方案 A)
 1. **教務處後台管理中心密碼驗證門 (CMS Admin Password Gate)**：
    * 為防止一般玩家進入後台偷看題庫正解、竄改題目或誤觸還原預設題庫，於 `QuestionCMS.vue` 實作「管理員密碼驗證門」。
-   * **預設管理員密碼**：`1993`（致敬 1993 年《民國教育委員會》大型街機元年）。
+   * **預設管理員密碼**：`0602`（介面不顯示預設密碼提示文字，亦不於還原按鈕與提示條露出明碼，以提升管理後台保密性）。
    * **自訂密碼與工作階段管理**：
      - 驗證通過後將授權狀態寫入 `sessionStorage` (`REPUBLIC_QUIZ_CMS_AUTH = 'UNLOCKED'`)，單次瀏覽期間免重複輸入。
      - 頂部工具列提供「🔒 鎖定登出」按鈕，點擊後立即清除授權並返回密碼鎖畫面。
@@ -1089,8 +1089,8 @@ flowchart TD
     
     Action -- "1. 點擊 [題庫 CMS] / [題庫與名師主播台]" --> CheckAuth{"檢查 sessionStorage 是否已解鎖?"}
     CheckAuth -- "未解鎖" --> ShowGate["顯示 [🔒 教務處機密後台 · 密碼驗證門]"]
-    ShowGate --> InputPwd["輸入管理員密碼 (預設: 1993)"]
-    InputPwd --> VerifyPwd{"密碼是否符合 localStorage 或預設 1993?"}
+    ShowGate --> InputPwd["輸入管理員密碼 (介面隱藏預設密碼提示)"]
+    InputPwd --> VerifyPwd{"密碼是否符合 localStorage 或系統預設 0602?"}
     VerifyPwd -- "密碼錯誤" --> ErrorFeedback["播放錯誤音效 + 顯示紅色錯誤提示"]
     ErrorFeedback --> ShowGate
     VerifyPwd -- "密碼正確" --> UnlockCMS["寫入 sessionStorage 授權 + 進入後台管理中心"]
@@ -1121,7 +1121,7 @@ sequenceDiagram
     alt 尚未解鎖
         CMS-->>Admin: 顯示「🔒 教務處機密後台」密碼輸入框
         Admin->>CMS: 輸入密碼並按 ENTER / 點擊解鎖
-        CMS->>Storage: 比對 localStorage('REPUBLIC_QUIZ_CMS_PWD') || '1993'
+        CMS->>Storage: 比對 localStorage('REPUBLIC_QUIZ_CMS_PWD') || '0602'
         alt 驗證成功
             CMS->>Audio: playCorrect()
             CMS->>Storage: 設定 sessionStorage('REPUBLIC_QUIZ_CMS_AUTH', 'UNLOCKED')

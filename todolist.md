@@ -300,6 +300,15 @@
 - [x] 將新功能代碼提交並推送到遠端 GitHub 倉庫，並同步發布 GitHub 官方 Release `v2.7.0`
 - [x] 產出日誌至 `log/20261103_2.md`
 
+## 階段三十九：教務處後台管理員密碼調整（隱藏預設密碼顯示並變更為 0602）
+- [x] 更新 `spec.md` 第 18 節管理員密碼規格與 Mermaid 流程／循序圖
+- [x] 修改 `src/components/cms/QuestionCMS.vue`：移除介面「(預設密碼：1993)」提示與還原鈕／提示條明碼，並將預設密碼 `DEFAULT_ADMIN_PWD` 修改為 `0602`
+- [x] 同步更新 `README.md` 與 `report.md` 紀錄
+- [x] 執行 `npm run build` (`vue-tsc && vite build`) 型別檢查與建置驗證
+- [x] 更新 `RELEASE_NOTES.md` (`v2.7.1`)，提交變更並推送至遠端 GitHub 倉庫，同步發布 GitHub 官方 Release `v2.7.1`
+- [x] 產出本地開發日誌至 `log/20261212_1.md`
+
+
 
 
 

@@ -34,7 +34,6 @@
       <div class="flex flex-col gap-2">
         <label class="text-xs font-black text-yellow-300 flex items-center justify-between">
           <span>🔑 請輸入管理員密碼：</span>
-          <span class="text-[11px] text-gray-400 font-normal">(預設密碼：1993)</span>
         </label>
         <div class="relative flex items-center">
           <input 
@@ -706,7 +705,7 @@
               @click="resetAdminPasswordToDefault"
               class="px-2.5 py-1.5 bg-slate-800 hover:bg-slate-700 text-gray-300 rounded font-bold"
             >
-              還原預設 (1993)
+              還原預設密碼
             </button>
             <div class="flex items-center gap-2">
               <button
@@ -763,7 +762,7 @@ const characterStore = useCharacterStore();
 // ================= 後台密碼驗證鎖狀態與邏輯 =================
 const CMS_PWD_STORAGE_KEY = 'REPUBLIC_QUIZ_CMS_PWD';
 const CMS_AUTH_SESSION_KEY = 'REPUBLIC_QUIZ_CMS_AUTH';
-const DEFAULT_ADMIN_PWD = '1993';
+const DEFAULT_ADMIN_PWD = '0602';
 
 const isAuthenticated = ref<boolean>(
   typeof sessionStorage !== 'undefined' && sessionStorage.getItem(CMS_AUTH_SESSION_KEY) === 'UNLOCKED'
@@ -775,7 +774,7 @@ const isChangePwdModalOpen = ref<boolean>(false);
 const newPasswordInput = ref<string>('');
 
 /**
- * 取得目前生效的管理員密碼 (優先讀取 LocalStorage 自訂密碼，否則使用預設 1993)
+ * 取得目前生效的管理員密碼 (優先讀取 LocalStorage 自訂密碼，否則使用系統預設密碼 0602)
  * @returns {string} 管理員密碼
  */
 function getEffectiveAdminPassword(): string {
@@ -842,7 +841,7 @@ function saveAdminPassword(): void {
 }
 
 /**
- * 將管理員密碼還原為預設值 (1993)
+ * 將管理員密碼還原為系統預設密碼 (0602)
  * @returns {void}
  */
 function resetAdminPasswordToDefault(): void {
@@ -852,7 +851,7 @@ function resetAdminPasswordToDefault(): void {
   newPasswordInput.value = '';
   isChangePwdModalOpen.value = false;
   soundEngine.playCoin();
-  showNotice('管理員密碼已還原為預設值：1993', false);
+  showNotice('管理員密碼已還原為系統預設密碼。', false);
 }
 
 // 當前頁籤: 'questions' | 'characters'
