@@ -4,6 +4,15 @@
 
 ---
 
+## [v2.8.2] - 2026-12-12
+
+### 🐛 問題修復與相容性強化 (Bug Fixes)
+- **升級 GitHub Actions 部署工作流程至原生 Node.js 24 (`.github/workflows/deploy.yml`)**：
+  - 消除 GitHub Actions Runner 棄用 Node.js 20 所產生的 `build` 與 `deploy` 階段警告。
+  - 將官方 Actions 全面升級至原生支援 Node.js 24 版本：`actions/checkout@v6`、`actions/setup-node@v6`、`actions/upload-pages-artifact@v5`、`actions/deploy-pages@v5`，並將建置環境升級為 `node-version: 24`。
+
+---
+
 ## [v2.8.1] - 2026-12-12
 
 ### 🚀 新功能與機制升級 (New Features)

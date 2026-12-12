@@ -329,6 +329,12 @@
 - [x] 提交並推送至遠端 GitHub 倉庫 (`origin/main`)，同步發布 GitHub 官方 Release `v2.8.1`
 - [x] 產出本地開發日誌至 `log/20261212_3.md`
 
+## 階段四十二：GitHub Actions 部署流程升級至 Node.js 24 與 Release v2.8.2 發布
+- [x] 升級 `.github/workflows/deploy.yml` 之 Actions 版本與 Node.js 建置版本至原生 Node.js 24
+- [x] 更新 `RELEASE_NOTES.md` (`v2.8.2`) 與 `report.md`
+- [x] 提交並推送至遠端 GitHub 倉庫 (`origin/main`)，同步發布 GitHub 官方 Release `v2.8.2`
+- [x] 產出本地開發日誌至 `log/20261212_4.md`
+
 
 
 

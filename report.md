@@ -210,6 +210,12 @@
    * 執行 `npm run build`（`vue-tsc && vite build`）通過（Exit code 0，84 modules transformed）。
    * 同步更新 `RELEASE_NOTES.md`（`v2.8.1`），提交並推送至遠端 GitHub 倉庫（`origin/main`），同步發布官方 Release `v2.8.1`。
 
+### 2.19 GitHub Actions 部署工作流程升級至原生 Node.js 24 (v2.8.2)
+1. **問題與修正**：
+   * 針對 GitHub Actions Runner 棄用 Node.js 20 所出現的 `build` 與 `deploy` 警告，升級 `.github/workflows/deploy.yml` 至原生支援 Node.js 24 的 Actions 版本（`actions/checkout@v6`、`actions/setup-node@v6`、`actions/upload-pages-artifact@v5`、`actions/deploy-pages@v5`），並將建置環境調整為 `node-version: 24`。
+2. **發布狀態**：
+   * 同步更新 `RELEASE_NOTES.md`（`v2.8.2`），提交並推送至遠端 GitHub 倉庫（`origin/main`），同步發布官方 Release `v2.8.2`。
+
 ---
 
 ## 3. 開發過程中遇到的問題與解決方案
