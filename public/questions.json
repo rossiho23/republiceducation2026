@@ -1,171 +1,9 @@
 {
-  "version": "2026.12.12.1",
-  "updatedAt": "2026-12-12T16:00:00+08:00",
+  "version": "2026.12.12.1625",
+  "updatedAt": "2026-12-12T08:25:43.907Z",
   "questions": [
     {
-      "id": "dyn-audio-01",
-      "subject": "流行音樂",
-      "stage": "通用",
-      "question": "【🎧 8-bit 聽力猜歌】請聆聽這段極具代表性的懷舊廣告旋律，請問這是哪一家歷史悠久的台灣國貨品牌？",
-      "options": [
-        "大同電鍋 (大同寶寶)",
-        "聲寶家電",
-        "東元電機",
-        "歌林電器"
-      ],
-      "correctIndex": 0,
-      "explanation": "這首正是家喻戶曉的「大同大同國貨好，大同產品最可靠～」大同企業歌！",
-      "difficulty": "簡單",
-      "questionType": "AUDIO_GUESS",
-      "audioMelodyId": "melody-tatung",
-      "timeLimit": 12
-    },
-    {
-      "id": "dyn-audio-02",
-      "subject": "時事冷知識",
-      "stage": "通用",
-      "question": "【🎧 8-bit 聽力猜台詞】請仔細聆聽這段無人不知的台灣經典藥品電視廣告配樂，請問這是在宣傳哪款產品？",
-      "options": [
-        "斯斯感冒膠囊",
-        "普拿疼伏冒熱飲",
-        "五洲製藥牛黃解毒片",
-        "白花油"
-      ],
-      "correctIndex": 0,
-      "explanation": "豬哥亮代言的「感冒用斯斯，咳嗽用斯斯，鼻塞鼻炎用斯斯～」紅遍大街小巷！",
-      "difficulty": "簡單",
-      "questionType": "AUDIO_GUESS",
-      "audioMelodyId": "melody-susu",
-      "timeLimit": 12
-    },
-    {
-      "id": "dyn-audio-03",
-      "subject": "藝能",
-      "stage": "國中",
-      "question": "【🎧 8-bit 聽力猜歌】這段熱血沸騰的經典卡通機器人旋律，出自哪一部陪伴無數五六年級生童年的經典動漫？",
-      "options": [
-        "無敵鐵金剛",
-        "勇者王",
-        "機動戰士鋼彈",
-        "魔神英雄傳"
-      ],
-      "correctIndex": 0,
-      "explanation": "「無敵鐵金剛！無敵鐵金剛！無敵鐵金～剛！」柯國隆駕駛指揮艇組合！",
-      "difficulty": "普通",
-      "questionType": "AUDIO_GUESS",
-      "audioMelodyId": "melody-mazinger",
-      "timeLimit": 12
-    },
-    {
-      "id": "dyn-audio-04",
-      "subject": "流行音樂",
-      "stage": "高中",
-      "question": "【🎧 8-bit 聽力猜歌】聆聽這首風靡 90 年代台灣校園的偶像男團代表作旋律，請問這首歌的歌名是什麼？",
-      "options": [
-        "小虎隊《青蘋果樂園》",
-        "紅孩兒《初戀》",
-        "草蜢《失戀陣線聯盟》",
-        "L.A. Boyz《跳》"
-      ],
-      "correctIndex": 0,
-      "explanation": "小虎隊吳奇隆、蘇有朋、陳志朋的成名神曲《青蘋果樂園》！",
-      "difficulty": "普通",
-      "questionType": "AUDIO_GUESS",
-      "audioMelodyId": "melody-green-apple",
-      "timeLimit": 12
-    },
-    {
-      "id": "dyn-trap-01",
-      "subject": "社會",
-      "stage": "國小",
-      "question": "【⚠️ 反向陷阱題】請選出下列選項中，【非】中華民國中央政府五院之一的機構？",
-      "options": [
-        "行政院",
-        "立法院",
-        "內政部 (非院級)",
-        "監察院"
-      ],
-      "correctIndex": 2,
-      "explanation": "內政部隸屬於行政院管轄之下，並非憲法規範之五院獨立中央機關！",
-      "difficulty": "簡單",
-      "questionType": "TRAP_REVERSE",
-      "isTrapReverse": true,
-      "timeLimit": 10
-    },
-    {
-      "id": "dyn-trap-02",
-      "subject": "自然",
-      "stage": "國中",
-      "question": "【⚠️ 反向陷阱題】請選出下列關於物理特性的描述中，哪一項是【錯誤】的？",
-      "options": [
-        "水在 4°C 時密度最大",
-        "聲音在真空中傳播速度最快 (錯誤！)",
-        "光在真空中速度約每秒30萬公里",
-        "物體自由落體與質量無關"
-      ],
-      "correctIndex": 1,
-      "explanation": "聲音是力學波，需要介質才能傳播，因此聲音在真空中完全無法傳播！",
-      "difficulty": "普通",
-      "questionType": "TRAP_REVERSE",
-      "isTrapReverse": true,
-      "timeLimit": 10
-    },
-    {
-      "id": "dyn-blackout-01",
-      "subject": "歷史",
-      "stage": "高中",
-      "question": "【🌑 盲答迷霧題】1990 年代台灣推動全民健康保險制度，請問健保是在哪一年正式開辦實施的？",
-      "options": [
-        "民國 84 年 (1995年)",
-        "民國 79 年 (1990年)",
-        "民國 89 年 (2000年)",
-        "民國 80 年 (1991年)"
-      ],
-      "correctIndex": 0,
-      "explanation": "台灣全民健保於民國 84 年 (1995年) 3 月 1 日正式開辦實施！",
-      "difficulty": "困難",
-      "questionType": "BLACKOUT",
-      "isBlackout": true,
-      "timeLimit": 12
-    },
-    {
-      "id": "dyn-visual-01",
-      "subject": "自然",
-      "stage": "國小",
-      "question": "【🔍 16-Bit 視覺線索題】請辨識這款 1960 年代推出、台灣家家戶戶廚房必備的經典神物是什麼電器？",
-      "options": [
-        "大同電鍋 (綠色經典款)",
-        "電子壓力萬用鍋",
-        "商用蒸烤保溫箱",
-        "電磁微波爐"
-      ],
-      "correctIndex": 0,
-      "explanation": "大同電鍋自民國 49 年推出以來，以堅固耐用聞名，是台灣最具代表性的國民家電！",
-      "difficulty": "普通",
-      "questionType": "VISUAL_ZOOM",
-      "visualImageUrl": "builtin:PIXEL_TATUNG_COOKER",
-      "timeLimit": 12
-    },
-    {
-      "id": "dyn-visual-02",
-      "subject": "藝能",
-      "stage": "國中",
-      "question": "【🔍 16-Bit 視覺線索題】請辨識這張 8-Bit 卡匣點陣插畫，是哪一款風靡全台小學生下課時光的經典主機卡匣？",
-      "options": [
-        "任天堂紅白機 (Famicom)",
-        "Sega Mega Drive",
-        "Game Boy 灰機",
-        "超級任天堂 (SFC)"
-      ],
-      "correctIndex": 0,
-      "explanation": "任天堂紅白機（FC）是 80-90 年代無數台灣玩家的童年回憶，經典黃色或紅色卡匣至今仍具代表性！",
-      "difficulty": "普通",
-      "questionType": "VISUAL_ZOOM",
-      "visualImageUrl": "builtin:PIXEL_FAMICOM",
-      "timeLimit": 12
-    },
-    {
-      "id": "elem-chi-01",
+      "id": "custom-1797063902930-2-wmpj",
       "subject": "國文",
       "stage": "國小",
       "question": "「三人行，必有我師焉」出自於古代哪一部儒家經典典籍？",
@@ -177,11 +15,10 @@
       ],
       "correctIndex": 0,
       "explanation": "出自《論語·述而篇》，孔子說明虛心向他人學習的道理。",
-      "difficulty": "簡單",
-      "timeLimit": 10
+      "difficulty": "簡單"
     },
     {
-      "id": "elem-math-01",
+      "id": "custom-1797063902930-3-kvj7",
       "subject": "數學",
       "stage": "國小",
       "question": "如果一個正方形的周長是 36 公分，請問它的面積是多少平方公分？",
@@ -193,11 +30,10 @@
       ],
       "correctIndex": 1,
       "explanation": "邊長 = 36 / 4 = 9 公分，面積 = 9 × 9 = 81 平方公分。",
-      "difficulty": "簡單",
-      "timeLimit": 10
+      "difficulty": "簡單"
     },
     {
-      "id": "elem-sci-01",
+      "id": "custom-1797063902930-4-oswn",
       "subject": "自然",
       "stage": "國小",
       "question": "植物在行光合作用時，主要吸收哪種氣體並釋放出氧氣？",
@@ -209,11 +45,10 @@
       ],
       "correctIndex": 2,
       "explanation": "綠色植物吸收二氧化碳與水分，利用光能製造葡萄糖並釋放氧氣。",
-      "difficulty": "簡單",
-      "timeLimit": 10
+      "difficulty": "簡單"
     },
     {
-      "id": "elem-soc-01",
+      "id": "custom-1797063902930-5-75zf",
       "subject": "社會",
       "stage": "國小",
       "question": "台灣最高峰玉山的主峰海拔標高約為多少公尺？",
@@ -225,11 +60,10 @@
       ],
       "correctIndex": 0,
       "explanation": "玉山主峰海拔為 3,952 公尺，為台灣與東北亞第一高峰。",
-      "difficulty": "簡單",
-      "timeLimit": 10
+      "difficulty": "簡單"
     },
     {
-      "id": "elem-pop-01",
+      "id": "custom-1797063902930-6-c1db",
       "subject": "時事冷知識",
       "stage": "國小",
       "question": "在台灣小學校園福利社最受歡迎的「養樂多」，經典小紅瓶傳統容量是多少毫升？",
@@ -241,11 +75,10 @@
       ],
       "correctIndex": 0,
       "explanation": "經典養樂多瓶身容量為 100 毫升。",
-      "difficulty": "簡單",
-      "timeLimit": 10
+      "difficulty": "簡單"
     },
     {
-      "id": "elem-music-01",
+      "id": "custom-1797063902930-7-o50x",
       "subject": "流行音樂",
       "stage": "國小",
       "question": "1990 年代風靡全台、由小虎隊所演唱的經典校園歌曲是哪一首？",
@@ -257,11 +90,10 @@
       ],
       "correctIndex": 0,
       "explanation": "小虎隊在 1990 年發行專輯《紅蜻蜓》，成為無數國小學童傳唱的校園神曲。",
-      "difficulty": "簡單",
-      "timeLimit": 10
+      "difficulty": "簡單"
     },
     {
-      "id": "elem-sport-01",
+      "id": "custom-1797063902930-8-i89t",
       "subject": "體育運動",
       "stage": "國小",
       "question": "台灣少棒歷史上，1968 年擊敗日本關西少棒明星隊掀起全台棒球狂熱的是哪支球隊？",
@@ -273,11 +105,10 @@
       ],
       "correctIndex": 0,
       "explanation": "來自台東延平鄉的紅葉少棒隊以 7:0 擊敗日本關西明星隊，開啟台灣三級棒球黃金時代。",
-      "difficulty": "簡單",
-      "timeLimit": 10
+      "difficulty": "簡單"
     },
     {
-      "id": "jun-chi-01",
+      "id": "custom-1797063902930-9-ws1y",
       "subject": "國文",
       "stage": "國中",
       "question": "宋代蘇軾名作《水調歌頭》中「明月幾時有，把酒問青天」寫於哪個傳統節日？",
@@ -289,11 +120,10 @@
       ],
       "correctIndex": 1,
       "explanation": "詞序明確寫道：「丙辰中秋，歡飲達旦，大醉，作此篇，兼懷子由。」",
-      "difficulty": "普通",
-      "timeLimit": 10
+      "difficulty": "普通"
     },
     {
-      "id": "jun-math-01",
+      "id": "custom-1797063902930-10-f4k4",
       "subject": "數學",
       "stage": "國中",
       "question": "直角三角形兩股長分別為 3 和 4，根據畢氏定理，其斜邊長度為何？",
@@ -305,11 +135,10 @@
       ],
       "correctIndex": 0,
       "explanation": "3² + 4² = 9 + 16 = 25 = 5²，故斜邊為 5。",
-      "difficulty": "普通",
-      "timeLimit": 10
+      "difficulty": "普通"
     },
     {
-      "id": "jun-sci-01",
+      "id": "custom-1797063902930-11-7wbe",
       "subject": "自然",
       "stage": "國中",
       "question": "在化學週期表中，金屬元素「金」的化學符號是什麼？",
@@ -321,11 +150,10 @@
       ],
       "correctIndex": 1,
       "explanation": "金的符號為 Au (來自拉丁文 Aurum)；Ag 為銀、Fe 為鐵、Cu 為銅。",
-      "difficulty": "普通",
-      "timeLimit": 10
+      "difficulty": "普通"
     },
     {
-      "id": "jun-soc-01",
+      "id": "custom-1797063902930-12-pfrh",
       "subject": "社會",
       "stage": "國中",
       "question": "荷蘭統治台灣時期，在台南安平所建造的防禦城堡現稱為何？",
@@ -337,11 +165,10 @@
       ],
       "correctIndex": 1,
       "explanation": "安平古堡前身為荷蘭人興建的「熱蘭遮城 (Fort Zeelandia)」。",
-      "difficulty": "普通",
-      "timeLimit": 10
+      "difficulty": "普通"
     },
     {
-      "id": "jun-music-01",
+      "id": "custom-1797063902930-13-l8b9",
       "subject": "流行音樂",
       "stage": "國中",
       "question": "被譽為「歌神」、在 1993 年發行創下全亞洲百萬銷量紀錄專輯《吻別》的歌手是誰？",
@@ -353,11 +180,10 @@
       ],
       "correctIndex": 0,
       "explanation": "張學友於 1993 年發行《吻別》，年度銷量突破 400 萬張，被譽為華語流行音樂巔峰奇蹟。",
-      "difficulty": "普通",
-      "timeLimit": 10
+      "difficulty": "普通"
     },
     {
-      "id": "jun-pop-01",
+      "id": "custom-1797063902930-14-mala",
       "subject": "時事冷知識",
       "stage": "國中",
       "question": "90年代台灣週六晚間家喻戶曉的綜藝節目《超級星期天》，其最知名的招牌尋人單元名稱為何？",
@@ -369,11 +195,10 @@
       ],
       "correctIndex": 0,
       "explanation": "由阿亮（卜學亮）主持的「超級任務」，經典口號為「凡走過必留下痕跡，凡住過必留下鄰居」。",
-      "difficulty": "普通",
-      "timeLimit": 10
+      "difficulty": "普通"
     },
     {
-      "id": "jun-sport-01",
+      "id": "custom-1797063902930-15-zvrh",
       "subject": "體育運動",
       "stage": "國中",
       "question": "中華職棒 (CPBL) 於 1990 年在台北市立棒球場正式開打，元老四支球隊中不包含下列哪隊？",
@@ -385,11 +210,10 @@
       ],
       "correctIndex": 3,
       "explanation": "職棒元年元老四隊為兄弟象、統一獅、味全龍、三商虎。興農牛前身為俊國熊，後來才加入。",
-      "difficulty": "普通",
-      "timeLimit": 10
+      "difficulty": "普通"
     },
     {
-      "id": "sen-chi-01",
+      "id": "custom-1797063902930-16-fswq",
       "subject": "國文",
       "stage": "高中",
       "question": "司馬遷撰寫《史記》，其中記載諸侯王公家族事蹟的篇章體例稱為什麼？",
@@ -401,11 +225,10 @@
       ],
       "correctIndex": 2,
       "explanation": "《史記》五體中，「本紀」記帝王、「世家」記諸侯、「列傳」記名臣庶人。",
-      "difficulty": "困難",
-      "timeLimit": 10
+      "difficulty": "困難"
     },
     {
-      "id": "sen-math-01",
+      "id": "custom-1797063902930-17-ocsm",
       "subject": "數學",
       "stage": "高中",
       "question": "丟擲一顆公正的六面骰子兩次，點數和為 7 的機率是多少？",
@@ -417,11 +240,10 @@
       ],
       "correctIndex": 0,
       "explanation": "兩骰點數總可能為 36 種，和為 7 之組合有 6 種，6/36 = 1/6。",
-      "difficulty": "困難",
-      "timeLimit": 10
+      "difficulty": "困難"
     },
     {
-      "id": "sen-sci-01",
+      "id": "custom-1797063902930-18-uwko",
       "subject": "自然",
       "stage": "高中",
       "question": "愛因斯坦著名的質能等價互換公式為 E = mc²，其中字母「c」代表什麼物理量？",
@@ -433,11 +255,10 @@
       ],
       "correctIndex": 1,
       "explanation": "c 代表真空中的光速 (約 3 × 10⁸ m/s)。",
-      "difficulty": "困難",
-      "timeLimit": 10
+      "difficulty": "困難"
     },
     {
-      "id": "sen-music-01",
+      "id": "custom-1797063902930-19-vvju",
       "subject": "流行音樂",
       "stage": "高中",
       "question": "1996 年被封為「天后」、發行首張同名專輯《姊妹》即在台灣狂銷 121 萬張的歌手是誰？",
@@ -449,11 +270,10 @@
       ],
       "correctIndex": 0,
       "explanation": "張惠妹在張雨生製作下推出《姊妹》專輯，震撼華語歌壇並創下全台新人銷售神話。",
-      "difficulty": "困難",
-      "timeLimit": 10
+      "difficulty": "困難"
     },
     {
-      "id": "sen-soc-01",
+      "id": "custom-1797063902930-20-ijhf",
       "subject": "社會",
       "stage": "高中",
       "question": "清朝光緒十一年（1885年）清廷決定將台灣單獨建省，首任台灣巡撫是誰？",
@@ -465,11 +285,10 @@
       ],
       "correctIndex": 0,
       "explanation": "劉銘傳為首任台灣巡撫，在台推動鐵路、電報與現代化建設。",
-      "difficulty": "困難",
-      "timeLimit": 10
+      "difficulty": "困難"
     },
     {
-      "id": "sen-pop-01",
+      "id": "custom-1797063902930-21-2xwh",
       "subject": "時事冷知識",
       "stage": "高中",
       "question": "早期大型電玩街機機台框體上方用來顯示遊戲標題的發光燈箱板，街機術語稱為什麼？",
@@ -481,11 +300,10 @@
       ],
       "correctIndex": 1,
       "explanation": "街機機頂發光看板稱為 Marquee；螢幕周圍飾板稱為 Bezel。",
-      "difficulty": "困難",
-      "timeLimit": 10
+      "difficulty": "困難"
     },
     {
-      "id": "uni-chi-01",
+      "id": "custom-1797063902930-22-c0t9",
       "subject": "國文",
       "stage": "大學",
       "question": "清代乾嘉考據學派中，主張「六經皆史」觀點的著名歷史學家是誰？",
@@ -497,11 +315,10 @@
       ],
       "correctIndex": 1,
       "explanation": "章學誠在其巨作《文史通義》中首倡「六經皆史」之說。",
-      "difficulty": "困難",
-      "timeLimit": 10
+      "difficulty": "困難"
     },
     {
-      "id": "uni-math-01",
+      "id": "custom-1797063902930-23-5ivj",
       "subject": "數學",
       "stage": "大學",
       "question": "微積分學中，自然指數函數 f(x) = eˣ 的一階導數 f'(x) 為何？",
@@ -513,11 +330,10 @@
       ],
       "correctIndex": 0,
       "explanation": "自然底數 e 的指數函數其導數依舊為其自身 eˣ。",
-      "difficulty": "困難",
-      "timeLimit": 10
+      "difficulty": "困難"
     },
     {
-      "id": "uni-sci-01",
+      "id": "custom-1797063902930-24-1g7l",
       "subject": "自然",
       "stage": "大學",
       "question": "在計算機科學中，著名的圖靈機 (Turing Machine) 模型是由哪位學者在 1936 年提出？",
@@ -529,11 +345,10 @@
       ],
       "correctIndex": 1,
       "explanation": "由英國數學家兼電腦科學之父艾倫·圖靈在《論可計算數及其在判定問題上的應用》中提出。",
-      "difficulty": "困難",
-      "timeLimit": 10
+      "difficulty": "困難"
     },
     {
-      "id": "uni-soc-01",
+      "id": "custom-1797063902930-25-ls19",
       "subject": "社會",
       "stage": "大學",
       "question": "亞當·斯密 (Adam Smith) 於 1776 年出版並被視為古典經濟學基石的名著為何？",
@@ -545,11 +360,10 @@
       ],
       "correctIndex": 1,
       "explanation": "《國富論》（全名《國民財富的性質和原因的研究》）奠定了現代市場經濟學基礎。",
-      "difficulty": "困難",
-      "timeLimit": 10
+      "difficulty": "困難"
     },
     {
-      "id": "uni-music-01",
+      "id": "custom-1797063902930-26-4ky1",
       "subject": "流行音樂",
       "stage": "大學",
       "question": "台灣 90 年代搖滾天團「伍佰 & China Blue」在 1996 年發行傳唱至今的台語搖滾經典代表作是哪首？",
@@ -561,11 +375,10 @@
       ],
       "correctIndex": 0,
       "explanation": "《樹枝孤鳥》是伍佰於 1996 年發行的全台語搖滾概念專輯，並榮獲第 10 屆金曲獎最佳流行音樂演唱專輯獎。",
-      "difficulty": "困難",
-      "timeLimit": 10
+      "difficulty": "困難"
     },
     {
-      "id": "uni-pop-01",
+      "id": "custom-1797063902930-27-xjzm",
       "subject": "時事冷知識",
       "stage": "大學",
       "question": "1993 年在台灣大型機台盛行的益智問答名作《民國教育委員會》，日本原版街機名稱為何？",
@@ -577,8 +390,4132 @@
       ],
       "correctIndex": 2,
       "explanation": "《民國教育委員會》在台發行引進的原版為日本 Nakanihon 公司於 1993 年發行的《Quiz Channel Quest》。",
-      "difficulty": "困難",
-      "timeLimit": 10
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-28-kbi2",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在《寶可夢》（Pokémon）系列中，主角小智最初獲得的夥伴「皮卡丘」，在寶可夢全國圖鑑中的編號是幾號？",
+      "options": [
+        "1",
+        "4",
+        "25",
+        "151"
+      ],
+      "correctIndex": 2,
+      "explanation": "皮卡丘的全國圖鑑編號為 0025；0001 為妙蛙種子、0004 為小火龍、0151 為夢幻。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-29-0z7a",
+      "subject": "體育運動",
+      "stage": "國中",
+      "question": "2024 年世界棒球 12 強賽（WBSC Premier 12）冠軍戰中，中華隊以 4:0 完封日本隊奪冠，擊出關鍵三分全壘打並獲選大會 MVP 的台灣隊長是誰？",
+      "options": [
+        "林立",
+        "吉力吉撈·鞏冠",
+        "林安可",
+        "陳傑憲"
+      ],
+      "correctIndex": 3,
+      "explanation": "台灣隊長陳傑憲於 2024 年 12 強賽冠軍戰五局上轟出三分砲，並以高達 6 成 25 的打擊率榮獲大會 MVP。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-30-0zjc",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "1989 年榮獲威尼斯影展金獅獎，成為台灣電影史上首部在國際三大影展拿下最高榮譽的經典電影《悲情城市》，是由哪位導演執導？",
+      "options": [
+        "楊德昌",
+        "侯孝賢",
+        "李安",
+        "蔡明亮"
+      ],
+      "correctIndex": 1,
+      "explanation": "《悲情城市》由侯孝賢執導，於 1989 年第 46 屆威尼斯影展奪得金獅獎，開創台灣電影站上世界頂尖舞台的里程碑。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-31-gqr1",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "1995 年由大宇資訊旗下狂徒創作群開發、被譽為華語角色扮演遊戲（RPG）經典代表作的《仙劍奇俠傳》，故事男主角的名字是什麼？",
+      "options": [
+        "李逍遙",
+        "景天",
+        "雲天河",
+        "陳靖仇"
+      ],
+      "correctIndex": 0,
+      "explanation": "初代《仙劍奇俠傳》男主角為李逍遙，與趙靈兒、林月如、阿奴展開經典仙俠冒險；陳靖仇則為《軒轅劍參外傳：天之痕》主角。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-32-yhkw",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "2017 年由 Google 研究團隊發表、奠定現代大型語言模型（LLM）與生成式 AI 發展基礎的經典 Transformer 架構論文，其論文標題為何？",
+      "options": [
+        "Computing Machinery and Intelligence",
+        "Deep Residual Learning for Image Recognition",
+        "Auto-Encoding Variational Bayes",
+        "Attention Is All You Need"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vaswani 等人於 2017 年發表的《Attention Is All You Need》提出自注意力機制（Self-Attention）與 Transformer 架構，成為現代生成式 AI 的核心基石。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-33-39im",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣街道隨處可見的便利商店「統一超商（7-Eleven）」，其經典招牌英文商標中，哪一個英文字母是唯一採用「小寫」設計？",
+      "options": [
+        "E",
+        "L",
+        "V",
+        "n"
+      ],
+      "correctIndex": 3,
+      "explanation": "7-Eleven 的商標最後一個英文字母「n」為小寫，其餘字母皆為大寫（E-L-E-V-E-n），據傳小寫 n 能使商標線條看起來更圓潤優雅。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-34-asah",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "華語流行天王周杰倫於 2000 年發行首張個人同名專輯《Jay》，其中由徐若瑄填詞、也是周杰倫正式出道的第一首主打歌曲是哪一首？",
+      "options": [
+        "黑色幽默",
+        "可愛女人",
+        "星晴",
+        "龍捲風"
+      ],
+      "correctIndex": 1,
+      "explanation": "周杰倫首張專輯《Jay》的第一首主打單曲為《可愛女人》，由徐若瑄填詞、周杰倫作曲，MV 亦由徐若瑄跨刀演出，迅速震撼華語流行樂壇。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-35-91zp",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "在半導體先進製程中，被台積電（TSMC）應用於 2 奈米（N2）世代、用來取代傳統 FinFET 架構的「環繞式閘極」電晶體架構簡稱為何？",
+      "options": [
+        "GAAFET",
+        "MOSFET",
+        "HEMT",
+        "BJT"
+      ],
+      "correctIndex": 0,
+      "explanation": "環繞式閘極場效電晶體（Gate-All-Around FET，簡稱 GAAFET 或 GAA）透過四面環繞奈米片通道，能有效克服短通道效應與漏電問題，成為 2 奈米先進製程的核心技術。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-36-3z0t",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "1997 年由日本史克威爾（Square）在 PlayStation 主機發售，以龐大賽博龐克世界觀與主角克勞德（Cloud）風靡全球的經典角色扮演遊戲是哪一部？",
+      "options": [
+        "勇者鬥惡龍VII",
+        "異域神兵",
+        "最終幻想VII (Final Fantasy VII)",
+        "聖劍傳說3"
+      ],
+      "correctIndex": 2,
+      "explanation": "《最終幻想VII》（Final Fantasy VII）於 1997 年在 PS1 平台推出，全球銷量突破千萬套，其全 3D CG 電影級敘事徹底奠定了日式 RPG 的世界級地位。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-37-hdvm",
+      "subject": "自然",
+      "stage": "大學",
+      "question": "事件視界望遠鏡（EHT）跨國合作團隊於 2019 年 4 月成功捕捉並公布人類史上第一張黑洞陰影影像，該超大質量黑洞位於哪一個星系中心？",
+      "options": [
+        "仙女座星系 (M31)",
+        "銀河系 (Sagittarius A*)",
+        "室女座 M87 星系",
+        "三角座星系 (M33)"
+      ],
+      "correctIndex": 2,
+      "explanation": "EHT 於 2019 年 4 月 10 日發布人類首張黑洞照片，該黑洞位於距離地球約 5,500 萬光年的室女座巨型橢圓星系 M87 中心；銀河系中心黑洞人馬座 A* 則於 2022 年公布。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-38-gg3l",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣日常生活中隨處可見的「資源回收標誌」，是由幾個互相指向、形成循環的綠色箭頭所組成？",
+      "options": [
+        "3 個",
+        "4 個",
+        "5 個",
+        "6 個"
+      ],
+      "correctIndex": 1,
+      "explanation": "台灣「資源回收四合一標誌」由 4 個箭頭組成，象徵社區民眾、地方清潔隊、回收商與回收基金四位一體的循環合作機制。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-39-pk6x",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣人氣樂團「告五人」於 2023 年發行專輯《帶你飛》，其中描繪各行各業深夜辛勤打拚、並榮獲第 35 屆金曲獎「年度歌曲獎」的作品是哪一首？",
+      "options": [
+        "披星戴月的想你",
+        "愛人錯過",
+        "又到天黑",
+        "在這座城市遺失了你"
+      ],
+      "correctIndex": 2,
+      "explanation": "告五人的《又到天黑》致敬每一位在生活與工作中努力奮鬥的夜歸人，於 2024 年第 35 屆金曲獎榮獲年度歌曲獎殊榮。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-40-90nq",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家富堅義博經典人氣作品《HUNTER×HUNTER 獵人》中，念能力分為六大系統，主角小傑·富力士屬於哪一個系統？",
+      "options": [
+        "強化系",
+        "變化系",
+        "放出系",
+        "具現化系"
+      ],
+      "correctIndex": 0,
+      "explanation": "小傑屬於強化系念能力者，其經典必殺技為結合剪刀、石頭、布特性的「猜猜拳」。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-41-pnq0",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣黃金羽球男雙「麟洋配」（李洋／王齊麟）在 2024 年巴黎奧運達成羽球男雙跨屆二連霸衛冕金牌，決賽中他們擊敗了哪一國的世界排名第一組合？",
+      "options": [
+        "馬來西亞",
+        "韓國",
+        "印尼",
+        "中國"
+      ],
+      "correctIndex": 3,
+      "explanation": "麟洋配在 2024 巴黎奧運金牌戰以 2:1 擊敗中國世界第一組合梁偉鏗／王昶，成為奧運羽球史上首度完成男雙衛冕的傳奇組合。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-42-e1la",
+      "subject": "社會",
+      "stage": "大學",
+      "question": "德國社會學家馬克斯·韋伯（Max Weber）於 1905 年發表的社會學經典名著，探討喀爾文教派世俗天職觀如何深刻影響現代資本主義發展，該名著為何？",
+      "options": [
+        "社會分工論",
+        "新教倫理與資本主義精神",
+        "自殺論",
+        "經濟與社會"
+      ],
+      "correctIndex": 1,
+      "explanation": "《新教倫理與資本主義精神》是馬克斯·韋伯的傳世代表作，開創了宗教社會學與理性化制度研究的宏大視野。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-43-7m95",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣特有的科技業機房「避邪文化」中，工程師常在伺服器或精密儀器上擺放哪種包裝與口味的「乖乖」，象徵機台運作亮綠燈、順暢不當機？",
+      "options": [
+        "黃色五香",
+        "紅色巧克力",
+        "綠色椰子",
+        "藍色烤玉米"
+      ],
+      "correctIndex": 2,
+      "explanation": "在台灣資訊科技文化中，綠色代表運行正常，因此必須擺放綠色包裝的奶油椰子口味乖乖，且絕不能過期或被吃掉，以保佑機台「乖乖」順暢運作。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-44-m3if",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2019 年引爆全台現象級社會思辨、榮獲第 54 屆金鐘獎「戲劇節目獎」等 6 項大獎，由賈靜雯、溫昇豪與吳慷仁等人主演的公視旗艦連續劇是哪一部？",
+      "options": [
+        "茶金",
+        "我們與惡的距離",
+        "做工的人",
+        "火神的眼淚"
+      ],
+      "correctIndex": 1,
+      "explanation": "《我們與惡的距離》由呂蒔媛編劇、林君陽執導，深刻探討隨機殺人事件後的加害者與受害者家屬、媒體自律與思覺失調等議題，橫掃金鐘 54 多項大獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-45-yjth",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "在現代生成式人工智慧與大型語言模型（LLM）的訓練對齊中，OpenAI 於 ChatGPT 核心所採用、藉由人類偏好反饋進行引導的關鍵技術簡稱為何？",
+      "options": [
+        "RLHF",
+        "GAN",
+        "CNN",
+        "LSTM"
+      ],
+      "correctIndex": 0,
+      "explanation": "RLHF（Reinforcement Learning from Human Feedback，人類回饋強化學習）透過訓練獎勵模型評估人類偏好，引導模型生成更安全、有益且符合人類意圖的回答。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-46-ixhx",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "2017 年隨 Nintendo Switch 主機同步發行，榮獲該年度 The Game Awards（TGA）「年度最佳遊戲（Game of the Year）」，開創開放世界極高自由度的新典範之作是哪一款？",
+      "options": [
+        "超級瑪利歐 奧德賽",
+        "異度神劍2",
+        "斯普拉遁2",
+        "薩爾達傳說 曠野之息"
+      ],
+      "correctIndex": 3,
+      "explanation": "《薩爾達傳說 曠野之息》（The Legend of Zelda: Breath of the Wild）以無縫大地圖與物理解謎機制震撼全球遊戲界，斬獲 2017 年 TGA 年度最佳遊戲等多項殊榮。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-47-ms4i",
+      "subject": "自然",
+      "stage": "大學",
+      "question": "奧地利物理學家埃爾溫·薛丁格於 1935 年提出著名的「薛丁格的貓」思想實驗，其最初的主要目的是為了質疑並反駁哪一個量子力學主流學派詮釋在宏觀世界下的推論矛盾？",
+      "options": [
+        "多世界詮釋 (Many-Worlds)",
+        "哥本哈根詮釋 (Copenhagen interpretation)",
+        "導航波理論 (De Broglie–Bohm)",
+        "客觀塌縮理論 (GRW)"
+      ],
+      "correctIndex": 1,
+      "explanation": "薛丁格提出「薛丁格的貓」思想實驗，旨在批判波耳等人的哥本哈根詮釋，指出若將微觀量子疊加態直接套用到宏觀世界，會導出貓同時處於「既死又活」的荒謬矛盾。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-48-lmhs",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣特有的消費開獎福利「統一發票」，主要是由財政部在單數月份（1、3、5、7、9、11 月）的幾號開出上一期中獎號碼？",
+      "options": [
+        "15 號",
+        "20 號",
+        "25 號",
+        "30 號"
+      ],
+      "correctIndex": 2,
+      "explanation": "台灣統一發票固定於每單數月的 25 日開獎，供民眾核對前兩個月份所累積的統一發票中獎號碼。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-49-nr4c",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2008 年由魏德聖執導、以恆春半島為背景，創下全台超過 5.3 億元票房紀錄並榮獲第 45 屆金馬獎多項大獎，掀起全台國片復興浪潮的代表作是哪一部？",
+      "options": [
+        "海角七號",
+        "艋舺",
+        "賽德克·巴萊",
+        "總舖師"
+      ],
+      "correctIndex": 0,
+      "explanation": "《海角七號》於 2008 年上映，以小人物幽默與台日跨世代愛情掀起全台觀影狂潮，創下 5.3 億元票房奇蹟，至今仍為台灣影史國片票房冠軍。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-50-1zlf",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "全球銷量突破 2,000 萬套、榮獲 The Game Awards 2022「年度最佳遊戲（GOTY）」，由日本 FromSoftware 與奇幻作家喬治·R·R·馬丁共同構築龐大交界地神話的動作角色扮演遊戲是哪一款？",
+      "options": [
+        "隻狼：暗影雙死",
+        "黑暗靈魂III",
+        "血源詛咒",
+        "艾爾登法環 (Elden Ring)"
+      ],
+      "correctIndex": 3,
+      "explanation": "由宮崎英高領銜開發的《艾爾登法環》（Elden Ring）於 2022 年推出，以宏大的開放世界與深刻破碎的神話世界觀橫掃 TGA 2022 年度最佳遊戲。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-51-a0zm",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "在區塊鏈技術演進中，全球市值第二大的加密貨幣網路「以太坊（Ethereum）」於 2022 年 9 月完成歷史性的「合併（The Merge）」，正式轉型為哪種共識機制？",
+      "options": [
+        "歷史證明 (PoH)",
+        "權益證明 (PoS)",
+        "空間證明 (PoSpace)",
+        "授權股權證明 (DPoS)"
+      ],
+      "correctIndex": 1,
+      "explanation": "以太坊於 2022 年 9 月 15 日完成「The Merge」，全面從工作量證明（PoW）轉向權益證明（Proof-of-Stake, PoS），將全網能源消耗大幅降低約 99.95%。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-52-yzid",
+      "subject": "自然",
+      "stage": "大學",
+      "question": "在天體物理學與恆星演化理論中，非自轉白矮星能夠抵抗重力塌縮的最大質量極限被稱為「錢德拉塞卡極限」，其數值約為多少倍太陽質量？",
+      "options": [
+        "1.44 倍",
+        "2.17 倍",
+        "3.00 倍",
+        "0.85 倍"
+      ],
+      "correctIndex": 0,
+      "explanation": "印度裔天體物理學家錢德拉塞卡計算出電子簡併壓力所能支撐的最大白矮星質量上限約為 1.44 個太陽質量（M☉），超過此極限將進一步塌縮為中子星或黑洞。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-53-atf7",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣揚名國際的經典國民飲品「珍珠奶茶」，其中口感 Q 彈的黑色「珍珠（粉圓）」，主要是由哪一種植物的澱粉所製成？",
+      "options": [
+        "馬鈴薯",
+        "樹薯（木薯）",
+        "小麥",
+        "綠豆"
+      ],
+      "correctIndex": 1,
+      "explanation": "珍珠（粉圓）的主要原料為樹薯粉（木薯澱粉），加水揉製成圓珠並以黑糖或焦糖熬煮後，即成為 Q 彈有嚼勁的黑色粉圓。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-54-4vl6",
+      "subject": "體育運動",
+      "stage": "國中",
+      "question": "台灣羽球傳奇球后戴資穎在職業生涯締造多項歷史紀錄，請問她在世界羽聯（BWF）女單世界排名第一的累計週數長達多少週，創下女單史上最長紀錄？",
+      "options": [
+        "214 週",
+        "186 週",
+        "152 週",
+        "250 週"
+      ],
+      "correctIndex": 0,
+      "explanation": "戴資穎自 2016 年底首度登頂世界球后以來，生涯累計在位達 214 週，創下 BWF 羽球女單史上累計週數最長的球后紀錄。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-55-g21w",
+      "subject": "流行音樂",
+      "stage": "高中",
+      "question": "台灣搖滾天團「五月天（Mayday）」於 1999 年發行《五月天第一張創作專輯》正式出道，其中收錄並以台灣常見男女名字描寫青春愛情、傳唱至今的經典台語代表作是哪一首？",
+      "options": [
+        "溫柔",
+        "憨人",
+        "倔強",
+        "志明與春嬌"
+      ],
+      "correctIndex": 3,
+      "explanation": "《志明與春嬌》收錄於五月天 1999 年發行的《五月天第一張創作專輯》，成為五月天最具代表性的台語成名曲之一；《溫柔》與《憨人》則收錄於 2000 年第二張專輯《愛情萬歲》。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-56-qgzf",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家鳥山明經典作品《七龍珠》中，來自那美克星的地球「天神」當年為了繼任神位，將體內的邪念分離出去後誕生了哪一個反派角色？",
+      "options": [
+        "弗利沙",
+        "賽魯",
+        "比克大魔王",
+        "魔人普烏"
+      ],
+      "correctIndex": 2,
+      "explanation": "地球的天神原為那美克星的龍族天才，為了成為地球的神而將體內邪惡之心分離出來，該邪惡分身即為「比克大魔王」，兩者性命相連。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-57-l5uh",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在 AI 代理人（AI Agent）與大型語言模型生態中，由 Anthropic 於 2024 年 11 月開源提出、旨在標準化 AI 模型與外部資料源及工具雙向連接的開放協定，其英文簡稱為何？",
+      "options": [
+        "gRPC",
+        "GraphQL",
+        "MCP",
+        "OAuth"
+      ],
+      "correctIndex": 2,
+      "explanation": "MCP（Model Context Protocol，模型上下文協定）由 Anthropic 於 2024 年 11 月開源推出，被喻為 AI 應用的通用連接介面，讓語言模型能以統一標準串接本地資料與外部工具。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-58-qoib",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣開車上路時，代表「國道高速公路」的交通路線編號標誌，外觀採用哪一種象徵國花的形狀？",
+      "options": [
+        "圓形",
+        "三角形",
+        "梅花形",
+        "盾牌形"
+      ],
+      "correctIndex": 2,
+      "explanation": "台灣國道路線編號標誌採用「梅花形」（綠底白字或白底黑字），象徵中華民國國花梅花；盾牌形則代表省道與快速公路。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-59-jzcq",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2021 年引發全台現象級追劇熱潮、由連奕琦執導，林心如與楊謹華領銜主演，以 1988 年台北條通日式酒店為背景的懸疑推理台劇是哪一部？",
+      "options": [
+        "一把青",
+        "華燈初上",
+        "天橋上的魔術師",
+        "俗女養成記"
+      ],
+      "correctIndex": 1,
+      "explanation": "《華燈初上》以 1980 年代台北條通日式酒店「光」為舞台，以一起無名女屍命案串聯媽媽桑與小姐們的愛恨情仇，引發全民追兇話題。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-60-thfu",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本超人氣連載漫畫《航海王》（ONE PIECE）中，主角魯夫所吃下的「橡膠果實」在和之國篇覺醒五檔時，世界政府揭曉其動物系幻獸種的真正名稱為何？",
+      "options": [
+        "人人果實 幻獸種 大佛型態",
+        "鳥鳥果實 幻獸種 不死鳥型態",
+        "蛇蛇果實 幻獸種 八岐大蛇型態",
+        "人人果實 幻獸種 尼卡型態"
+      ],
+      "correctIndex": 3,
+      "explanation": "在《航海王》第 1044 話中，五老星證實橡膠果實的真實身分為「人人果實 幻獸種 尼卡型態」，食用者會獲得太陽神尼卡般自由伸縮與戰鬥的能力。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-61-olto",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "美國職棒大聯盟（MLB）超級球星大谷翔平於 2024 年賽季效力道奇隊期間，創下大聯盟百年歷史首位達成的哪項空前紀錄？",
+      "options": [
+        "50 轟 50 盜",
+        "40 轟 40 盜",
+        "60 轟 40 盜",
+        "45 轟 55 盜"
+      ],
+      "correctIndex": 0,
+      "explanation": "大谷翔平於 2024 年 9 月 19 日單場 6 安 3 轟 2 盜，成為 MLB 歷史上第一位達成單季「50 轟 50 盜」壯舉的球員，整季最終累積 54 轟 59 盜。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-62-e6qr",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在現代深度學習與電腦視覺領域中，何愷明等人於 2015 年提出、透過「殘差連接（Residual Connection）」成功訓練超深神經網路並奪得 ImageNet 冠軍的經典網路架構為何？",
+      "options": [
+        "ResNet",
+        "AlexNet",
+        "VGGNet",
+        "InceptionNet"
+      ],
+      "correctIndex": 0,
+      "explanation": "何愷明等人於 2015 年發表的《Deep Residual Learning for Image Recognition》提出殘差網路（ResNet），突破深層網路梯度消失難題，成為當代深度學習基石架構。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-63-paud",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣傳統菜市場與水果攤常用的質量度量衡「台斤」，在換算為公制公克（g）時，法定「一台斤」等於多少公克？",
+      "options": [
+        "500 公克",
+        "600 公克",
+        "1000 公克",
+        "800 公克"
+      ],
+      "correctIndex": 1,
+      "explanation": "台灣法定度量衡規定 1 台斤等於 16 台兩，換算為公制正好為 600 公克（中國大陸市斤則為 500 公克）。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-64-g6c9",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "華語流行歌壇天后孫燕姿於 2000 年發行首張同名專輯出道，其中改編自台灣經典民謠並讓她奪得第 12 屆金曲獎最佳新人獎的成名代表作是哪一首？",
+      "options": [
+        "天黑黑",
+        "超快感",
+        "綠光",
+        "開始懂了"
+      ],
+      "correctIndex": 0,
+      "explanation": "孫燕姿以首支主打單曲《天黑黑》（改編自閩南語童謠）迅速紅遍全亞洲，並於第 12 屆金曲獎榮獲最佳新人獎殊榮。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-65-wfle",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本超人氣動漫《鬼滅之刃》中，主角竈門炭治郎初期修煉的呼吸法為「水之呼吸」，其長年配戴天狗面具的培育者兼前任水柱師父是誰？",
+      "options": [
+        "富岡義勇",
+        "煉獄杏壽郎",
+        "桑島慈悟郎",
+        "鱗瀧左近次"
+      ],
+      "correctIndex": 3,
+      "explanation": "鱗瀧左近次為鬼殺隊前任水柱，長年隱居狹霧山擔任「育手」，指導炭治郎與富岡義勇等人掌握水之呼吸；桑島慈悟郎則為善逸的師父（前任鳴柱）。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-66-544w",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣「桌球教父」莊智淵自 2004 年雅典奧運首度參賽，至 2024 年巴黎奧運代表出戰男子團體賽，寫下個人生涯連續參加幾屆奧運的台灣體壇空前紀錄？",
+      "options": [
+        "4 屆",
+        "5 屆",
+        "6 屆",
+        "7 屆"
+      ],
+      "correctIndex": 2,
+      "explanation": "莊智淵自 2004 雅典、2008 北京、2012 倫敦、2016 里約、2020 東京至 2024 巴黎奧運，連續出戰 6 屆奧運，為台灣奧運史上出賽屆數最多的傳奇運動員。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-67-umjx",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在現代分散式系統中，由史丹佛大學學者於 2014 年提出，旨在簡化 Paxos 並廣泛應用於 Kubernetes etcd 的高容錯共識演算法為何？",
+      "options": [
+        "Raft",
+        "Zab",
+        "PBFT",
+        "PoW"
+      ],
+      "correctIndex": 0,
+      "explanation": "Diego Ongaro 等人於 2014 年發表的論文《In Search of an Understandable Consensus Algorithm》提出 Raft 演算法，將共識機制分解為 Leader 選舉與日誌複製，大幅提升系統可維護性。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-68-fm3s",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣日常寄送信件包裹所填寫的「郵遞區號」，其中由中華郵政編訂的前三碼數字代表的是什麼？",
+      "options": [
+        "行政區（鄉鎮市區）",
+        "投遞段編號",
+        "郵局支局代碼",
+        "大宗收件人編號"
+      ],
+      "correctIndex": 0,
+      "explanation": "台灣郵遞區號前三碼代表行政區（直轄市、市、縣轄之鄉鎮市區），後三碼則為投遞段或大宗郵件收件人代碼。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-69-fbsh",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣流行音樂教父羅大佑於 1982 年發行首張個人創作專輯，以黑色墨鏡造型與深刻社會批判歌詞撼動全台歌壇，在「台灣流行音樂百張最佳專輯」中高居榜首的名作是哪一張？",
+      "options": [
+        "童年",
+        "之乎者也",
+        "未來的主人翁",
+        "光陰的故事"
+      ],
+      "correctIndex": 1,
+      "explanation": "《之乎者也》為羅大佑於 1982 年推出的首張個人專輯，收錄〈鹿港小鎮〉、〈光陰的故事〉等名曲，被譽為翻轉華語流行音樂史的劃時代巨作。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-70-hfqt",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "全球現象級日本漫畫作品《進擊的巨人》中，九大巨人之中哪一個巨人擁有能夠窺視「未來繼承者記憶」的獨特專屬能力？",
+      "options": [
+        "超大型巨人",
+        "鎧甲巨人",
+        "進擊的巨人",
+        "野獸巨人"
+      ],
+      "correctIndex": 2,
+      "explanation": "在《進擊的巨人》第 121 話中揭露，進擊的巨人每一代繼承者皆追求自由，且是唯一能跨越時間道路窺視未來繼承者記憶的特殊巨人。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-71-79tp",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣「舉重女神」郭婞淳於 2024 年巴黎奧運女子舉重 59 公斤級克服傷勢奪得銅牌，成為台灣奧運史上首位達成哪項紀錄的運動員？",
+      "options": [
+        "單屆打破三項世界紀錄",
+        "連續四屆出戰奧運",
+        "獲得兩面奧運金牌",
+        "連續三屆奧運奪牌"
+      ],
+      "correctIndex": 3,
+      "explanation": "郭婞淳於 2016 里約奧運奪銅、2020 東京奧運摘金、2024 巴黎奧運再奪銅，成為台灣奧運史上首位連續三屆皆奪得獎牌的傳奇選手。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-72-3e9l",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在現代密碼學與網路安全中，由 Rivest、Shamir 與 Adleman 於 1977 年提出、其安全性基於「極大整數因數分解之困難度」的經典非對稱加密演算法為何？",
+      "options": [
+        "RSA",
+        "AES",
+        "SHA-256",
+        "ECC"
+      ],
+      "correctIndex": 0,
+      "explanation": "RSA 演算法利用兩大質數相乘極易、但分解其乘積極難的單向陷門函數原理，為現代網際網路 SSL/TLS 安全通訊與數位簽章的基礎基石。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-73-62y7",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣遇到火災搶救或緊急醫療救護需求時，應優先撥打內政部消防署的哪一個三碼緊急報案專線？",
+      "options": [
+        "110",
+        "113",
+        "119",
+        "165"
+      ],
+      "correctIndex": 2,
+      "explanation": "119 為台灣消防機關提供民眾於火災、急難救助與緊急救護發生時的 24 小時報案專線；110 為警察報案專線、113 為保護專線、165 為反詐騙專線。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-74-3qam",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2019 年改編自赤燭遊戲同名暢銷國產恐怖解謎電玩、由徐漢強執導，並榮獲第 56 屆金馬獎「最佳新導演」與「最佳改編劇本」等 5 項大獎的台灣電影是哪一部？",
+      "options": [
+        "返校",
+        "咒",
+        "紅衣小女孩",
+        "鬼才之道"
+      ],
+      "correctIndex": 0,
+      "explanation": "電影《返校》改編自赤燭遊戲同名作品，於 2019 年上映後創下全台 2.6 億元票房，並於第 56 屆金馬獎一舉奪下最佳新導演、最佳改編劇本等 5 項大獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-75-edq7",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家井上雄彥經典籃球作品《灌籃高手》中，湘北高中在全國大賽對決衛冕軍「山王工業」的最後一秒，主角櫻木花道接獲哪位隊友的傳球投進壓哨絕殺跳投？",
+      "options": [
+        "宮城良田",
+        "流川楓",
+        "三井壽",
+        "赤木剛憲"
+      ],
+      "correctIndex": 1,
+      "explanation": "在湘北對戰山王工業的最後關頭，流川楓突破防守包夾時注意到空檔的櫻木花道並將球傳給他，助攻櫻木投進絕殺中距離跳投，助湘北以 79:78 險勝。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-76-sxy2",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "「台灣拳后」林郁婷於 2024 年巴黎奧運女子拳擊哪一個量級決賽中以 5:0 完勝奪金，為台灣奪下奧運史上首面拳擊金牌並完成生涯大滿貫？",
+      "options": [
+        "50 公斤級",
+        "54 公斤級",
+        "60 公斤級",
+        "57 公斤級"
+      ],
+      "correctIndex": 3,
+      "explanation": "林郁婷於 2024 巴黎奧運女子拳擊 57 公斤級（羽量級）決賽以 5:0 擊敗波蘭選手奪金，締造台灣史上首面奧運拳擊金牌與生涯大滿貫紀錄。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-77-wp6e",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在大型語言模型（LLM）應用中，由 Patrick Lewis 等人於 2020 年發表論文提出，透過先從外部知識庫檢索相關文件再交由模型生成回答、以降低幻覺的技術簡稱為何？",
+      "options": [
+        "LoRA",
+        "MoE",
+        "RAG",
+        "RLHF"
+      ],
+      "correctIndex": 2,
+      "explanation": "RAG（Retrieval-Augmented Generation，檢索增強生成）由 Patrick Lewis 等人於 2020 年提出，能結合預訓練參數記憶與外部非參數向量檢索知識庫，提升回答準確度。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-78-wx76",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣端午節美食素有「南煮北蒸」之分，其中先將糯米與配料拌炒入味後再包入竹葉隔水蒸熟，口感粒粒分明有如「竹葉包油飯」的是哪一種粽子？",
+      "options": [
+        "南部粽",
+        "北部粽",
+        "鹼粽",
+        "湖州粽"
+      ],
+      "correctIndex": 1,
+      "explanation": "台灣北部粽會先將糯米與醬汁配料炒至熟或半熟，包入粽葉後隔水蒸熟，米粒較為分明 Q 彈；南部粽則多以生糯米包餡後直接放入滾水中水煮至熟透。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-79-bzhy",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣搖滾天王「伍佰 & China Blue」於 2006 年發行專輯《純真年代》，其中哪一首結合招牌「花朵舞」手勢、成為各大尾牙與跨年晚會全場帶動跳的國民神曲？",
+      "options": [
+        "妳是我的花朵",
+        "背叛",
+        "痛哭的人",
+        "被動"
+      ],
+      "correctIndex": 0,
+      "explanation": "〈妳是我的花朵〉收錄於伍佰 & China Blue 2006 年發行的國語專輯《純真年代》，結合復古迪斯可節奏與招牌「花朵舞」動作，成為傳唱全場的派對神曲。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-80-bfhh",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "2023 年橫掃 The Game Awards（TGA）「年度最佳遊戲（GOTY）」等 6 項大獎，由比利時拉瑞安工作室開發、基於《龍與地下城（D&D）》規則的正統角色扮演遊戲是哪一款？",
+      "options": [
+        "巫師3：狂獵",
+        "暗黑破壞神IV",
+        "柏德之門3 (Baldur's Gate 3)",
+        "星空 (Starfield)"
+      ],
+      "correctIndex": 2,
+      "explanation": "《柏德之門3》（Baldur's Gate 3）於 2023 年推出正式版，憑藉極高自由度的分支劇情與深度 D&D 回合制戰術體驗，奪下 TGA 2023 年度最佳遊戲等 6 項大獎。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-81-9a7q",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣「鞍馬王子」李智凱於 2020 東京奧運體操男子鞍馬決賽以完美「湯瑪士迴旋」奪得台灣體操首面奧運銀牌，他幼年時曾因出演哪一部台灣紀錄片而以「菜市場凱」聞名？",
+      "options": [
+        "看見台灣",
+        "翻滾吧！男孩",
+        "奇蹟的夏天",
+        "無米樂"
+      ],
+      "correctIndex": 1,
+      "explanation": "李智凱幼年接受體操訓練的過程曾被林育賢導演拍成 2005 年紀錄片《翻滾吧！男孩》，片中暱稱「菜市場凱」的他苦練 16 年後成功站上東京奧運頒獎台奪銀。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-82-2r4y",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在大型語言模型（LLM）參數高效微調技術中，由 Edward Hu 等人於 2021 年提出、透過凍結預訓練權重並注入可訓練「低秩分解矩陣」以大幅節省顯存的方法簡稱為何？",
+      "options": [
+        "FlashAttention",
+        "Word2Vec",
+        "Dropout",
+        "LoRA"
+      ],
+      "correctIndex": 3,
+      "explanation": "LoRA（Low-Rank Adaptation，低秩自適應）由 Edward Hu 等人於 2021 年提出，透過訓練低秩矩陣取代全參數微調，能大幅降低訓練參數量與 GPU 顯存需求。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-83-icbi",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣現行流通的新臺幣「壹仟圓（1,000 元）」藍色紙鈔，正面為小學生上課圖像，請問背面除了玉山主峰外，還印有哪一種台灣特有種保育類鳥類？",
+      "options": [
+        "台灣藍鵲",
+        "帝雉（黑長尾雉）",
+        "藍腹鷴",
+        "黑面琵鷺"
+      ],
+      "correctIndex": 1,
+      "explanation": "新臺幣壹仟圓券正面以教育（小學生群像）為主題，背面則搭配玉山主峰與台灣特有種保育鳥類「帝雉（黑長尾雉）」。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-84-b8mf",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2019 年推出、由柯佳嬿與許光漢主演，劇中以隨身聽播放伍佰經典名曲〈Last Dance〉卡帶作為穿越時空關鍵媒介，並榮獲第 55 屆金鐘獎「戲劇節目獎」的現象級台劇是哪一部？",
+      "options": [
+        "想見你",
+        "我可能不會愛你",
+        "敗犬女王",
+        "16個夏天"
+      ],
+      "correctIndex": 0,
+      "explanation": "《想見你》結合穿越推理與青春愛情，劇中主角聽著伍佰〈Last Dance〉卡帶穿越回 1998 年，掀起全亞洲追劇熱潮並勇奪第 55 屆金鐘獎戲劇節目獎與女主角獎等 4 項大獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-85-tteg",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "2024 年 8 月發售、由「遊戲科學（Game Science）」以 Unreal Engine 5 開發，改編自古典小說《西遊記》並創下 Steam 單機遊戲同時上線人數突破 220 萬人紀錄的動作角色扮演遊戲是哪一款？",
+      "options": [
+        "臥龍：蒼天隕落",
+        "軒轅劍柒",
+        "古劍奇譚三",
+        "黑神話：悟空"
+      ],
+      "correctIndex": 3,
+      "explanation": "《黑神話：悟空》於 2024 年 8 月 20 日正式推出，玩家扮演「天命人」踏上西遊探尋之路，上市首日即創下 Steam 同時上線人數超過 220 萬人的單機遊戲紀錄。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-86-dcw8",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "中華職棒（CPBL）傳奇球星「大師兄」林智勝於 2023 年達成中職史上首位「生涯 300 轟」里程碑，他在 2022 年敲出第 290 轟時，正式超越了哪位前輩保持的 289 轟聯盟紀錄？",
+      "options": [
+        "彭政閔",
+        "陳金鋒",
+        "張泰山",
+        "謝佳賢"
+      ],
+      "correctIndex": 2,
+      "explanation": "林智勝於 2021 年底追平「森林王子」張泰山保持的中職生涯 289 轟紀錄，並於 2022 年開季敲出第 290 轟獨居歷史全壘打王，更於 2023 年成為中職史上首位達成 300 轟的球員。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-87-5btk",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在 Transformer 與大型語言模型硬體加速中，由史丹佛學者 Tri Dao 等人於 2022 年提出、透過「I/O 感知」分塊運算減少 GPU HBM 記憶體讀寫次數以大幅加速注意力計算的演算法為何？",
+      "options": [
+        "Beam Search",
+        "BatchNorm",
+        "FlashAttention",
+        "WordPiece"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tri Dao 等人於 2022 年發表論文《FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness》，利用 GPU SRAM 分塊（Tiling）避免重複讀寫 HBM，實現無損精度的數倍加速。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-88-fzvq",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣現行流通的新臺幣「伍佰圓（500 元）」深咖啡色紙鈔，正面圖案為少棒運動，請問背面除了大霸尖山外，還印有哪一種台灣保育類動物？",
+      "options": [
+        "台灣黑熊",
+        "櫻花鉤吻鮭",
+        "台灣梅花鹿",
+        "石虎"
+      ],
+      "correctIndex": 2,
+      "explanation": "新臺幣伍佰圓券正面以體育（少棒隊）為主題，背面則以本土景觀「大霸尖山」與生態保育動物「台灣梅花鹿」為主題。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-89-gmg4",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣流行歌壇天后蔡依林（Jolin）於 2018 年底發行專輯《Ugly Beauty》，其中探討葉永鋕事件與性別平權、並榮獲第 30 屆金曲獎「年度歌曲獎」的代表作是哪一首？",
+      "options": [
+        "大藝術家",
+        "玫瑰少年",
+        "怪美的",
+        "舞孃"
+      ],
+      "correctIndex": 1,
+      "explanation": "蔡依林與五月天阿信共同填詞的〈玫瑰少年〉收錄於 2018 年專輯《Ugly Beauty》，傳遞尊重多元性別理念，並奪下 2019 年第 30 屆金曲獎年度歌曲獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-90-6col",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "由山田鐘人原作、阿部司作畫，以「勇者欣梅爾一行人打倒魔王凱旋歸來之後」為故事起點，探討長壽精靈與人類時間記憶的奇幻人氣動漫名作是哪一部？",
+      "options": [
+        "葬送的芙莉蓮",
+        "迷宮飯",
+        "無職轉生",
+        "藥師少女的獨語"
+      ],
+      "correctIndex": 0,
+      "explanation": "《葬送的芙莉蓮》以勇者小隊討伐魔王後的後日談展開，描寫活了上千年的精靈魔法使芙莉蓮在勇者欣梅爾逝世後，帶著弟子費倫與修塔爾克重新認識人類情感的旅程。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-91-ples",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣「百搭天后」謝淑薇於 2024 年澳洲網球公開賽包辦女雙與混雙雙料冠軍，累計她個人職業生涯共奪下幾座大滿貫「女子雙打」冠軍金盃？",
+      "options": [
+        "5 座",
+        "6 座",
+        "8 座",
+        "7 座"
+      ],
+      "correctIndex": 3,
+      "explanation": "謝淑薇生涯共奪下 4 座溫網女雙冠軍、2 座法網女雙冠軍與 1 座澳網女雙冠軍，累計共 7 座大滿貫女子雙打冠軍（另加上 2024 澳網與溫網 2 座混雙冠軍，生涯共 9 座大滿貫金盃）。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-92-ma61",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在當代超大型語言模型（LLM）架構中，透過「門控路由（Gating Router）」在每次推論時僅動態激活少數子網路，以兼顧龐大總參數量與低推論成本的稀疏架構簡稱為何？",
+      "options": [
+        "RNN",
+        "MoE",
+        "VAE",
+        "GAN"
+      ],
+      "correctIndex": 1,
+      "explanation": "MoE（Mixture of Experts，混合專家模型）由 Shazeer 等人於 2017 年引入深度學習大語言模型，每次前向傳播僅激活少數專家網路（Experts），大幅提升大型模型訓練與推論效率。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-93-p77f",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣現行流通的新臺幣「貳仟圓（2,000 元）」紫色紙鈔，正面圖案為人造衛星與科技主題，請問背面除了南湖大山外，還印有哪一種被譽為「台灣國寶魚」的特有保育類魚類？",
+      "options": [
+        "台灣鯛",
+        "櫻花鉤吻鮭",
+        "虱目魚",
+        "高身鯝魚"
+      ],
+      "correctIndex": 1,
+      "explanation": "新臺幣貳仟圓券正面以科技（中華衛星一號、碟形天線）為主題，背面則搭配「南湖大山」與台灣特有亞種國寶魚「台灣櫻花鉤吻鮭」。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-94-pqly",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2023 年上映、由程偉豪執導，許光漢、林柏宏與王淨主演，結合台灣傳統「冥婚」習俗與警匪動作喜劇並代表台灣角逐第 96 屆奧斯卡最佳國際影片的現象級國片是哪一部？",
+      "options": [
+        "關於我和鬼變成家人的那件事",
+        "月老",
+        "當男人戀愛時",
+        "周處除三害"
+      ],
+      "correctIndex": 0,
+      "explanation": "《關於我和鬼變成家人的那件事》於 2023 年上映，將傳統冥婚習俗與現代性別議題結合，創下全台 3.63 億元票房並代表台灣角逐第 96 屆奧斯卡金像獎最佳國際影片。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-95-522s",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本卡普空（Capcom）於 1991 年推出、奠定現代對戰格鬥遊戲基石的《快打旋風II》（Street Fighter II）中，主角隆（Ryu）與肯（Ken）雙手向前推發氣功波的招牌必殺技名稱為何？",
+      "options": [
+        "昇龍拳",
+        "龍卷旋風腳",
+        "音速手刀",
+        "波動拳"
+      ],
+      "correctIndex": 3,
+      "explanation": "「波動拳（Hadouken）」為隆與肯將氣凝聚於雙掌向前發出的遠距離飛行道具必殺技（指令為 ↓↘→ + 拳），與對空技「昇龍拳」、突進技「龍卷旋風腳」並列為暗殺拳流派三大絕招。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-96-brbn",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "被譽為「台灣飛人」的籃球傳奇名將陳信安於 2002 年獲邀參加美國職籃（NBA）哪一支球隊的季前訓練營並於熱身賽登場得分，成為史上第一位在 NBA 熱身賽出賽的台灣球員？",
+      "options": [
+        "休士頓火箭",
+        "洛杉磯湖人",
+        "沙加緬度國王",
+        "達拉斯獨行俠"
+      ],
+      "correctIndex": 2,
+      "explanation": "陳信安於 2002 年受邀參加 NBA 沙加緬度國王隊（Sacramento Kings）季前訓練營，並於 10 月 9 日出戰達拉斯小牛（現獨行俠）的熱身賽登場得分，創下台灣籃壇挑戰 NBA 的里程碑。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-97-w89x",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在大型語言模型（LLM）推論與提示工程中，由 Google 研究團隊 Jason Wei 等人於 2022 年發表論文提出，透過引導模型先輸出「逐步推理過程」以顯著提升複雜邏輯與算術解題表現的技術為何？",
+      "options": [
+        "思維鏈 (Chain-of-Thought)",
+        "零樣本學習 (Zero-Shot)",
+        "知識蒸餾 (Knowledge Distillation)",
+        "對抗訓練 (Adversarial Training)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jason Wei 等人於 2022 年發表的論文《Chain-of-Thought Prompting Elicits Reasoning in Large Knowledge Models》提出思維鏈（CoT），讓模型透過中間推理步驟拆解問題，大幅強化複雜邏輯推論能力。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-98-h620",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣現行流通的新臺幣「壹佰圓（100 元）」紅色紙鈔，正面圖案為國父孫中山先生肖像，請問背面印製的陽明山知名建築物是什麼？",
+      "options": [
+        "總統府",
+        "中正紀念堂",
+        "陽明山中山樓",
+        "圓山大飯店"
+      ],
+      "correctIndex": 2,
+      "explanation": "新臺幣壹佰圓券正面為國父肖像，背面主題為位於台北市陽明山的「陽明山中山樓」；貳佰圓綠色紙鈔背面則為總統府。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-99-1dno",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "2015 年隨台灣校園青春電影《我的少女時代》上映而紅遍全亞洲、由田馥甄（Hebe）深情獻唱，並成為首支在 YouTube 點閱破億的華語經典歌曲是哪一首？",
+      "options": [
+        "小幸運",
+        "寂寞寂寞就好",
+        "魔鬼中的天使",
+        "日常"
+      ],
+      "correctIndex": 0,
+      "explanation": "〈小幸運〉為 2015 年電影《我的少女時代》主題曲，由徐世珍、吳輝福填詞，JerryC 作曲，田馥甄演唱，入圍第 52 屆金馬獎最佳原創電影歌曲與第 27 屆金曲獎最佳年度歌曲獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-100-o9zl",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家高橋和希創作的經典卡牌動漫《遊戲王》（Yu-Gi-Oh!）中，主角武藤遊戲的宿敵「海馬瀨人」最引以為傲、原作設定全世界僅有 4 張（其中 1 張被他撕毀）的傳奇王牌怪獸卡是什麼？",
+      "options": [
+        "黑魔導",
+        "真紅眼黑龍",
+        "歐西里斯的天空龍",
+        "青眼白龍"
+      ],
+      "correctIndex": 3,
+      "explanation": "「青眼白龍」攻擊力高達 3000、守備力 2500，是海馬瀨人的靈魂王牌卡；原作中全球僅存 4 張，海馬在獲得其中 3 張後將武藤雙六持有的第 4 張撕毀，以確保無人能對他使用。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-101-nzoa",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "「台灣巨砲」陳金鋒於 2002 年 9 月 14 日完成美國職棒大聯盟（MLB）生涯初登場，成為史上第一位站上 MLB 殿堂的台灣球員，當時他效力於哪一支球隊？",
+      "options": [
+        "紐約洋基",
+        "洛杉磯道奇",
+        "波士頓紅襪",
+        "西雅圖水手"
+      ],
+      "correctIndex": 1,
+      "explanation": "陳金鋒於 1999 年與美國職棒洛杉磯道奇隊簽約，並於 2002 年 9 月 14 日代表道奇隊首度升上大聯盟出賽並獲得保送得分，開啟台灣球員挑戰 MLB 的先河。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-102-3sy2",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在現代生成式 AI 圖像合成技術中，由 Jonathan Ho 等人於 2020 年發表論文提出、透過「前向逐步加噪」與「反向逐步去噪」馬可夫鏈生成高品質影像，奠定 Stable Diffusion 基礎的模型簡稱為何？",
+      "options": [
+        "DDPM",
+        "PixelRNN",
+        "StyleGAN",
+        "AlexNet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jonathan Ho 等人於 2020 年發表的《Denoising Diffusion Probabilistic Models》（去噪擴散機率模型，簡稱 DDPM）透過學習逆向去噪過程生成逼真影像，成為當代擴散生成模型的基石。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-103-shhw",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣搭乘台北捷運（MRT）轉乘各路線時，往返松山站與新店站的「松山新店線」，其路線代表色與英文代碼是什麼？",
+      "options": [
+        "紅線 (R)",
+        "藍線 (BL)",
+        "綠線 (G)",
+        "橘線 (O)"
+      ],
+      "correctIndex": 2,
+      "explanation": "台北捷運松山新店線代表色為綠色，路線代碼為 G（Green）；紅線（R）為淡水信義線、藍線（BL）為板南線、橘線（O）為中和新蘆線。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-104-t7xx",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2013 年榮獲第 50 屆金馬獎「最佳紀錄片」，由齊柏林導演全片以高空航拍視角記錄台灣美麗地景與環境傷痕，創下全台破 2 億元票房紀錄的代表作是哪一部？",
+      "options": [
+        "無米樂",
+        "看見台灣",
+        "老鷹想飛",
+        "十二夜"
+      ],
+      "correctIndex": 1,
+      "explanation": "《看見台灣》由齊柏林執導、吳念真旁白，於 2013 年上映後創下超過 2.2 億元票房，成為台灣影史最賣座紀錄片並榮獲第 50 屆金馬獎最佳紀錄片。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-105-rhx4",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家荒木飛呂彥名作《JoJo的奇妙冒險》第三部「星塵遠征軍」中，主角空條承太郎所擁有的「替身」，具備超高速精密打擊與後期覺醒時間暫停能力，其名稱為何？",
+      "options": [
+        "白金之星 (Star Platinum)",
+        "世界 (The World)",
+        "瘋狂鑽石 (Crazy Diamond)",
+        "黃金體驗 (Gold Experience)"
+      ],
+      "correctIndex": 0,
+      "explanation": "空條承太郎的替身為「白金之星（Star Platinum）」，經典出拳戰吼為「歐拉歐拉（ORA ORA）」，並在最終決戰覺醒與 DIO「世界」相同的時間暫停能力。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-106-y2yr",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣旅美棒球傳奇投手「沉默的王牌」王建民，於 2006 年與 2007 年效力美國職棒大聯盟（MLB）紐約洋基隊期間，連續兩個球季單季拿下幾場勝投，創下台灣投手大聯盟單季最多勝紀錄？",
+      "options": [
+        "15 勝",
+        "17 勝",
+        "20 勝",
+        "19 勝"
+      ],
+      "correctIndex": 3,
+      "explanation": "王建民於 2006 年與 2007 年效力紐約洋基隊時，憑藉招牌「伸卡球（Sinker）」連續兩年拿下單季 19 勝，其中 2006 年並列美聯勝投王並獲賽揚獎票選第二名。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-107-cmik",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在大型語言模型（LLM）推論加速系統中，由 UC Berkeley 學者 Woosuk Kwon 等人於 2023 年提出、借鑑作業系統虛擬記憶體「分頁」機制管理 KV Cache 並成為 vLLM 核心技術的演算法為何？",
+      "options": [
+        "Speculative Decoding",
+        "PagedAttention",
+        "ZeRO",
+        "Gradient Checkpointing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Woosuk Kwon 等人於 2023 年發表的《Efficient Memory Management for Large Language Model Serving with PagedAttention》將 KV Cache 切分為非連續記憶體區塊管理，消除顯存碎片浪費並大幅提升推論吞吐量。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-108-alsz",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣搭乘台鐵（臺灣鐵路）火車時，傳統列車若依車速與停靠站數分級，下列哪一種列車是票價費率最高、停靠站最少且速度最快的旗艦對號車種？",
+      "options": [
+        "區間車",
+        "復興號",
+        "莒光號",
+        "自強號"
+      ],
+      "correctIndex": 3,
+      "explanation": "自強號自 1978 年隨西部幹線電氣化投入營運，為台鐵目前最高等級、速度最快的對號列車車種（包含推拉式自強號、太魯閣號、普悠瑪號與 EMU3000 型新自強號）。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-109-1n9z",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "2020 年隨台灣電影《刻在你心底的名字》上映而傳唱全台、由盧廣仲演唱並奪下第 57 屆金馬獎「最佳原創電影歌曲」與第 32 屆金曲獎「年度歌曲獎」雙料大獎的代表作是哪一首？",
+      "options": [
+        "魚仔",
+        "刻在我心底的名字",
+        "幾分之幾",
+        "100種生活"
+      ],
+      "correctIndex": 1,
+      "explanation": "〈刻在我心底的名字〉由盧廣仲深情獻唱，先後榮獲第 57 屆金馬獎最佳原創電影歌曲與第 32 屆金曲獎年度歌曲獎，讓盧廣仲達成金馬、金鐘、金曲「三金滿貫」里程碑。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-110-64v5",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家藤本樹創作的黑暗奇幻名作《鏈鋸人》（Chainsaw Man）中，瀕死時與主角淀治立下契約並化為其心臟，讓淀治拉動胸口引擎拉環即可變身的橘色小狗外型惡魔夥伴叫什麼名字？",
+      "options": [
+        "波奇塔 (Pochita)",
+        "帕瓦 (Power)",
+        "瑪奇瑪 (Makima)",
+        "姬野 (Himeno)"
+      ],
+      "correctIndex": 0,
+      "explanation": "「鏈鋸惡魔」波奇塔（Pochita）外型有如頭頂長著鏈鋸的橘色小狗，在淀治遭到暗算分屍時以契約形式成為淀治的心臟，讓他獲得變身為鏈鋸人的力量。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-111-gvdw",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣桌球「黃金混雙」林昀儒與鄭怡靜於 2020 東京奧運（2021 年舉辦）勇奪桌球混合雙打銅牌，這是中華代表團在奧運桌球項目睽違多少年再度奪得獎牌，且為純本土培育選手首面奧運桌球獎牌？",
+      "options": [
+        "12 年",
+        "16 年",
+        "21 年",
+        "25 年"
+      ],
+      "correctIndex": 2,
+      "explanation": "台灣前一次在奧運桌球奪牌為 2000 年雪梨奧運陳靜奪銅；林昀儒與鄭怡靜於 2021 年東京奧運混雙銅牌戰以 4:0 擊敗法國組合，終結長達 21 年的奧運桌球獎牌荒。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-112-jot1",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在大型語言模型（LLM）對齊訓練中，由史丹佛大學 Rafael Rafailov 等人於 2023 年提出、無需訓練獨立獎勵模型與強化學習即可直接利用人類偏好數據優化語言模型的技術簡稱為何？",
+      "options": [
+        "PPO",
+        "DPO",
+        "BERT",
+        "AdamW"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rafael Rafailov 等人於 2023 年發表的《Direct Preference Optimization: Your Language Model is Secretly a Reward Model》提出直接偏好優化（DPO），將偏好對齊轉化為簡單穩定的分類損失優化。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-113-rcs9",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣現行流通的新臺幣「貳佰圓（200 元）」綠色紙鈔，正面圖案為先總統蔣中正肖像，請問背面印製的我國知名建築物是什麼？",
+      "options": [
+        "陽明山中山樓",
+        "總統府",
+        "國父紀念館",
+        "自由廣場牌樓"
+      ],
+      "correctIndex": 1,
+      "explanation": "新臺幣貳佰圓券以綠色為主墨色，正面為先總統蔣公坐像，背面主題則為「總統府」；壹佰圓紅色紙鈔背面則為陽明山中山樓。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-114-mje7",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2023 年播出、由林君陽執導，謝盈萱、黃健瑋與王淨等人主演，以政黨文宣幕僚為題材並奪下第 58 屆金鐘獎「迷你劇集獎」等 4 項大獎的現象級台劇是哪一部？",
+      "options": [
+        "人選之人—造浪者",
+        "國際橋牌社",
+        "鏡子森林",
+        "麻醉風暴"
+      ],
+      "correctIndex": 0,
+      "explanation": "《人選之人—造浪者》聚焦選舉背後的政治幕僚職人生活，劇中台詞「我們不要就這樣算了」引發社會廣泛共鳴，並榮獲第 58 屆金鐘獎迷你劇集獎與導演獎等 4 項大獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-115-oxqv",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家芥見下下創作的超人氣奇幻動漫《咒術迴戰》中，被譽為現代最強特級咒術師的「五條悟」，其所施展的領域展開名稱為何？",
+      "options": [
+        "伏魔御廚子",
+        "嵌合暗翳庭",
+        "蓋棺鐵圍山",
+        "無量空處"
+      ],
+      "correctIndex": 3,
+      "explanation": "五條悟的領域展開為「無量空處」，能將對手拉入無下限內側並強行灌入無限量的知覺與資訊，使敵人陷入大腦停擺無法行動的狀態；「伏魔御廚子」則為兩面宿儺的領域。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-116-4j26",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣高爾夫球傳奇球后曾雅妮於 2011 年登上世界排名第一並蟬聯 109 週球后，更以 22 歲之齡成為高球史上最年輕達成幾座 LPGA 大滿貫（五大賽）冠軍的球員？",
+      "options": [
+        "3 座",
+        "4 座",
+        "5 座",
+        "6 座"
+      ],
+      "correctIndex": 2,
+      "explanation": "曾雅妮於 2008 年至 2011 年間勇奪 5 座女子高爾夫大滿貫冠軍（包含 2 座 LPGA 錦標賽、1 座納比斯科錦標賽與 2 座英國女子公開賽），締造史上最年輕五座大滿貫得主紀錄。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-117-c183",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在電腦視覺與多模態 AI 領域中，由 OpenAI Alec Radford 等人於 2021 年提出、透過大規模「圖像—文字配對」對比學習實現零樣本圖像分類與跨模態檢索的模型簡稱為何？",
+      "options": [
+        "YOLO",
+        "U-Net",
+        "Mask R-CNN",
+        "CLIP"
+      ],
+      "correctIndex": 3,
+      "explanation": "Alec Radford 等人於 2021 年發表的《Learning Transferable Visual Models From Natural Language Supervision》提出 CLIP（對比語言—圖像預訓練），將影像與文字映射至共享語意空間，奠定現代多模態模型基礎。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-118-3qlm",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣現行流通的新臺幣「伍拾圓（50 元）」金色硬幣，正面為國父孫中山先生肖像，請問背面除了「50圓」與雙向隱藏字外，左右兩側環繞的植物圖案是什麼？",
+      "options": [
+        "梅花",
+        "蘭花",
+        "稻穗",
+        "竹子"
+      ],
+      "correctIndex": 2,
+      "explanation": "現行民國 91 年版新臺幣伍拾圓硬幣背面中央為「50」與「五十」字樣之隱藏防偽圖案，兩側則鑄有象徵豐收的「稻穗」圖樣。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-119-q49q",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣獨立樂團「草東沒有派對」於 2016 年發行首張專輯《醜奴兒》，並於第 28 屆金曲獎一舉奪下最佳樂團獎、最佳新人獎與「年度歌曲獎」三項大獎，其獲頒年度歌曲獎的代表作是哪一首？",
+      "options": [
+        "大風吹",
+        "山海",
+        "爛泥",
+        "鬼"
+      ],
+      "correctIndex": 0,
+      "explanation": "草東沒有派對憑藉首張專輯《醜奴兒》席捲華語樂壇，並於 2017 年第 28 屆金曲獎以〈大風吹〉榮獲年度歌曲獎，同時抱回最佳樂團與最佳新人獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-120-aaaj",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家岸本齊史創作的經典忍者動漫《火影忍者》（NARUTO）中，主角漩渦鳴人的父親、被譽為「木葉的黃色閃光」並開發出無印忍術「螺旋丸」的波風湊是第幾代火影？",
+      "options": [
+        "第二代火影",
+        "第三代火影",
+        "第四代火影",
+        "第五代火影"
+      ],
+      "correctIndex": 2,
+      "explanation": "波風湊為木葉忍者村的「第四代火影」，以神速時空間忍術「飛雷神之術」聞名忍界，並從尾獸玉獲得靈感開發出不需結印的 A 級忍術「螺旋丸」。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-121-lj3r",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "「台灣最速男」楊俊瀚於 2017 年台北世界大學運動會（世大運）田徑哪一個項目決賽中，以 10 秒 22 奪下金牌，為台灣摘下世大運史上首面男子短跑金牌？",
+      "options": [
+        "男子 200 公尺",
+        "男子 110 公尺跨欄",
+        "男子 400 公尺接力",
+        "男子 100 公尺"
+      ],
+      "correctIndex": 3,
+      "explanation": "楊俊瀚於 2017 年台北世大運田徑男子 100 公尺決賽以 10 秒 22 擊敗各國好手摘金，成為台灣在世大運史上第一位奪得男子百米短跑金牌的選手。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-122-3fkn",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在自動化工作流與 AI 代理人整合工具中，由 Jan Oberhauser 於 2019 年創立、名稱源自「nodemation（節點自動化）」縮寫，並支援視覺化節點編排與自架部署的開源工作流平台為何？",
+      "options": [
+        "Zapier",
+        "n8n",
+        "Airflow",
+        "Jenkins"
+      ],
+      "correctIndex": 1,
+      "explanation": "n8n 由 Jan Oberhauser 於 2019 年創立，名稱取自「nodemation」的縮寫（首尾兩個 n 之間夾 8 個字母），提供靈活的視覺化節點編排、自架部署與原生 AI Agent 串接能力。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-123-uppn",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣搭乘台灣高鐵（THSR）列車南下時，現行高鐵營運路線最南端的終點車站是哪一站？",
+      "options": [
+        "台南站",
+        "左營站",
+        "高雄站",
+        "屏東站"
+      ],
+      "correctIndex": 1,
+      "explanation": "台灣高鐵現行全線共設 12 座車站，最北端起點為「南港站」，最南端終點為位於高雄市的「左營站」（與台鐵新左營站、高雄捷運左營站共構轉乘）。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-124-l72q",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2024 年第 59 屆金鐘獎上，由唐福睿編導、李銘順主演阿美族公設辯護人「佟寶駒」，一舉囊括「迷你劇集獎」與「最具人氣戲劇節目獎」等 7 項大獎成為最大贏家的台劇是哪一部？",
+      "options": [
+        "八尺門的辯護人",
+        "不夠善良的我們",
+        "有生之年",
+        "愛愛內含光"
+      ],
+      "correctIndex": 0,
+      "explanation": "《八尺門的辯護人》改編自唐福睿同名小說，探討原住民、外籍移工與死刑存廢議題，於 2024 年第 59 屆金鐘獎奪下迷你劇集獎、迷你劇集男主角獎等 7 項大獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-125-xvla",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家冨樫義博於 1990 年代連載的經典靈異格鬥名作《幽遊白書》中，主角浦飯幽助將全身靈氣凝聚於右手食指尖端發射出去的招牌必殺技名稱為何？",
+      "options": [
+        "邪王炎殺黑龍波",
+        "魔界植物薔薇棘鞭刃",
+        "靈光彈",
+        "靈丸"
+      ],
+      "correctIndex": 3,
+      "explanation": "浦飯幽助的招牌必殺技為「靈丸」，是將靈氣集中於食指尖端如子彈般擊發；「邪王炎殺黑龍波」為飛影的招式、「薔薇棘鞭刃」為藏馬的招式。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-126-a1pr",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣跆拳道傳奇名將陳詩欣與朱木炎於哪一年的「雅典奧運」同日先後奪下女子第一量級與男子第一量級金牌，為台灣奪下奧運史上首面與第二面金牌？",
+      "options": [
+        "2000 年",
+        "2008 年",
+        "2004 年",
+        "2012 年"
+      ],
+      "correctIndex": 2,
+      "explanation": "2004 年 8 月 26 日雅典奧運上，陳詩欣先於女子 49 公斤級摘下台灣奧運史首金，朱木炎緊接著在男子 58 公斤級奪下第二金，創下單日雙金的歷史紀錄。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-127-6w6f",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在 AI 代理人（AI Agent）推理與行動框架中，由普林斯頓大學與 Google 研究團隊 Shunyu Yao 等人於 2022 年發表論文提出，將「思考推理（Reasoning）」與「工具行動（Acting）」交錯執行的經典範式簡稱為何？",
+      "options": [
+        "Word2Vec",
+        "ReAct",
+        "ResNeXt",
+        "MaskGIT"
+      ],
+      "correctIndex": 1,
+      "explanation": "Shunyu Yao 等人於 2022 年發表的論文《ReAct: Synergizing Reasoning and Acting in Language Models》提出「Thought-Action-Observation」循環架構，成為現代 AI Agent 的核心決策範式。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-128-hoeo",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣若接到可疑詐騙電話、簡訊或遇到網路購物詐騙，應撥打內政部警政署設立的哪一個三碼「反詐騙諮詢專線」進行查證與報案？",
+      "options": [
+        "110",
+        "113",
+        "165",
+        "1999"
+      ],
+      "correctIndex": 2,
+      "explanation": "內政部警政署設立「165 反詐騙諮詢專線」，提供民眾全年無休的詐騙查證、諮詢與檢舉報案服務。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-129-8tb6",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣原住民歌手舒米恩（Suming）為 2015 年電影《太陽的孩子》創作並演唱的主題曲，以阿美族語貫穿全曲並奪下第 52 屆金馬獎「最佳原創電影歌曲」與第 27 屆金曲獎「最佳年度歌曲獎」，該曲名稱為何？",
+      "options": [
+        "不要放棄 (Aka pisawad)",
+        "海洋",
+        "美麗的稻穗",
+        "太平洋的風"
+      ],
+      "correctIndex": 0,
+      "explanation": "舒米恩創作的〈不要放棄〉（阿美語：Aka pisawad）為電影《太陽的孩子》主題曲，先後榮獲第 52 屆金馬獎最佳原創電影歌曲與第 27 屆金曲獎最佳年度歌曲獎，為首首獲頒金曲年度歌曲的原住民族語作品。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-130-u9om",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家荒川弘創作的經典奇幻大作《鋼之鍊金術師》中，貫穿全作的核心鍊金術鐵則：「人沒有犧牲的話就什麼都得不到，為了得到什麼東西，就必須付出同等的代價」，稱為什麼原則？",
+      "options": [
+        "能量守恆原則",
+        "等價交換原則",
+        "質能互換原則",
+        "因果律原則"
+      ],
+      "correctIndex": 1,
+      "explanation": "在《鋼之鍊金術師》世界觀中，鍊金術最核心的基本法則為「等價交換原則」，主角愛力克兄弟在經歷人體鍊成失敗後，踏上體悟並追尋此法則真相的旅程。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-131-kz8j",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "被譽為「飛躍的羚羊」的台灣傳奇名將紀政於 1968 年墨西哥奧運女子 80 公尺低欄勇奪銅牌，成為台灣史上首位奪得奧運獎牌的女性運動員，這也是繼 1960 年楊傳廣後我國在奧運哪一個運動大項的第二面獎牌？",
+      "options": [
+        "競技體操",
+        "游泳",
+        "自由車",
+        "田徑"
+      ],
+      "correctIndex": 3,
+      "explanation": "紀政於 1968 年墨西哥奧運田徑女子 80 公尺低欄跑出 10 秒 4 奪銅，成為台灣首位贏得奧運田徑獎牌的女性選手，也是繼楊傳廣十項全能銀牌後的第二面奧運田徑獎牌。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-132-4d59",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在自然語言處理演進中，由 Google 研究團隊 Jacob Devlin 等人於 2018 年發表論文提出，透過「遮罩語言模型（Masked LM）」進行雙向 Transformer 編碼器預訓練並橫掃 11 項 NLP 任務的模型簡稱為何？",
+      "options": [
+        "ELMo",
+        "Word2Vec",
+        "Seq2Seq",
+        "BERT"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jacob Devlin 等人於 2018 年發表的《BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding》提出雙向 Transformer 預訓練模型 BERT，奠定現代 NLP「預訓練＋微調」主流範式。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-133-22u2",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣傍晚倒垃圾時，垃圾車沿街播放提醒民眾出門的兩首最經典世界名曲，除了波蘭作曲家巴達捷夫斯卡的《少女的祈禱》外，另一首由貝多芬創作的鋼琴名曲是什麼？",
+      "options": [
+        "給愛麗絲 (Für Elise)",
+        "命運交響曲",
+        "月光奏鳴曲",
+        "土耳其進行曲"
+      ],
+      "correctIndex": 0,
+      "explanation": "台灣垃圾車最常播放的兩首提示音樂為德國作曲家貝多芬的《給愛麗絲》（Für Elise）與巴達捷夫斯卡的《少女的祈禱》，成為台灣人共同的日常生活記憶。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-134-8c13",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2017 年由公視與 HBO Asia 合作推出、郭書瑤領銜主演天生具有陰陽眼的宮廟仙姑「謝雅真（小真）」，並榮獲第 52 屆金鐘獎「迷你劇集獎」的經典台劇是哪一部？",
+      "options": [
+        "魂囚西門",
+        "通靈少女",
+        "植劇場—積木之家",
+        "不良執念清除師"
+      ],
+      "correctIndex": 1,
+      "explanation": "《通靈少女》改編自陳和榆執導的短片《神算》，由郭書瑤飾演16歲宮廟仙姑小真，為 HBO Asia 首部全中文台灣原創影集，並奪下第 52 屆金鐘獎迷你劇集獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-135-jv8n",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家青山剛昌創作的超人氣推理動漫《名偵探柯南》中，高中生偵探工藤新一因目擊非法交易遭黑暗組織幹部琴酒（Gin）襲擊，被強灌哪一種代號的毒藥而使身體縮小成孩童模樣？",
+      "options": [
+        "T-病毒",
+        "絕境病毒",
+        "APTX-4869",
+        "喜馬拉雅紫金草"
+      ],
+      "correctIndex": 2,
+      "explanation": "工藤新一被琴酒灌下黑暗組織研發的毒藥「APTX-4869」（名稱結合細胞凋亡 Apoptosis 與福爾摩斯），導致身體縮小並化名為「江戶川柯南」展開追查。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-136-xza4",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "素有「亞洲鐵人」美譽的台灣田徑傳奇名將楊傳廣，於 1960 年哪一屆奧運會奪下男子「十項全能」銀牌，締造台灣運動史上第一面奧運獎牌紀錄（該獎牌更於 2025 年獲文化部登錄為國寶）？",
+      "options": [
+        "東京奧運",
+        "墨西哥奧運",
+        "慕尼黑奧運",
+        "羅馬奧運"
+      ],
+      "correctIndex": 3,
+      "explanation": "阿美族傳奇鐵人楊傳廣於 1960 年義大利羅馬奧運男子十項全能項目奪得銀牌，為台灣贏得史上第一面奧林匹克運動會獎牌。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-137-4u0r",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在電腦視覺與 3D 場景重建領域中，由 Ben Mildenhall 等人於 2020 年發表論文提出，透過多層感知機（MLP）將空間座標與觀察視角映射為顏色與密度，並結合體渲染合成新視角影像的技術簡稱為何？",
+      "options": [
+        "NeRF",
+        "SLAM",
+        "SIFT",
+        "OpenCV"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ben Mildenhall 等人於 2020 年發表的《NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis》提出神經輻射場（NeRF），開創神經渲染與 3D 視覺合成新紀元。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-138-phjh",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣現行流通的新臺幣「拾圓（10 元）」銀色硬幣，自民國 100 年（2011 年）起發行的新版硬幣正面肖像，由原本的先總統蔣中正改為哪一位歷史人物？",
+      "options": [
+        "鄭成功",
+        "孫中山（國父）",
+        "劉銘傳",
+        "蔣經國"
+      ],
+      "correctIndex": 1,
+      "explanation": "中央銀行自民國 100 年 1 月 11 日起發行新版新臺幣拾圓流通硬幣，正面圖案改鑄為國父孫中山先生肖像，背面則增設「國泰民安」與「台灣島及梅花」防偽隱藏圖案。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-139-l8fr",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣獨立樂團「茄子蛋（EggPlantEgg）」於 2017 年發行首張專輯《卡通人物》奪下第 29 屆金曲獎最佳台語專輯與最佳新人獎，其中 MV 由吳朋奉主演並破億點閱的代表作是哪一首？",
+      "options": [
+        "浪子回頭",
+        "浪流連",
+        "愛情你比我想的閣較偉大",
+        "親愛的無情孫小美"
+      ],
+      "correctIndex": 0,
+      "explanation": "〈浪子回頭〉收錄於茄子蛋 2017 年首張專輯《卡通人物》，MV 由已故三金影帝吳朋奉主演，YouTube 點閱突破一億次並成為全台 KTV 台語必點神曲。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-140-qrnk",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本知名遊戲製作人小島秀夫獨立成立「小島工作室」後於 2019 年推出的首款原創大作，玩家扮演傳奇送貨員「山姆」在末日美國遞送物資並重建開若爾網路，該遊戲名稱為何？",
+      "options": [
+        "潛龍諜影V：幻痛",
+        "沉默之丘P.T.",
+        "死亡擱淺 (Death Stranding)",
+        "電馭叛客2077"
+      ],
+      "correctIndex": 2,
+      "explanation": "《死亡擱淺》（Death Stranding）於 2019 年推出，由演員諾曼·李杜斯飾演主角山姆·波特·布橋斯，以獨特的「非同步連線互助」與送貨攀爬體驗開創全新遊戲類型。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-141-f5fo",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣體操名將、「亞洲貓王」唐嘉鴻於 2024 年巴黎奧運男子競技體操哪一個單項決賽中，雖開賽發生掉槓失誤仍沉著重新上槓完賽，最終以 13.966 分並列奪下銅牌？",
+      "options": [
+        "鞍馬",
+        "吊環",
+        "雙槓",
+        "單槓"
+      ],
+      "correctIndex": 3,
+      "explanation": "唐嘉鴻專攻體操「單槓」項目，於 2024 巴黎奧運男子單槓決賽第一位登場，發生掉槓後立即重整旗鼓完成招牌貓跳動作並完美落地，以 13.966 分與中國選手張博恆並列銅牌。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-142-douz",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在 3D 電腦圖學與即時神經渲染領域中，由 Bernhard Kerbl 等人於 2023 年發表論文提出，利用數百萬個顯式「3D 高斯橢球」結合可微分光柵化達成破百 FPS 即時新視角渲染的技術簡稱為何？",
+      "options": [
+        "3DGS",
+        "Ray Tracing",
+        "Mesh R-CNN",
+        "PointNet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bernhard Kerbl 等人於 SIGGRAPH 2023 發表的《3D Gaussian Splatting for Real-Time Radiance Field Rendering》（簡稱 3DGS，3D 高斯潑濺）大幅突破 NeRF 渲染速度瓶頸，實現高畫質即時 3D 場景渲染。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-143-8sum",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣現行流通的新臺幣「貳拾圓（20 元）」外金內銀雙色硬幣，背面為蘭嶼達悟族拼板舟，請問正面印製的是哪一位台灣原住民族抗日英雄肖像？",
+      "options": [
+        "莫那·魯道",
+        "巴燕·達魯",
+        "鐵木·瓦力斯",
+        "花岡一郎"
+      ],
+      "correctIndex": 0,
+      "explanation": "中央銀行於民國 90 年（2001 年）7 月發行新臺幣貳拾圓雙色流通幣，正面主題為霧社事件賽德克族抗日英雄「莫那·魯道」肖像與霧社抗日紀念碑，背面則為蘭嶼達悟族（雅美族）拼板舟。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-144-ix33",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2019 年推出、改編自作家江鵝同名散文，由嚴藝文執導、謝盈萱與吳以涵分別飾演成年與童年女主角「陳嘉玲」，並榮獲第 55 屆金鐘獎「迷你劇集獎」的台劇是哪一部？",
+      "options": [
+        "我的婆婆怎麼那麼可愛",
+        "俗女養成記",
+        "花甲男孩轉大人",
+        "用九柑仔店"
+      ],
+      "correctIndex": 1,
+      "explanation": "《俗女養成記》以台南後壁金德興中藥行為背景，幽默溫馨描繪台灣六年級女性「陳嘉玲」的成長故事，榮獲第 55 屆金鐘獎迷你劇集獎與迷你劇集女配角獎（于子育）。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-145-ab37",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "由日本 FromSoftware 開發、宮崎英高執導，以日本戰國末期葦名國為舞台，強調刀劍交鋒「架勢（體幹）」彈反與忍殺機制並奪下 TGA 2019「年度最佳遊戲」的作品是哪一款？",
+      "options": [
+        "仁王2",
+        "對馬戰鬼 (Ghost of Tsushima)",
+        "隻狼：暗影雙死 (Sekiro)",
+        "浪人崛起"
+      ],
+      "correctIndex": 2,
+      "explanation": "《隻狼：暗影雙死》（Sekiro: Shadows Die Twice）於 2019 年推出，玩家扮演獨臂忍者「狼」操作義手忍具與刀劍架勢系統，榮獲 The Game Awards 2019 年度最佳遊戲（GOTY）。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-146-qurn",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣好手李孟遠於 2024 年巴黎奧運男子「定向飛靶」決賽勇奪銅牌，這面獎牌不僅是中華代表團在該屆奧運的首面獎牌，更締造台灣在奧運哪一個運動大項史上的首面獎牌紀錄？",
+      "options": [
+        "射箭",
+        "現代五項",
+        "擊劍",
+        "射擊"
+      ],
+      "correctIndex": 3,
+      "explanation": "李孟遠於 2024 年 8 月 3 日巴黎奧運男子定向飛靶決賽射下銅牌，成為台灣在奧運「射擊」項目參賽史上的第一位奪牌運動員。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-147-t9b4",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在序列建模與長文本大型語言模型架構中，由 Albert Gu 與 Tri Dao 於 2023 年底提出、結合「選擇性狀態空間模型（Selective SSM）」實現線性時間推論複雜度並挑戰 Transformer 的架構名稱為何？",
+      "options": [
+        "Mamba",
+        "LSTM",
+        "Hopfield Network",
+        "CapsuleNet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Albert Gu 與 Tri Dao 於 2023 年底發表的論文《Mamba: Linear-Time Sequence Modeling with Selective State Spaces》提出 Mamba 架構，達成與序列長度呈線性擴展的高效長文本推論。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-148-0mw8",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣搭乘捷運、公車或超商小額消費廣泛使用的電子票證「悠遊卡（EasyCard）」，其經典圓弧標誌是由哪四種色彩原色的色塊所組成？",
+      "options": [
+        "紅、黃、綠、藍",
+        "紫、橘、黑、白",
+        "粉、灰、金、銀",
+        "紅、橙、黃、綠"
+      ],
+      "correctIndex": 0,
+      "explanation": "悠遊卡（EasyCard）企業識別標誌由藍、綠、紅、黃四種色彩原色構成圓弧循環圖騰，象徵台北捷運各路線與多元交通生活的無縫串聯。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-149-51ku",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣樂團「蘇打綠（Sodagreen）」於 2006 年發行第二張專輯《小宇宙》，其中由主唱吳青峰詞曲創作、並讓青峰奪下第 18 屆金曲獎「最佳作曲人獎」的抒情代表作是哪一首？",
+      "options": [
+        "追追追",
+        "小情歌",
+        "無與倫比的美麗",
+        "你被寫在我的歌裡"
+      ],
+      "correctIndex": 1,
+      "explanation": "〈小情歌〉收錄於蘇打綠 2006 年專輯《小宇宙》，由吳青峰包辦詞曲，於 2007 年第 18 屆金曲獎讓吳青峰榮獲最佳作曲人獎，蘇打綠亦憑《小宇宙》獲頒最佳樂團獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-150-beiw",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本遊戲大廠任天堂（Nintendo）於 1985 年推出《超級瑪利歐兄弟》奠定橫向卷軸動作遊戲標準，一手創造瑪利歐與《薩爾達傳說》系列、被譽為「瑪利歐之父」的傳奇遊戲設計師是誰？",
+      "options": [
+        "櫻井政博",
+        "堀井雄二",
+        "坂口博信",
+        "宮本茂"
+      ],
+      "correctIndex": 3,
+      "explanation": "宮本茂為任天堂首席遊戲設計師與代表董事，主導開發了《超級瑪利歐兄弟》、《薩爾達傳說》與《咚奇剛》等經典名作，被公認為「現代電玩遊戲之父」。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-151-p4op",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣標槍名將鄭兆村於 2017 年台北世界大學運動會（世大運）田徑男子標槍決賽最後一擲，擲出多少公尺的驚人成績逆轉奪金，更成為亞洲史上第一位突破 90 公尺大關的標槍選手？",
+      "options": [
+        "88.36 公尺",
+        "89.50 公尺",
+        "91.36 公尺",
+        "93.12 公尺"
+      ],
+      "correctIndex": 2,
+      "explanation": "鄭兆村於 2017 年台北世大運男子標槍決賽第 6 擲擲出 91.36 公尺奪金，一舉打破全國與亞洲紀錄，成為亞洲歷史上首位突破 90 公尺大關的男子標槍運動員。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-152-zpvf",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在 AI 軟體工程代理（Coding Agent）領域中，由普林斯頓大學 Carlos E. Jimenez 等人於 2023 年底提出、從真實 GitHub Issue 與 Pull Request 建構而成以評估模型自動修復軟體 Bug 能力的基準測試集為何？",
+      "options": [
+        "ImageNet",
+        "GLUE",
+        "SWE-bench",
+        "SQuAD"
+      ],
+      "correctIndex": 2,
+      "explanation": "Carlos E. Jimenez 等人發表的《SWE-bench: Can Language Models Resolve Real-World GitHub Issues?》收集了 12 個熱門開源專案共 2,294 個真實軟體工程問題，成為評估 AI 程式開發代理的核心基準。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-153-agtc",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣道路交通標誌中，外型為「八角形」、紅底白字寫著「停」字的禁制標誌，代表駕駛人行經該路口時必須如何處置？",
+      "options": [
+        "減速慢行即可",
+        "強制完全停車再開",
+        "禁止任何車輛進入",
+        "僅供行人通行"
+      ],
+      "correctIndex": 1,
+      "explanation": "依據《道路交通標誌標線號誌設置規則》，八角形紅底白字之「停車再開」標誌規定車輛行至此處必須先完全停止於停止線前，確認安全無來車後始得通行。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-154-9fgs",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2021 年由公視推出、楊雅喆執導並改編自作家吳明益同名小說，重現 1980 年代台北西門町「中華商場」並橫掃第 56 屆金鐘獎「戲劇節目獎」等 6 項大獎的台劇是哪一部？",
+      "options": [
+        "天橋上的魔術師",
+        "斯卡羅",
+        "茶金",
+        "牛車來去"
+      ],
+      "correctIndex": 0,
+      "explanation": "《天橋上的魔術師》改編自吳明益同名小說，由楊雅喆執導，重現 1980 年代台北中華商場的魔幻寫實記憶，於第 56 屆金鐘獎勇奪戲劇節目獎與戲劇節目導演獎等 6 項大獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-155-ivgu",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家野田智創作、以日俄戰爭後明治末期北海道為舞台的尋寶冒險漫畫《黃金神威》中，男主角「不死身的杉元」與哪一個北海道原住民族的少女「阿席莉帕」攜手尋找藏匿的黃金？",
+      "options": [
+        "琉球族",
+        "隼人族",
+        "阿伊努族 (愛努族)",
+        "熊襲族"
+      ],
+      "correctIndex": 2,
+      "explanation": "《黃金神威》描述前軍人杉元佐一與北海道原住民族「阿伊努族（愛努族）」少女阿席莉帕合作尋找黃金的冒險故事，作品中深入刻畫豐富的阿伊努傳統狩獵與飲食文化。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-156-77k4",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣羽球男單一哥「小天」周天成長年征戰國際賽場，他在 2019 年 8 月的世界羽聯（BWF）男單世界排名最高升至第幾名，創下台灣本土培育羽球男單選手史上的最高排名紀錄？",
+      "options": [
+        "世界第 1 名",
+        "世界第 3 名",
+        "世界第 5 名",
+        "世界第 2 名"
+      ],
+      "correctIndex": 3,
+      "explanation": "周天成於 2019 年 8 月登上 BWF 男單世界排名第 2 名，締造台灣本土羽球男單選手史上最高世界排名紀錄。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-157-e9ee",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在電子郵件安全與反釣魚驗證機制中，建構於 SPF 與 DKIM 之上、讓網域管理員透過 DNS 紀錄定義未通過驗證郵件的處置政策（如隔離或拒絕）並接收驗證報告的協定簡稱為何？",
+      "options": [
+        "DMARC",
+        "DNSSEC",
+        "HSTS",
+        "OCSP"
+      ],
+      "correctIndex": 0,
+      "explanation": "DMARC（Domain-based Message Authentication, Reporting, and Conformance，RFC 7489）結合 SPF 與 DKIM 檢查寄件者標頭網域對齊，有效防範企業網域遭偽冒發送釣魚信件。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-158-83pk",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣道路交通標誌中，外型為「倒等邊三角形（頂角朝下）」、紅邊白底寫著黑色「讓」字的禁制標誌，代表支線道駕駛人行經路口時必須如何處置？",
+      "options": [
+        "加速優先通過",
+        "禁止左轉",
+        "讓幹線道車優先通行",
+        "僅准大型車通行"
+      ],
+      "correctIndex": 2,
+      "explanation": "依據《道路交通標誌標線號誌設置規則》，倒等邊三角形白底紅邊黑字之「讓路」標誌設於支線道口，規定支線道車輛應減速慢行或停車，讓幹線道車輛優先通行。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-159-dpcf",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣搖滾樂團「滅火器（Fire EX.）」於 2014 年創作並發行，以溫柔木吉他融合搖滾編曲並榮獲 2015 年第 26 屆金曲獎「最佳年度歌曲獎」的代表作是哪一首？",
+      "options": [
+        "長途夜車",
+        "島嶼天光",
+        "晚安台灣",
+        "海上的人"
+      ],
+      "correctIndex": 1,
+      "explanation": "滅火器樂團創作的〈島嶼天光〉極具時代代表性與生命力，於 2015 年第 26 屆金曲獎獲頒「最佳年度歌曲獎」。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-160-tith",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本卡普空（Capcom）旗下共鬥狩獵代表作《魔物獵人》（Monster Hunter）系列自 2004 年初代登場以來從未缺席，擁有「天空的王者」稱號的系列招牌封面飛龍種魔物是哪一隻？",
+      "options": [
+        "雄火龍 (利奧雷烏斯)",
+        "滅盡龍",
+        "雷狼龍",
+        "轟龍"
+      ],
+      "correctIndex": 0,
+      "explanation": "雄火龍（リオレウス，Rathalos）自初代《魔物獵人》起即擔任封面代表魔物並保持全勤紀錄，素有「天空的王者」之稱，為《魔物獵人》最具代表性的象徵圖騰。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-161-pmkf",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣男子網球傳奇名將盧彥勳於 2010 年溫布頓網球公開賽擊敗美國前球王羅迪克闖進男單八強，他在職業生涯累計奪下幾座 ATP 挑戰賽單打冠軍，高居全球男子網壇史上第一？",
+      "options": [
+        "15 座",
+        "21 座",
+        "25 座",
+        "29 座"
+      ],
+      "correctIndex": 3,
+      "explanation": "盧彥勳除了在 2010 年溫網成為首位打進大滿貫男單八強的台灣選手外，生涯共奪得 29 座 ATP 挑戰賽單打冠軍，高居史上最多男單挑戰賽頭銜紀錄保持人。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-162-zdi9",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在 Java 虛擬機器（JVM）的類別載入機制（ClassLoader）中，載入器收到請求時會先向上委派給父類別載入器嘗試載入，以確保核心 API（如 java.lang.Object）唯一性與安全性的機制稱為什麼模型？",
+      "options": [
+        "雙親委派模型 (Parent Delegation Model)",
+        "引用計數法 (Reference Counting)",
+        "標記—清除法 (Mark-and-Sweep)",
+        "逃逸分析 (Escape Analysis)"
+      ],
+      "correctIndex": 0,
+      "explanation": "JVM 類別載入器採用「雙親委派模型（Parent Delegation Model）」，優先由父載入器（直至 Bootstrap ClassLoader）載入類別，避免核心類別庫遭到惡意覆寫或重複載入。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-163-7ij8",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣道路交通標線中，路邊緣石或路肩上劃設的「紅線」（禁止臨時停車線），在未特別設置附牌標示時，每日禁止臨時停車的時間為幾小時？",
+      "options": [
+        "8 小時",
+        "12 小時",
+        "15 小時",
+        "24 小時"
+      ],
+      "correctIndex": 3,
+      "explanation": "依據《道路交通標誌標線號誌設置規則》第 169 條規定，紅線為「禁止臨時停車線」，禁止時間為全日 24 小時；黃線（禁止停車線）原則上則為每日上午 7 時至晚間 8 時禁止停車。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-164-f266",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2021 年由公視推出、連俞涵與郭子乾主演，以 1949 年後台灣新竹北埔「日光茶廠」外銷茶業輝煌歲月為背景，並於第 57 屆金鐘獎入圍 16 項大獎的時代劇是哪一部？",
+      "options": [
+        "茶金",
+        "斯卡羅",
+        "鹽水大飯店",
+        "商魂"
+      ],
+      "correctIndex": 0,
+      "explanation": "《茶金》靈感源自新竹北埔姜阿新洋樓與台灣外銷茶業歷史，由連俞涵、郭子乾、温昇豪等人以客語、台語、英語、日語多語演出，於第 57 屆金鐘獎獲 16 項提名。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-165-o3ng",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本國民級角色扮演遊戲《勇者鬥惡龍》（Dragon Quest）系列自 1986 年初代登場以來，由堀井雄二構思、鳥山明設計為水滴狀微笑外型，並成為系列最知名吉祥物的初階魔物是什麼？",
+      "options": [
+        "陸行鳥 (Chocobo)",
+        "莫古利 (Moogle)",
+        "史萊姆 (Slime)",
+        "仙人掌怪 (Cactuar)"
+      ],
+      "correctIndex": 2,
+      "explanation": "「史萊姆（Slime）」由堀井雄二構思、鳥山明設計成藍色水滴微笑造型，自 1986 年初代《勇者鬥惡龍》登場後即成為全系列最具代表性的吉祥物；陸行鳥與莫古利則為《最終幻想》系列吉祥物。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-166-dch5",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "中華職棒（CPBL）傳奇球星「恰恰」彭政閔生涯創下明星賽人氣王 15 連霸紀錄，並於 2019 年引退賽季成為中職史上第二位達成「百轟、兩百盜」與生涯幾支安打里程碑的球員？",
+      "options": [
+        "1,500 支安打",
+        "2,000 支安打",
+        "2,500 支安打",
+        "3,000 支安打"
+      ],
+      "correctIndex": 1,
+      "explanation": "彭政閔於 2019 年 7 月敲出職棒生涯第 2,000 支安打，成為中職史上第二位達成「兩千安」的打者，更是史上罕見達成「兩千安、百轟、兩百盜」的全方位傳奇球星。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-167-sfer",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在雲端原生與 Linux 容器化技術（如 Docker）底層原理中，分別負責「資源視角隔離（Isolation）」與「硬體資源配額限制（Limiting）」的兩大 Linux Kernel 核心機制為何？",
+      "options": [
+        "Namespaces 與 cgroups",
+        "epoll 與 select",
+        "iptables 與 Netfilter",
+        "cron 與 systemd"
+      ],
+      "correctIndex": 0,
+      "explanation": "Docker 容器直接運用 Linux 核心的「Namespaces（命名空間）」實現行程、網路與掛載點的視角隔離，並透過「cgroups（控制群組）」限制容器的 CPU 與記憶體使用上限。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-168-8013",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣道路交通標線中，路邊劃設的「黃線」（禁止停車線）允許車輛因上下客或裝卸物品進行「臨時停車」並保持立即行駛狀態，請問法規定義臨時停車的停止時間必須未滿幾分鐘？",
+      "options": [
+        "1 分鐘",
+        "3 分鐘",
+        "5 分鐘",
+        "10 分鐘"
+      ],
+      "correctIndex": 1,
+      "explanation": "依據《道路交通管理處罰條例》第 3 條規定，「臨時停車」係指車輛因上、下人、客，裝卸物品，其停止時間未滿 3 分鐘，並保持立即行駛之狀態。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-169-5a32",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣音樂才子張雨生於 1988 年因演唱汽水廣告曲一舉成名，歌詞唱道「你是不是像我在太陽下低頭，流著汗水默默辛苦的工作」，激勵無數台灣學子與上班族的經典名曲是哪一首？",
+      "options": [
+        "我的未來不是夢",
+        "天天想你",
+        "大海",
+        "口是心非"
+      ],
+      "correctIndex": 0,
+      "explanation": "〈我的未來不是夢〉由陳家麗填詞、翁孝良作曲、張雨生演唱，收錄於 1988 年《六個朋友》合輯並搭配黑松沙士廣告，高亢清亮的嗓音讓張雨生瞬間紅遍全台。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-170-uen6",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家三浦建太郎創作的黑暗奇幻史詩漫畫《烙印勇士》（Berserk）中，主角「黑色劍士」凱茲（Guts）背負著一把猶如巨大鐵塊般沉重的招牌巨劍，該武器的名稱為何？",
+      "options": [
+        "斬月",
+        "破壞劍 (Buster Sword)",
+        "鐵碎牙",
+        "斬龍劍 (Dragon Slayer)"
+      ],
+      "correctIndex": 3,
+      "explanation": "凱茲的招牌巨劍為老鐵匠高特鍛造的「斬龍劍（Dragon Slayer）」，以「那東西要稱為劍實在太大了，簡直就是塊鐵」的經典旁白聞名動漫界；破壞劍則為《Final Fantasy VII》克勞德的武器。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-171-f5tu",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣射箭男子代表隊（魏均珩、湯智鈞、鄧宇成）於 2020 東京奧運（2021 年舉辦）射箭男子團體賽一路闖進決賽，最終奪下哪一面獎牌，追平我國在 2004 年雅典奧運創下的隊史最佳成績？",
+      "options": [
+        "金牌",
+        "銅牌",
+        "銀牌",
+        "第四名"
+      ],
+      "correctIndex": 2,
+      "explanation": "台灣射箭男團魏均珩、湯智鈞、鄧宇成於東京奧運射箭男子團體賽連闖澳洲、中國與荷蘭闖入金牌戰，最終奪下銀牌，追平 2004 雅典奧運男團銀牌的隊史最佳紀錄。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-172-th34",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在程式語言編譯器與語法規範設計中，由約翰·巴科斯（John Backus）與彼得·諾爾（Peter Naur）提出、利用推導規則（如 ::=）嚴謹定義上下文無關文法的形式化記號法簡稱為何？",
+      "options": [
+        "JSON",
+        "BNF",
+        "YAML",
+        "POSIX"
+      ],
+      "correctIndex": 1,
+      "explanation": "巴科斯—諾爾範式（Backus–Naur Form，簡稱 BNF）是一種用於描述電腦程式語言語法的形式化元語法符號表示法，廣泛應用於編譯器與語法解析器設計。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-173-4mzs",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣若遇到家庭暴力、性侵害或兒童少年保護事件需要求助時，可隨時撥打衛生福利部設置的哪一支 24 小時全年無休免付費「保護專線」？",
+      "options": [
+        "113",
+        "110",
+        "119",
+        "165"
+      ],
+      "correctIndex": 0,
+      "explanation": "衛生福利部依據《家庭暴力防治法》設置「113 保護專線」，提供全國民眾 24 小時全年無休的家庭暴力、兒少保護、老人與身心障礙者保護諮詢與通報服務。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-174-j4oa",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2020 年由公視推出、鍾欣凌領銜主演傳統餅舖「珍賀齋」老闆娘蘇林彩香，以幽默喜劇探討婆媳與家庭關係並讓鍾欣凌奪下第 56 屆金鐘獎戲劇節目女主角獎的台劇是哪一部？",
+      "options": [
+        "花甲男孩轉大人",
+        "我的婆婆怎麼那麼可愛",
+        "俗女養成記",
+        "牛車來去"
+      ],
+      "correctIndex": 1,
+      "explanation": "《我的婆婆怎麼那麼可愛》由鄧安寧執導、鍾欣凌飾演靈魂人物「蘇林彩香」，創下公視極高收視紀錄，並讓鍾欣凌榮獲第 56 屆金鐘獎戲劇節目女主角獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-175-9ua0",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "在寶可夢集換式卡牌（PTCG）與 NBA 運動球員卡收藏領域中，以「紅標」著稱、採用 1 至 10 分制評級（滿分 10 分稱為 Gem Mint）的全球最大卡牌專業鑑定機構簡稱為何？",
+      "options": [
+        "GIA",
+        "NGC",
+        "PSA",
+        "PCGS"
+      ],
+      "correctIndex": 2,
+      "explanation": "PSA（Professional Sports Authenticator）是全球規模與流通量最大的卡牌專業鑑定公司，採用 1 至 10 分評級系統，其中最高等級「PSA 10（Gem Mint）」代表品相完美無瑕。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-176-orkl",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣名將「小清新」文姿云於 2020 東京奧運（2021 年舉辦）女子對打 55 公斤級勇奪銅牌，這面獎牌締造了台灣在奧運哪一個運動項目史上的第一面獎牌紀錄？",
+      "options": [
+        "跆拳道",
+        "柔道",
+        "擊劍",
+        "空手道"
+      ],
+      "correctIndex": 3,
+      "explanation": "文姿云於 2020 東京奧運女子空手道對打 55 公斤量級奪得銅牌，為台灣奪下奧運史上第一面「空手道」項目獎牌。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-177-5oba",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在物件導向程式設計（OOP）中，由羅伯特·馬丁（Robert C. Martin）提出的「SOLID」五大設計原則中，首字母「S」所代表、規定「一個類別應該只有一個引起它變更的原因」之原則為何？",
+      "options": [
+        "單一功能原則 (Single Responsibility Principle)",
+        "開放封閉原則 (Open-Closed Principle)",
+        "里氏替換原則 (Liskov Substitution Principle)",
+        "依賴反轉原則 (Dependency Inversion Principle)"
+      ],
+      "correctIndex": 0,
+      "explanation": "SOLID 原則中的「S」代表單一功能原則（又譯單一職責原則，Single Responsibility Principle, SRP），規定每個類別或模組應僅負責單一職責，以降低程式耦合度並提升可維護性。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-178-y0st",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣第一條正式通車營運的捷運路線——台北捷運「木柵線」（現與內湖線合稱文湖線），於民國 85 年（1996 年）3 月 28 日通車，其路線代表色與英文代碼是什麼？",
+      "options": [
+        "紅線 (R)",
+        "藍線 (BL)",
+        "棕線 (BR)",
+        "黃線 (Y)"
+      ],
+      "correctIndex": 2,
+      "explanation": "台北捷運木柵線於 1996 年 3 月 28 日通車，為全台第一條捷運路線，後與內湖線串聯為「文湖線」，路線代表色為棕色（代碼 BR）。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-179-jxzg",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣創作歌手陳綺貞收錄於 2005 年專輯《華麗的冒險》、歌詞開頭唱道「你看過了許多美景，你看過了許多美女」，成為台灣文青與獨立音樂世代最具代表性的經典名曲是哪一首？",
+      "options": [
+        "旅行的意義",
+        "魚",
+        "吉他手",
+        "還是會寂寞"
+      ],
+      "correctIndex": 0,
+      "explanation": "〈旅行的意義〉由陳綺貞填詞譜曲並演唱，收錄於 2005 年發行的專輯《華麗的冒險》，細膩溫柔的曲風使其成為華語獨立音樂界傳唱不衰的代表作。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-180-f92f",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本知名遊戲製作人櫻井政博於 1992 年在 Game Boy 掌機創造、外型有如粉紅色圓球且能「吸入敵人並複製其能力」的任天堂超人氣角色是什麼？",
+      "options": [
+        "耀西 (Yoshi)",
+        "星之卡比 (Kirby)",
+        "波克比 (Togepi)",
+        "胖丁 (Jigglypuff)"
+      ],
+      "correctIndex": 1,
+      "explanation": "《星之卡比》（Kirby）由被譽為「卡比之父」的櫻井政博於任職 HAL 研究所期間創造，1992 年於 Game Boy 首度登場，以吞噬敵人並複製能力的玩法風靡全球。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-181-t7y3",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣跆拳道女將羅嘉翎於 2020 東京奧運（2021 年舉辦）女子跆拳道哪一個量級銅牌戰擊敗尼日選手奪下銅牌，以 19 歲之齡成為台灣奧運跆拳道史上最年輕的奪牌選手？",
+      "options": [
+        "49 公斤級",
+        "67 公斤級",
+        "53 公斤級",
+        "57 公斤級"
+      ],
+      "correctIndex": 3,
+      "explanation": "年僅 19 歲的羅嘉翎於 2020 東京奧運女子跆拳道 57 公斤級勇奪銅牌，成為台灣在奧運跆拳道項目最年輕的獎牌得主。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-182-iui8",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在關聯式資料庫管理系統（DBMS）中，確保交易（Transaction）正確可靠的四大特性簡稱為「ACID」，其中字母「I」所代表、確保多個並行交易同時執行時彼此互不干擾的特性為何？",
+      "options": [
+        "隔離性 (Isolation)",
+        "不可變性 (Immutability)",
+        "冪等性 (Idempotency)",
+        "繼承性 (Inheritance)"
+      ],
+      "correctIndex": 0,
+      "explanation": "資料庫交易的 ACID 四大特性分別為原子性（Atomicity）、一致性（Consistency）、隔離性（Isolation）與持久性（Durability），其中「隔離性」確保並行交易互不干擾。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-183-2420",
+      "subject": "社會",
+      "stage": "國小",
+      "question": "台灣本島四面環海，在全國各縣市中，哪一個縣市因為四周被群山環繞而成為台灣「唯一不靠海」的內陸縣份？",
+      "options": [
+        "苗栗縣",
+        "南投縣",
+        "嘉義縣",
+        "花蓮縣"
+      ],
+      "correctIndex": 1,
+      "explanation": "南投縣位於台灣本島正中央，是全台灣唯一不臨海的內陸縣市，境內擁有日月潭、合歡山與玉山等知名自然觀光資源。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-184-nkke",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣搖滾雙人組「動力火車」於 1998 年為經典清裝電視劇《還珠格格》演唱片頭曲而紅遍全華語圈，歌詞唱道「當山峰沒有稜角的時候」，這首國民經典歌曲的歌名為何？",
+      "options": [
+        "忠孝東路走九遍",
+        "除了愛你還能愛誰",
+        "當",
+        "無情的情書"
+      ],
+      "correctIndex": 2,
+      "explanation": "〈當〉由瓊瑤填詞、莊立帆作曲、動力火車演唱，作為 1998 年電視劇《還珠格格》片頭曲隨戲劇熱潮風靡華語地區，成為動力火車最具代表性的經典金曲之一。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-185-ceu9",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "全球知名沙盒建造遊戲《Minecraft》（當個創世神）中，全身綠色、沒有雙手且會悄悄靠近玩家並發出「嘶嘶」聲後自爆的招牌敵對生物名稱為何？",
+      "options": [
+        "終界使者 (Enderman)",
+        "凋零怪 (Wither)",
+        "烈焰使者 (Blaze)",
+        "苦力怕 (Creeper)"
+      ],
+      "correctIndex": 3,
+      "explanation": "「苦力怕（Creeper）」最初由遊戲創作者 Notch 在設計豬模型時意外產生的錯誤演變而來，2009 年首度加入遊戲，以無聲接近玩家並自爆的特性成為《Minecraft》最具代表性的標誌生物。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-186-7zn9",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣高爾夫名將潘政琮於 2020 東京奧運（2021 年舉辦）男子高爾夫球個人賽中，歷經奧運史上罕見的「7 人驟死延長加賽」脫穎而出，為台灣奪下奧運史上第一面高爾夫項目哪一種成色的獎牌？",
+      "options": [
+        "銅牌",
+        "銀牌",
+        "金牌",
+        "第四名（未奪牌）"
+      ],
+      "correctIndex": 0,
+      "explanation": "潘政琮於 2020 東京奧運男子高爾夫賽程從首輪第 57 名一路逆轉追趕，最終在 7 人並列第三的延長加洞賽苦戰四洞勝出，奪得台灣奧運史上首面高爾夫球銅牌。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-187-t8kn",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在分散式系統與資料庫理論中，由 Eric Brewer 提出的「CAP 定理」（Brewer 定理）指出，一個分散式資料儲存系統在發生網路分區時，最多只能同時滿足一致性（C）、可用性（A）與哪一項特性中的兩項？",
+      "options": [
+        "原子性 (Atomicity)",
+        "分區容錯性 (Partition Tolerance)",
+        "持久性 (Durability)",
+        "可擴展性 (Scalability)"
+      ],
+      "correctIndex": 1,
+      "explanation": "CAP 定理指出任何分散式資料儲存系統最多只能同時保證一致性（Consistency）、可用性（Availability）與分區容錯性（Partition Tolerance）三者中的兩項，因此網路分區發生時必須在 CP 與 AP 之間權衡。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-188-kp5a",
+      "subject": "自然",
+      "stage": "國小",
+      "question": "每年秋冬之際，全球瀕危保育類候鳥「黑面琵鷺」會從東北亞南遷至台灣度冬，請問台灣最重要的黑面琵鷺度冬棲息保護區「曾文溪口濕地（七股）」位於哪一個縣市？",
+      "options": [
+        "嘉義縣",
+        "雲林縣",
+        "臺南市",
+        "屏東縣"
+      ],
+      "correctIndex": 2,
+      "explanation": "臺南市曾文溪口北岸黑面琵鷺保護區（七股濕地）擁有豐富的魚蝦貝類資源，每年吸引超過半數全球黑面琵鷺族群前來度冬，是全世界最重要的黑面琵鷺度冬棲息地之一。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-189-hae8",
+      "subject": "國文",
+      "stage": "國中",
+      "question": "唐代詩人王維名作〈九月九日憶山東兄弟〉寫道「獨在異鄉為異客，每逢佳節倍思親。遙知兄弟登高處，遍插茱萸少一人」，詩中描寫的是哪一個傳統節日？",
+      "options": [
+        "端午節",
+        "中秋節",
+        "清明節",
+        "重陽節"
+      ],
+      "correctIndex": 3,
+      "explanation": "農曆九月九日為中國傳統「重陽節」，自古即有登高望遠、佩帶插戴茱萸與飲菊花酒避邪祈福的習俗。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-190-7whj",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "2023 年由香港導演黃精甫執導、阮經天主演並入圍第 60 屆金馬獎最佳導演與最佳男主角等 7 項大獎，故事靈感源自古籍《世說新語》典故的台灣犯罪動作電影是哪一部？",
+      "options": [
+        "角頭—大橋頭",
+        "周處除三害",
+        "陽光普照",
+        "目擊者"
+      ],
+      "correctIndex": 1,
+      "explanation": "《周處除三害》（The Pig, The Snake and The Pigeon）講述通緝犯陳桂林在得知自己時日無多後，效法古人周處決心除掉榜上前兩名通緝犯的故事，於 2023 年上映後口碑與華語票房大爆。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-191-8mdk",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "1995 年首播、由庵野秀明執導並深刻影響日本動畫史的經典科幻機甲動畫《新世紀福音戰士》（EVA）中，主角碇真嗣所駕駛的紫色「泛用人型決戰兵器」機體編號為何？",
+      "options": [
+        "EVA 初號機",
+        "EVA 零號機",
+        "EVA 貳號機",
+        "EVA 參號機"
+      ],
+      "correctIndex": 0,
+      "explanation": "碇真嗣為 EVA 初號機（紫綠色塗裝）的專屬適格者駕駛員；零號機由綾波零駕駛、貳號機則由惣流·明日香·蘭格雷駕駛。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-192-1c80",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "於 2022 年正式標準化為 RFC 9114 的下一代網頁傳輸協定「HTTP/3」，捨棄了過去 HTTP/1.1 與 HTTP/2 所依賴的 TCP，改為採用哪一種基於 UDP 的多工傳輸層協定？",
+      "options": [
+        "SCTP",
+        "WebSocket",
+        "QUIC",
+        "gRPC"
+      ],
+      "correctIndex": 2,
+      "explanation": "HTTP/3 改用由 Google 提出並由 IETF 標準化（RFC 9000）的 QUIC 協定進行傳輸，基於 UDP 實現 0-RTT 快速交握與獨立串流多工，徹底解決 TCP 層級的隊頭阻塞（Head-of-Line Blocking）問題。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-193-u2ah",
+      "subject": "數學",
+      "stage": "國小",
+      "question": "在標準的時鐘鐘面上共有 12 個數字大格，當分針從數字「12」順時針走到數字「3」時，總共經過了幾分鐘，且分針旋轉了幾度？",
+      "options": [
+        "15 分鐘，60 度",
+        "15 分鐘，90 度",
+        "30 分鐘，90 度",
+        "20 分鐘，120 度"
+      ],
+      "correctIndex": 1,
+      "explanation": "時鐘鐘面一圈為 360 度（60 分鐘），每走 1 大格代表 5 分鐘（30 度）；分針從 12 走到 3 共經過 3 個大格，即 15 分鐘，旋轉角度為 30° × 3 = 90 度。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-194-qx7a",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "華語創作天王林俊傑（JJ Lin）於 2004 年發行第二張專輯《第二天堂》，其中融合中國風與 R&B 曲風、入圍第 16 屆金曲獎最佳作曲人獎並紅遍全亞洲的經典成名代表作是哪一首？",
+      "options": [
+        "修煉愛情",
+        "不為誰而作的歌",
+        "可惜沒如果",
+        "江南"
+      ],
+      "correctIndex": 3,
+      "explanation": "〈江南〉由林俊傑作曲、林秋離作詞，收錄於 2004 年專輯《第二天堂》，為林俊傑奠定全亞洲知名度的代表作，並入圍第 16 屆金曲獎最佳作曲人獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-195-djzb",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "任天堂經典動作冒險遊戲《薩爾達傳說》（The Legend of Zelda）系列中，玩家在遊戲裡操作、身穿標誌性服裝拯救海拉魯王國與公主的勇者主角名叫什麼？",
+      "options": [
+        "林克 (Link)",
+        "薩爾達 (Zelda)",
+        "加儂多夫 (Ganondorf)",
+        "英帕 (Impa)"
+      ],
+      "correctIndex": 0,
+      "explanation": "《薩爾達傳說》系列的主角是勇者「林克（Link）」，常被誤認為與作品同名的主角；「薩爾達（Zelda）」則是海拉魯王國的公主，「加儂多夫」為系列主要反派。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-196-glqc",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "被台灣球迷暱稱為「國防部長」的旅美棒球好手張育成，於 2023 年世界棒球經典賽（WBC）獲選 A 組預賽 MVP 後，於 2024 年返台參加中華職棒季中選秀會，以「選秀狀元」身分加盟哪一支球隊？",
+      "options": [
+        "中信兄弟",
+        "統一7-ELEVEn獅",
+        "富邦悍將",
+        "味全龍"
+      ],
+      "correctIndex": 2,
+      "explanation": "張育成於 2024 年 6 月中華職棒季中選秀會獲得握有狀元籤的「富邦悍將」第一指名加盟，成為該屆中職選秀狀元。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-197-y9ah",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在網頁瀏覽器安全機制中，為了降低跨站腳本攻擊（XSS）竊取使用者身分憑證的風險，伺服器在設定 HTTP Set-Cookie 標頭時應加上哪一個屬性旗標，使前端 JavaScript 無法透過 document.cookie 讀取該 Cookie？",
+      "options": [
+        "SameSite",
+        "HttpOnly",
+        "Max-Age",
+        "Domain"
+      ],
+      "correctIndex": 1,
+      "explanation": "設定 HttpOnly 屬性後，瀏覽器僅會在 HTTP 請求中自動夾帶該 Cookie，並禁止前端 JavaScript 透過 document.cookie 存取，藉此減輕 XSS 攻擊造成的會話劫持風險。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-198-9igj",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣家庭幾乎家家戶戶必備的傳統廚房家電「大同電鍋」，自 1960 年推出以來僅靠單一機械式按鍵就能煮飯蒸菜，請問它判斷何時自動「跳起」停止加熱的關鍵原理是什麼？",
+      "options": [
+        "內建 Wi-Fi 雲端計時",
+        "偵測食物顏色變化",
+        "外鍋的水完全蒸發後溫度上升",
+        "偵測米粒重量減少"
+      ],
+      "correctIndex": 2,
+      "explanation": "傳統大同電鍋採用水煮與汽蒸原理，外鍋須加水並將內鍋置於其中炊煮，當外鍋水分完全蒸發後鍋底溫度隨即升高，觸發機械溫控開關自動跳起進入保溫狀態。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-199-ctuz",
+      "subject": "自然",
+      "stage": "國小",
+      "question": "台灣位於環太平洋地震帶上、地勢多山且地質年輕，請問台灣本島主要是由「歐亞板塊」與哪一個板塊相互擠壓隆起而形成？",
+      "options": [
+        "菲律賓海板塊",
+        "太平洋板塊",
+        "印澳板塊",
+        "美洲板塊"
+      ],
+      "correctIndex": 0,
+      "explanation": "台灣島位處歐亞大陸板塊與菲律賓海板塊的交界碰撞帶，菲律賓海板塊向西北推進擠壓歐亞板塊，引發造山運動使海底沉積岩隆起形成台灣本島與中央山脈。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-200-3do7",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2011 年上映、改編自作家九把刀同名半自傳小說並親自執導，由柯震東與陳妍希領銜主演「柯景騰」與「沈佳宜」，在台港掀起現象級青春愛情熱潮的經典國片是哪一部？",
+      "options": [
+        "我的少女時代",
+        "等一個人咖啡",
+        "六弄咖啡館",
+        "那些年，我們一起追的女孩"
+      ],
+      "correctIndex": 3,
+      "explanation": "《那些年，我們一起追的女孩》（You Are the Apple of My Eye）於 2011 年上映，由九把刀執導，搭配胡夏演唱的主題曲〈那些年〉紅遍全華語圈，成為台灣影史代表性青春電影之一。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-201-s5qh",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本遊戲公司 ATLUS 開發、2016 年發售後風靡全球，玩家扮演轉學至「私立秀盡學園」的高中生並率領「心之怪盜團」進入異世界殿堂偷取扭曲慾望的經典日式角色扮演遊戲是哪一款？",
+      "options": [
+        "真·女神轉生V",
+        "女神異聞錄5 (Persona 5)",
+        "異度神劍3",
+        "軌跡系列：閃之軌跡"
+      ],
+      "correctIndex": 1,
+      "explanation": "《女神異聞錄5》（Persona 5）以現代東京與私立秀盡學園為舞台，主角與夥伴覺醒「人格面具（Persona）」組成心之怪盜團，憑藉極具風格的紅黑視覺美學與音樂成為日式 RPG 現代經典。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-202-zqay",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在現代網頁跨來源資源共享（CORS）安全機制中，當瀏覽器發送非簡單請求（例如帶有自訂標頭或 application/json 內容類型的 PUT／POST 請求）前，會先自動向伺服器發送哪一種 HTTP 方法的「預檢請求（Preflight Request）」？",
+      "options": [
+        "HEAD",
+        "OPTIONS",
+        "TRACE",
+        "CONNECT"
+      ],
+      "correctIndex": 1,
+      "explanation": "依據 CORS 規範，瀏覽器在送出跨來源非簡單請求前，會先自動送出 OPTIONS 方法的預檢請求，以確認目標伺服器是否允許該來源、HTTP 方法與自訂標頭。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-203-ev5a",
+      "subject": "社會",
+      "stage": "國小",
+      "question": "台灣本島最北端建有一座外表為黑白平行相間條紋的八角形混凝土「富貴角燈塔」，請問這座代表台灣極北點的燈塔位於新北市哪一個行政區？",
+      "options": [
+        "石門區",
+        "金山區",
+        "萬里區",
+        "三芝區"
+      ],
+      "correctIndex": 0,
+      "explanation": "富貴角燈塔（原稱富基角燈塔）位於新北市石門區富貴角，是台灣本島最北端的燈塔，也是觀光客造訪台灣四極點的重要地標。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-204-1bky",
+      "subject": "國文",
+      "stage": "國中",
+      "question": "三國時期文學家曹植的〈七步詩〉名句「萁在釜下燃，豆在釜中泣；本是同根生，相煎何太急」，詩中「同根生」主要比喻哪一種人倫關係的骨肉相殘？",
+      "options": [
+        "君臣",
+        "師徒",
+        "兄弟",
+        "夫妻"
+      ],
+      "correctIndex": 2,
+      "explanation": "相傳魏文帝曹丕命胞弟曹植在七步之內成詩，曹植以煮豆與豆萁為喻，深刻表達對兄弟自相殘殺的悲憤與勸戒，「本是同根生，相煎何太急」遂成千古名句。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-205-9r79",
+      "subject": "流行音樂",
+      "stage": "高中",
+      "question": "華語歌壇天后王菲（王靖雯）於 1994 年主演王家衛執導的經典電影《重慶森林》，並翻唱愛爾蘭搖滾樂團小紅莓（The Cranberries）名曲〈Dreams〉作為電影插曲，這首極具迷幻空靈色彩的粵語代表作歌名為何？",
+      "options": [
+        "容易受傷的女人",
+        "執迷不悔",
+        "我願意",
+        "夢中人"
+      ],
+      "correctIndex": 3,
+      "explanation": "〈夢中人〉由周禮茂填詞、王菲演唱，改編自 The Cranberries 名曲〈Dreams〉，收錄於《重慶森林電影原聲大碟》，完美襯托王菲在片中的靈動氣質。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-206-3git",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "由日本遊戲製作人宮崎英高執導、FromSoftware 於 2015 年在 PlayStation 4 獨佔發售，以維多利亞哥德式克蘇魯神話美學與「槍反」快節奏戰鬥聞名全球的動作角色扮演遊戲是哪一款？",
+      "options": [
+        "惡魔靈魂 (Demon's Souls)",
+        "血源詛咒 (Bloodborne)",
+        "黑暗靈魂 (Dark Souls)",
+        "裝甲核心VI (Armored Core VI)"
+      ],
+      "correctIndex": 1,
+      "explanation": "《血源詛咒》（Bloodborne）於 2015 年由 FromSoftware 與索尼電腦娛樂合作推出，以「雅南」古都的獵人與古神克蘇魯世界觀搭配攻防轉換極快的戰鬥節奏備受推崇。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-207-6yjr",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在現代分散式微服務架構中，由 Google 開發並開源的高效能遠端程序呼叫（RPC）框架「gRPC」，預設採用哪一種網路傳輸協定與介面定義／序列化格式作為底層通訊基礎？",
+      "options": [
+        "HTTP/1.1 與 XML",
+        "WebSocket 與 YAML",
+        "HTTP/2 與 Protocol Buffers",
+        "UDP 與 CSV"
+      ],
+      "correctIndex": 2,
+      "explanation": "gRPC 基於 HTTP/2 協定進行雙向串流與多工傳輸，並預設採用 Google 開發的二進位序列化格式 Protocol Buffers（Protobuf）作為介面描述語言與資料封裝格式，兼具高效能與跨語言特性。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-208-q61d",
+      "subject": "社會",
+      "stage": "國小",
+      "question": "台灣本島最南端的「鵝鑾鼻燈塔」位於屏東縣恆春鎮，面對巴士海峽且素有「東亞之光」美譽，請問它同時座落於哪一座國家公園範圍內？",
+      "options": [
+        "墾丁國家公園",
+        "玉山國家公園",
+        "太魯閣國家公園",
+        "台江國家公園"
+      ],
+      "correctIndex": 0,
+      "explanation": "鵝鑾鼻燈塔由交通部航港局管轄，坐落於屏東縣恆春鎮的「墾丁國家公園」內，為台灣本島最南端的燈塔地標。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-209-jvab",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣女子天團「S.H.E」於 2001 年發行首張專輯《女生宿舍》正式出道，團名取自三位成員英文名字的第一個字母，其中「H」代表的是哪一位成員？",
+      "options": [
+        "任家萱 (Selina)",
+        "陳嘉樺 (Ella)",
+        "田馥甄 (Hebe)",
+        "蔡依林 (Jolin)"
+      ],
+      "correctIndex": 2,
+      "explanation": "S.H.E 由 Selina（任家萱）、Hebe（田馥甄）與 Ella（陳嘉樺）於 2001 年 9 月 11 日組成出道，其中「H」即代表 Hebe 田馥甄。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-210-katp",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本動畫大師宮崎駿執導、吉卜力工作室於 2001 年推出的經典動畫電影《神隱少女》（千與千尋），於 2003 年成為史上第一部榮獲奧斯卡金像獎哪一項大獎的日本動畫作品？",
+      "options": [
+        "最佳國際影片",
+        "最佳動畫長片",
+        "最佳原創配樂",
+        "最佳視覺效果"
+      ],
+      "correctIndex": 1,
+      "explanation": "《神隱少女》先後奪得柏林影展金熊獎與第 75 屆奧斯卡金像獎「最佳動畫片（最佳動畫長片）」，是首部獲得該項奧斯卡殊榮的日本動畫電影。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-211-clu2",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "2024 年世界棒球 12 強賽（WBSC Premier 12）冠軍戰中，中華隊以 4:0 完封日本隊奪下隊史首冠，除了陳傑憲轟出三分砲外，在五局上率先敲出陽春全壘打打破 0:0 僵局的台灣隊主戰捕手是誰？",
+      "options": [
+        "吉力吉撈·鞏冠",
+        "戴培峰",
+        "高宇杰",
+        "林家正"
+      ],
+      "correctIndex": 3,
+      "explanation": "2024 年 11 月 24 日 12 強賽冠軍戰五局上，台灣隊主戰捕手林家正率先敲出中外野陽春全壘打突破 0:0 僵局，隨後陳傑憲再轟三分砲，聯手帶領台灣以 4:0 完封日本奪冠。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-212-9gk2",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在作業系統（OS）與並行程式設計理論中，發生「死結（Deadlock）」必須同時滿足四個 Coffman 必要條件，下列哪一項「不屬於」這四個必要條件之一？",
+      "options": [
+        "互斥條件 (Mutual Exclusion)",
+        "持有並等待 (Hold and Wait)",
+        "優先權反轉 (Priority Inversion)",
+        "循環等待 (Circular Wait)"
+      ],
+      "correctIndex": 2,
+      "explanation": "作業系統死結發生的四個 Coffman 必要條件為：互斥（Mutual Exclusion）、持有並等待（Hold and Wait）、不可搶占（No Preemption）與循環等待（Circular Wait）；「優先權反轉」則屬於排程同步問題，並非死結必要條件。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-213-tplt",
+      "subject": "自然",
+      "stage": "國小",
+      "question": "台灣特有亞種保育類動物「台灣黑熊」全身覆蓋黑色毛髮，其胸頸之間最顯著的特徵是一塊酷似哪一個英文字母的黃白色斑紋？",
+      "options": [
+        "O 字形",
+        "V 字形",
+        "X 字形",
+        "S 字形"
+      ],
+      "correctIndex": 1,
+      "explanation": "台灣黑熊為台灣唯一原產熊科動物，胸前具有明顯的黃白色 V 字形（或新月形）斑紋，因此又被稱為「月熊」。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-214-owpa",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣華語樂壇音樂大師李宗盛於 2013 年發行單曲〈山丘〉，深刻描繪人生體悟並於 2014 年奪下第 25 屆金曲獎哪兩項重量級大獎？",
+      "options": [
+        "最佳男歌手與最佳編曲人",
+        "最佳新人與最佳作曲人",
+        "最佳年度歌曲與最佳作詞人",
+        "最佳音樂錄影帶與最佳製作人"
+      ],
+      "correctIndex": 2,
+      "explanation": "李宗盛〈山丘〉於 2014 年第 25 屆金曲獎入圍五項大獎，最終抱回「最佳年度歌曲獎」與「最佳作詞人獎」（專輯裝幀亦獲獎），成為華語樂壇經典代表作。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-215-s8n9",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家古館春一創作的熱血運動動漫《排球少年！！》（Haikyu!!）中，主角日向翔陽與天才二傳手影山飛雄攜手施展「怪人快攻」，他們共同就讀並效力的宮城縣高中排球隊名稱為何？",
+      "options": [
+        "烏野高中",
+        "青葉城西高中",
+        "音駒高中",
+        "白鳥澤學園"
+      ],
+      "correctIndex": 0,
+      "explanation": "主角日向翔陽與影山飛雄皆就讀於宮城縣的「烏野高中」，兩人組成搭檔施展驚人的「怪人快攻」，帶領曾經沒落的「無法飛翔的烏鴉」重返全國大賽舞台。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-216-z413",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "擁有中華民國國籍的旅日傳奇棒球名將「世界全壘打王」王貞治，以招牌「稻草人式打法（一本足打法）」聞名全球，他在日本職棒生涯一共擊出多少支全壘打，至今仍為世界職棒最高紀錄？",
+      "options": [
+        "756 支",
+        "762 支",
+        "800 支",
+        "868 支"
+      ],
+      "correctIndex": 3,
+      "explanation": "王貞治在讀賣巨人隊效力期間以「一本足打法」創下多項神話，職業生涯共擊出 868 支全壘打，至今仍為全世界職棒生涯全壘打總數最高紀錄保持人。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-217-8fp3",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在容器編排平台 Kubernetes（K8s）架構中，運行於每一個節點（Node）上並向 API Server 註冊、負責管理該節點上 Pod 與容器生命週期的核心節點代理程式（Node Agent）名稱為何？",
+      "options": [
+        "kube-scheduler",
+        "kubelet",
+        "kube-controller-manager",
+        "etcd"
+      ],
+      "correctIndex": 1,
+      "explanation": "kubelet 是運行在每個 Kubernetes 工作節點上的核心代理程式（Node Agent），負責與 API Server 通訊並確保 Pod Spec 中定義的容器在節點上正常啟動與健康運行。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-218-iunq",
+      "subject": "社會",
+      "stage": "國小",
+      "question": "位於南投縣魚池鄉、為台灣面積最大的天然湖泊，且以湖中央的「拉魯島」為界分為北半部形如日輪與南半部形如月鉤的著名觀光景點是哪裡？",
+      "options": [
+        "鯉魚潭",
+        "曾文水庫",
+        "日月潭",
+        "澄清湖"
+      ],
+      "correctIndex": 2,
+      "explanation": "日月潭位於南投縣魚池鄉，是台灣最大的湖泊，以拉魯島（舊名光華島）為界，北半部形似日輪、南半部形似月鉤而得名。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-219-imc2",
+      "subject": "國文",
+      "stage": "國中",
+      "question": "唐代詩人李白最膾炙人口的詩作〈靜夜思〉：「床前明月光，疑是地上霜。舉頭望明月，低頭思故鄉。」請問這首詩在格律形式上屬於哪一種詩體？",
+      "options": [
+        "五言絕句",
+        "七言絕句",
+        "五言律詩",
+        "七言律詩"
+      ],
+      "correctIndex": 0,
+      "explanation": "〈靜夜思〉全詩共四句、每句五字（共二十字），屬於經典的「五言絕句」（亦收錄於《唐詩三百首》五言絕句篇）。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-220-jg0x",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "2020 年第 92 屆奧斯卡金像獎上，由南韓導演奉俊昊執導、刻劃貧富差距的黑色幽默驚悚片一舉奪下最佳影片、最佳導演等 4 項大獎，成為奧斯卡史上首部奪得「最佳影片獎」的非英語電影是哪一部？",
+      "options": [
+        "羅馬 (Roma)",
+        "寄生上流 (Parasite)",
+        "小偷家族",
+        "在車上 (Drive My Car)"
+      ],
+      "correctIndex": 1,
+      "explanation": "《寄生上流》（Parasite）於 2020 年第 92 屆奧斯卡金像獎榮獲最佳影片、最佳導演、最佳原創劇本與最佳國際影片 4 項大獎，寫下首部非英語電影奪得奧斯卡最佳影片的歷史紀錄。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-221-d687",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "1979 年由富野由悠季執導、開創日本「真實系機器人動畫」先河的初代經典動畫《機動戰士鋼彈》中，主角阿姆羅·雷登上地球聯邦軍首台實戰用白色機動戰士「鋼彈」，其機體型號為何？",
+      "options": [
+        "MS-06S",
+        "RX-0",
+        "ZGMF-X10A",
+        "RX-78-2"
+      ],
+      "correctIndex": 3,
+      "explanation": "初代《機動戰士鋼彈》中阿姆羅·雷駕駛的地球聯邦軍白色機動戰士型號為「RX-78-2」；MS-06S 為夏亞專用薩克II、RX-0 為獨角獸鋼彈、ZGMF-X10A 為自由鋼彈。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-222-l0sb",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在網際網路 TCP/IP 傳輸層中，當用戶端與伺服器端建立一條可靠的 TCP 連線時，必須透過「三向交握（Three-way Handshake）」確認雙方收發能力，其封包控制旗標的正確傳送順序為何？",
+      "options": [
+        "ACK → SYN → FIN",
+        "SYN → ACK → SYN-ACK",
+        "SYN → SYN-ACK → ACK",
+        "FIN → ACK → SYN"
+      ],
+      "correctIndex": 2,
+      "explanation": "TCP 三向交握流程依序為：用戶端發送 SYN 請求連線、伺服器回覆 SYN-ACK 確認並同步、用戶端再回傳 ACK 完成連線建立（RFC 9293）。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-223-cavv",
+      "subject": "數學",
+      "stage": "國小",
+      "question": "在平面幾何學中，任意一個三角形的三個內角相加（三角形內角和）總是等於幾度？",
+      "options": [
+        "90 度",
+        "180 度",
+        "270 度",
+        "360 度"
+      ],
+      "correctIndex": 1,
+      "explanation": "在歐幾里得平面幾何中，任何三角形的三個內角相加總和皆為 180 度（相當於一個平角）；四邊形內角和則為 360 度。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-224-imrt",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣樂團「F.I.R. 飛兒樂團」於 2004 年發行首張同名專輯出道，其中因搭配經典台灣偶像劇《鬥魚》片尾曲而「未發片先轟動」的抒情搖滾代表作是哪一首？",
+      "options": [
+        "我們的愛",
+        "月牙灣",
+        "千年之戀",
+        "Lydia"
+      ],
+      "correctIndex": 3,
+      "explanation": "〈Lydia〉為 2004 年八大偶像劇《鬥魚》片尾曲，以帶有古典巴洛克風格的抒情搖滾旋律讓 F.I.R. 飛兒樂團在正式發片前即紅遍全台。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-225-cs0c",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "2020 年在 Nintendo Switch 發行並掀起全球「無人島移居熱潮」的社交模擬遊戲《集合啦！動物森友會》中，帶領玩家登島並負責發放帳篷、房屋貸款與管理居民服務處的狸貓社長角色名叫什麼？",
+      "options": [
+        "狸克 (Tom Nook)",
+        "西施惠 (Isabelle)",
+        "傅達 (Blathers)",
+        "曹賣 (Daisy Mae)"
+      ],
+      "correctIndex": 0,
+      "explanation": "「狸克（Tom Nook）」是《動物森友會》系列的核心經營角色，負責無人島移居計畫、提供房屋擴建貸款與經營居民服務中心；西施惠為其秘書助理、傅達為博物館館長、曹賣為大頭菜商人。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-226-ywsc",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣旅日傳奇棒球投手郭泰源，1985 年起效力日本職棒西武獅隊 13 年期間共拿下 117 勝（曾創下旅日外籍投手最多勝紀錄），他以剛猛速球聞名而被日本與台灣媒體譽為什麼外號？",
+      "options": [
+        "亞洲巨砲",
+        "森林王子",
+        "東方特快車",
+        "沉默的王牌"
+      ],
+      "correctIndex": 2,
+      "explanation": "郭泰源以時速高達 158 公里的剛猛速球威震日本職棒西武獅王朝，因而獲封「東方特快車（東方超特急）」美譽；亞洲巨砲為呂明賜、森林王子為張泰山、沉默的王牌為王建民。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-227-1qz1",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在軟體版本控制系統 Git 中，若只想將另一個分支上的「單一特定提交（Commit）」精準複製並套用到目前所在的分支，而不合併該分支其餘歷史紀錄，應使用哪一個指令？",
+      "options": [
+        "git rebase",
+        "git cherry-pick",
+        "git reset",
+        "git stash"
+      ],
+      "correctIndex": 1,
+      "explanation": "git cherry-pick 指令能將指定的單一或多個 Commit 所引入的變更精準套用到目前分支並產生新提交，常應用於緊急 Hotfix 修補或跨分支挑選特定功能。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-228-zp9w",
+      "subject": "自然",
+      "stage": "國小",
+      "question": "在台灣傳統二十四節氣中，每年國曆 6 月 20 日至 22 日前後、太陽直射北回歸線並使北半球「白晝最長、黑夜最短」的日子是哪一個節氣？",
+      "options": [
+        "立夏",
+        "芒種",
+        "夏至",
+        "大暑"
+      ],
+      "correctIndex": 2,
+      "explanation": "夏至當天太陽正好直射北回歸線，此時北半球的白晝為一年當中最長、黑夜最短；冬至則相反為白晝最短、黑夜最長。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-229-s53u",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "由台灣導演李安執導，周潤發、楊紫瓊、章子怡與張震主演，並於 2001 年代表台灣奪下第 73 屆奧斯卡金像獎「最佳外語片獎」的華語武俠電影經典名作是哪一部？",
+      "options": [
+        "臥虎藏龍",
+        "英雄",
+        "十面埋伏",
+        "飲食男女"
+      ],
+      "correctIndex": 0,
+      "explanation": "《臥虎藏龍》於 2000 年上映，由李安執導，除榮獲第 37 屆金馬獎最佳劇情片外，更代表台灣奪下第 73 屆奧斯卡金像獎最佳外語片獎及三項技術獎，創下華語電影歷史里程碑。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-230-fkxq",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "由波蘭 CD Projekt Red 開發、改編自安傑·薩普科夫斯基奇幻小說，玩家扮演獵魔士「利維亞的傑洛特」並榮獲 2015 年 The Game Awards（TGA）「年度最佳遊戲」的開放世界 RPG 大作是哪一款？",
+      "options": [
+        "上古卷軸V：無界天際",
+        "巫師3：狂獵 (The Witcher 3: Wild Hunt)",
+        "異塵餘生4",
+        "黑暗靈魂II"
+      ],
+      "correctIndex": 1,
+      "explanation": "《巫師3：狂獵》（The Witcher 3: Wild Hunt）於 2015 年推出，以龐大細膩的支線任務敘事與奇幻世界觀橫掃全球大獎，並奪下 2015 年 TGA 年度最佳遊戲（GOTY）。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-231-ygo3",
+      "subject": "流行音樂",
+      "stage": "高中",
+      "question": "1990 年台灣歌手林強發行首張台語專輯，以搖滾曲風打破傳統台語歌悲情形象、掀起「新台語歌運動」浪潮並大賣四十多萬張的同名代表作是哪一首？",
+      "options": [
+        "愛情限時批",
+        "追追追",
+        "世界第一等",
+        "向前走"
+      ],
+      "correctIndex": 3,
+      "explanation": "林強於 1990 年 12 月發行首張台語專輯《向前走》，將搖滾與電子元素融入台語歌，以積極昂揚的歌詞描寫青年北上打拚心聲，成為「新台語歌運動」的代表性里程碑。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-232-qkuz",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在關聯式資料庫 MySQL 預設的 InnoDB 儲存引擎中，為了加速磁碟 I/O 並支援高效的範圍查詢，主鍵（Clustered Index）與次級索引預設採用哪一種平衡多路搜尋樹資料結構？",
+      "options": [
+        "紅黑樹 (Red-Black Tree)",
+        "AVL 樹 (AVL Tree)",
+        "B+ 樹 (B+ Tree)",
+        "雜湊表 (Hash Table)"
+      ],
+      "correctIndex": 2,
+      "explanation": "MySQL InnoDB 儲存引擎預設採用 B+ 樹（B+ Tree）作為索引資料結構，將所有資料記錄集中存放於葉節點並以雙向鏈結串列相連，大幅降低磁碟 I/O 次數並提升範圍查詢效能。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-233-rhv3",
+      "subject": "社會",
+      "stage": "國小",
+      "question": "位於新北市貢寮區、面對太平洋並素有「台灣的眼睛」美譽，同時也是台灣本島最東端、每日迎接本島第一道曙光的燈塔是哪一座？",
+      "options": [
+        "富貴角燈塔",
+        "鵝鑾鼻燈塔",
+        "國聖港燈塔",
+        "三貂角燈塔"
+      ],
+      "correctIndex": 3,
+      "explanation": "三貂角燈塔建於 1935 年，位於新北市貢寮區，是台灣本島最東邊的燈塔，因位於極東點而能最早迎接每日曙光；富貴角位於極北、鵝鑾鼻位於極南、國聖港位於極西。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-234-ls5z",
+      "subject": "國文",
+      "stage": "國中",
+      "question": "北宋文學家范仲淹在名篇〈岳陽樓記〉中寫下千古名句「先天下之憂而憂」，請問緊接在其後的下一句為何？",
+      "options": [
+        "後天下之樂而樂",
+        "不以物喜，不以己悲",
+        "居廟堂之高則憂其民",
+        "處江湖之遠則憂其君"
+      ],
+      "correctIndex": 0,
+      "explanation": "范仲淹於〈岳陽樓記〉寫道「先天下之憂而憂，後天下之樂而樂」，展現以天下百姓福祉為先的胸懷與政治抱負。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-235-vzz6",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "2017 年由史克威爾艾尼克斯發行、白金工作室開發並由橫尾太郎執導，以人造人「寄葉二號 B 型（2B）」與「9S」為主角在末日地球對抗機械生物的人氣動作角色扮演遊戲是哪一款？",
+      "options": [
+        "隻狼：暗影雙死",
+        "尼爾：自動人形 (NieR:Automata)",
+        "魔兵驚天錄 (Bayonetta)",
+        "異度神劍2"
+      ],
+      "correctIndex": 1,
+      "explanation": "《尼爾：自動人形》（NieR:Automata）於 2017 年推出，由橫尾太郎執導並搭配岡部啓一的配樂，憑藉哲學深度劇情與流暢戰鬥口碑爆棚。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-236-f0ua",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣舉重名將許淑淨於 2016 年里約奧運奪下女子舉重 53 公斤級金牌後，於 2020 年底正式獲國際奧會通知遞補 2012 年倫敦奧運同量級金牌，締造了台灣奧運史上首位達成哪項紀錄的里程碑？",
+      "options": [
+        "單屆奧運奪得雙金",
+        "史上首位手握兩面奧運金牌的台灣選手",
+        "台灣首位男子舉重奧運金牌",
+        "連續四屆奧運奪牌"
+      ],
+      "correctIndex": 1,
+      "explanation": "許淑淨先在 2016 里約奧運奪金，隨後因 2012 倫敦奧運原金牌選手藥檢未過而正式遞補金牌，成為台灣奧運史上第一位擁有兩面奧運金牌的選手。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-237-wjuv",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在作業系統記憶體管理與快取（Cache）系統設計中，當快取空間已滿時，優先淘汰「最久未被存取使用」資料項目的經典快取置換演算法英文簡稱為何？",
+      "options": [
+        "FIFO",
+        "LFU",
+        "LRU",
+        "SJF"
+      ],
+      "correctIndex": 2,
+      "explanation": "LRU（Least Recently Used，最近最少使用演算法）在快取容量滿載時會優先淘汰距離上次存取時間最久遠的項目，實作上常搭配雜湊表與雙向鏈結串列達成 O(1) 時間複雜度。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-238-rds2",
+      "subject": "社會",
+      "stage": "國小",
+      "question": "立於沙洲之上、黑白相間方錐形鋼架結構的台灣本島最西端燈塔「國聖港燈塔」（又稱七股燈塔），位於哪一個縣市？",
+      "options": [
+        "雲林縣",
+        "嘉義縣",
+        "臺南市",
+        "高雄市"
+      ],
+      "correctIndex": 2,
+      "explanation": "國聖港燈塔位於臺南市七股區頂頭額沙洲上，為台灣本島最西端的燈塔，與富貴角（極北）、三貂角（極東）、鵝鑾鼻（極南）並列台灣本島四極點燈塔。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-239-x4ie",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣台語歌壇「二姐」江蕙於 1992 年發行並創下台灣官方銷量破百萬張紀錄、至今仍為台灣最暢銷的台語經典專輯是哪一張？",
+      "options": [
+        "酒後的心聲",
+        "家後",
+        "落雨聲",
+        "博杯"
+      ],
+      "correctIndex": 0,
+      "explanation": "《酒後的心聲》於 1992 年 10 月發行，在台銷量突破 116 萬張（全亞洲逾 300 萬張），改寫台語唱片製作與銷售歷史，至今仍是台灣官方紀錄唯一破百萬張的台語專輯。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-240-4dnb",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "2014 年上映、由馬志翔執導、魏德聖監製，改編自台灣日治時期「嘉義農林棒球隊」於 1931 年打進日本甲子園並奪得亞軍的熱血棒球國片是哪一部？",
+      "options": [
+        "球愛天空",
+        "KANO",
+        "紅葉小巨人",
+        "天后之戰"
+      ],
+      "correctIndex": 1,
+      "explanation": "電影《KANO》於 2014 年上映，真實重現由漢人、原住民與日本人組成的嘉義農林棒球隊（嘉農）在近藤兵太郎教練帶領下進軍甲子園奪得準優勝的傳奇故事。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-241-x7k2",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "2020 年由波蘭 CD Projekt Red 推出的開放世界科幻動作角色扮演遊戲《電馭叛客 2077》（Cyberpunk 2077）中，由好萊塢巨星基努·李維（Keanu Reeves）飾演並進行動作捕捉、在主角 V 腦海中浮現的傳奇搖滾客數位意識角色是誰？",
+      "options": [
+        "亞當·碎骨 (Adam Smasher)",
+        "竹村五郎 (Goro Takemura)",
+        "傑克·威爾斯 (Jackie Welles)",
+        "強尼·銀手 (Johnny Silverhand)"
+      ],
+      "correctIndex": 3,
+      "explanation": "基努·李維在《電馭叛客 2077》中飾演前武侍樂團主唱「強尼·銀手（Johnny Silverhand）」，其數位意識因 Relic 晶片意外寫入主角 V 的腦海，成為貫穿全劇的核心夥伴。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-242-q89e",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在 HTTP 網頁通訊與 RESTful API 狀態碼規範中，當伺服器已經理解請求且確認用戶端身分，但因該用戶端「缺乏存取特定資源的權限」而拒絕處理時，應回傳哪一個狀態碼？",
+      "options": [
+        "400 Bad Request",
+        "401 Unauthorized",
+        "403 Forbidden",
+        "404 Not Found"
+      ],
+      "correctIndex": 2,
+      "explanation": "依據 HTTP 規範，403 Forbidden 表示伺服器理解請求但拒絕執行，通常代表用戶端雖有有效身分憑證卻無足夠權限存取該資源；401 Unauthorized 則代表請求缺乏有效的身分驗證憑證。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-243-k64b",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "在台灣捷運站、火車站與大型公共場所常見標示「AED」的急救設備箱，當有人突然心跳停止時能自動偵測心律並協助急救，請問 AED 的中文全稱是什麼？",
+      "options": [
+        "自動體外心臟電擊去顫器",
+        "高壓氧氣呼吸輔助機",
+        "攜帶式血壓監測儀",
+        "緊急創傷止血包"
+      ],
+      "correctIndex": 0,
+      "explanation": "AED（Automated External Defibrillator）中文全稱為「自動體外心臟電擊去顫器」，俗稱「傻瓜電擊器」，操作時會有語音提示，能自動分析患者心律並在必要時施予電擊，配合 CPR 大幅提高突發性心跳停止患者的存活率。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-244-t7sv",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "2021 年隨九把刀執導電影《月老》上映而紅遍全亞洲、由創作才子韋禮安深情演唱，並相繼推出韓文版〈만약〉與日文版〈赤い糸〉的破億點擊神曲是哪一首？",
+      "options": [
+        "女孩",
+        "慢慢等",
+        "如果可以",
+        "還是會"
+      ],
+      "correctIndex": 2,
+      "explanation": "〈如果可以〉（英文：Red Scarf）由九把刀作詞、韋禮安與 JerryC 作曲、韋禮安演唱，為 2021 年電影《月老》主題曲，入圍第 58 屆金馬獎最佳原創電影歌曲並橫掃各大串流年度排行榜冠軍。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-245-94t0",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本小說家日向夏創作、改編動畫後風靡全球的宮廷解謎人氣作品《藥師少女的獨語》中，原本在花街擔任藥師、因精通毒物與草藥知識而被派到後宮擔任「試毒官」的女主角名字叫什麼？",
+      "options": [
+        "玉葉",
+        "貓貓",
+        "壬氏",
+        "里樹"
+      ],
+      "correctIndex": 1,
+      "explanation": "《藥師少女的獨語》女主角名為「貓貓（Maomao）」，從小在花街藥舖長大並對草藥與毒物有濃厚興趣，進入後宮擔任翡翠宮玉葉妃的試毒侍女，憑藉敏銳推理與醫藥知識屢破奇案。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-246-8olr",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "2012 年 2 月效力美國職籃（NBA）紐約尼克隊期間以驚人表現掀起全球「林來瘋（Linsanity）」熱潮的華裔球星林書豪，大學時期畢業於美國哪一所常春藤名校？",
+      "options": [
+        "史丹佛大學",
+        "耶魯大學",
+        "杜克大學",
+        "哈佛大學"
+      ],
+      "correctIndex": 3,
+      "explanation": "林書豪大學就讀於哈佛大學（Harvard University），四年間三次入選常春藤盟校年度最佳陣容並取得經濟學位，成為 NBA 歷史上少見的哈佛大學畢業生。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-247-45vv",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在現代網頁與 API 安全授權架構中，允許資源擁有者在不洩漏帳號密碼給第三方應用的情況下，透過授權伺服器核發「存取權杖（Access Token）」來取得受限資源存取權的業界標準開放協定為何？（於 RFC 6749 定義）",
+      "options": [
+        "OAuth 2.0",
+        "SMTP",
+        "SNMP",
+        "Telnet"
+      ],
+      "correctIndex": 0,
+      "explanation": "OAuth 2.0（RFC 6749）為現行業界標準的開放授權框架，透過授權伺服器（Authorization Server）核發 Access Token 讓第三方應用程式存取受保護資源，無需直接交出使用者密碼。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-248-75b7",
+      "subject": "自然",
+      "stage": "國小",
+      "question": "台灣夏季午後常出現來得快、去得也快且伴隨雷電的「西北雨」（午後雷陣雨），主要是因為白天太陽照射地表使潮濕空氣受熱強烈上升、冷卻凝結而成的哪一種降雨類型？",
+      "options": [
+        "地形雨",
+        "對流雨",
+        "鋒面雨",
+        "氣旋雨"
+      ],
+      "correctIndex": 1,
+      "explanation": "台灣夏季午後常見的「西北雨」屬於「對流雨」，因白天強烈日照加熱地表空氣，使暖濕空氣劇烈上升對流並發展為積雨雲，進而降下短時強降雨。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-249-1btg",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2024 年由徐譽庭編導、林依晨與許瑋甯主演，以雙線交叉敘事探討兩位同齡女性四十歲人生抉擇，並讓許瑋甯蟬聯第 59 屆金鐘獎「迷你劇集／電視電影女主角獎」的台劇是哪一部？",
+      "options": [
+        "華燈初上",
+        "俗女養成記",
+        "人選之人—造浪者",
+        "不夠善良的我們"
+      ],
+      "correctIndex": 3,
+      "explanation": "《不夠善良的我們》於 2024 年播出，由徐譽庭擔任編劇與導演，探討都會女性的中年課題，於第 59 屆金鐘獎榮獲迷你劇集女主角獎（許瑋甯）、迷你劇集男配角獎（柯震東）與最佳戲劇原創歌曲獎（蔡健雅〈芬蘭距離〉）等大獎。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-250-s049",
+      "subject": "國文",
+      "stage": "國中",
+      "question": "成語「破釜沉舟」常比喻下定決心、義無反顧，典故出自司馬遷《史記·項羽本紀》，請問是哪一位歷史人物在「鉅鹿之戰」渡河後鑿沉渡船、打破炊具以激勵士氣？",
+      "options": [
+        "項羽",
+        "劉邦",
+        "韓信",
+        "勾踐"
+      ],
+      "correctIndex": 0,
+      "explanation": "秦末鉅鹿之戰時，項羽率軍渡過漳水後下令鑿沉船隻、砸破煮飯鍋釜，僅帶三日口糧以示有進無退的決心，最終大破秦軍，留下「破釜沉舟」典故。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-251-fupe",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家遠藤達哉創作的超人氣動漫《SPY×FAMILY 間諜家家酒》中，西國頂尖間諜「黃昏」（洛伊德·佛傑）為了執行「梟計畫」接近目標，必須讓養女安妮亞進入東國哪一所名門貴族學校就讀？",
+      "options": [
+        "秀知院學園",
+        "雄英高中",
+        "伊甸學園",
+        "帝丹高中"
+      ],
+      "correctIndex": 2,
+      "explanation": "在《SPY×FAMILY 間諜家家酒》中，黃昏收養具備讀心術的安妮亞並與約兒組成假家庭，核心任務便是讓安妮亞考入名門「伊甸學園」並成為獲得八顆「星星」的皇帝學徒，藉以接觸東國國家統一黨黨魁唐納文·戴斯蒙德。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-252-95uv",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在網際網路 HTTPS 與 TLS 安全傳輸協定中，為了讓單一 IP 位址的伺服器能同時託管多個不同網域的 SSL/TLS 憑證，讓用戶端在交握初期（ClientHello）即告知欲連線主機名稱的擴充機制簡稱為何？",
+      "options": [
+        "HSTS",
+        "SNI",
+        "OCSP",
+        "CORS"
+      ],
+      "correctIndex": 1,
+      "explanation": "SNI（Server Name Indication，伺服器名稱指示，RFC 6066）為 TLS 協定的擴充欄位，讓用戶端在 TLS 交握初期即送出目標網域名稱，使同一個 IP 位址能正確對應並回傳對應網域的數位憑證。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-253-goco",
+      "subject": "數學",
+      "stage": "國小",
+      "question": "在標準時間單位換算中，一天（24 小時）總共有多少分鐘？",
+      "options": [
+        "720 分鐘",
+        "1,080 分鐘",
+        "1,200 分鐘",
+        "1,440 分鐘"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 小時等於 60 分鐘，因此一天 24 小時總計為 24 × 60 = 1,440 分鐘。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-254-a4w0",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "「國民歌王」周華健於 1997 年發行國語專輯《朋友》，其中由劉志宏作曲、劉思銘填詞並唱道「朋友一生一起走，那些日子不再有」的畢業季與 KTV 必點神曲是哪一首？",
+      "options": [
+        "朋友",
+        "花心",
+        "其實不想走",
+        "風雨無阻"
+      ],
+      "correctIndex": 0,
+      "explanation": "〈朋友〉收錄於周華健 1997 年由滾石唱片發行的同名專輯《朋友》，由劉志宏作曲、劉思銘填詞、洪敬堯編曲，成為華語樂壇最具代表性的友誼與畢業經典歌曲。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-255-qen9",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本卡普空（Capcom）於 1996 年推出的經典生存恐怖遊戲系列，故事起源於拉昆市洋館事件與「保護傘公司」生化危機，台灣玩家俗稱《惡靈古堡》，其歐美英文官方標題為何？",
+      "options": [
+        "Silent Hill",
+        "Fatal Frame",
+        "Resident Evil",
+        "Dead Space"
+      ],
+      "correctIndex": 2,
+      "explanation": "《惡靈古堡》日版原名為《Biohazard》，因歐美地區商標重複問題而改名為《Resident Evil》（常駐之惡），台灣遂依歐美版名稱與初代洋館場景譯為《惡靈古堡》。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-256-y2zn",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣女子拳擊好手吳詩儀於 2024 年巴黎奧運拳擊賽場一路過關斬將，最終在女子拳擊哪一個量級奪下銅牌，為中華代表團進帳該屆奧運拳擊項目獎牌？",
+      "options": [
+        "50 公斤級",
+        "60 公斤級",
+        "66 公斤級",
+        "75 公斤級"
+      ],
+      "correctIndex": 1,
+      "explanation": "吳詩儀於 2024 年巴黎奧運參加女子拳擊 60 公斤級（輕量級）賽事，在八強擊敗厄瓜多選手闖進四強，最終為台灣奪得銅牌；66 公斤級銅牌則由陳念琴奪得。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-257-v6zy",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在網頁安全與 HTTPS 通訊協定中，用來讓伺服器告知瀏覽器「日後連線該網域僅能使用 HTTPS 加密傳輸，並自動將 HTTP 請求升級」的安全回應標頭簡稱為何？",
+      "options": [
+        "CORS",
+        "CSP",
+        "HSTS",
+        "CSRF"
+      ],
+      "correctIndex": 2,
+      "explanation": "HSTS（HTTP Strict Transport Security，Strict-Transport-Security 標頭，RFC 6797）告知瀏覽器應強制透過 HTTPS 存取網站，藉此防範降級攻擊與中間人攻擊。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-258-t024",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "發源自台北信義路、以「黃金 18 摺」小籠包聞名國際，並曾在 1993 年獲《紐約時報》評選為「世界十大美食餐廳」之一的台灣知名餐飲品牌為何？",
+      "options": [
+        "欣葉台菜",
+        "鼎泰豐",
+        "春水堂",
+        "度小月"
+      ],
+      "correctIndex": 1,
+      "explanation": "鼎泰豐於 1958 年創立（原為油行，1972 年轉型兼賣小籠包），1993 年獲《紐約時報》評選為「世界十大美食餐廳」之一，成為代表台灣的國際餐飲名店。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-259-o3zo",
+      "subject": "自然",
+      "stage": "國中",
+      "question": "在人體血液循環系統中，紅血球內負責攜帶氧氣並將其輸送至全身組織細胞，且因結構中心含有鐵離子而使血液呈現鮮紅色的蛋白質是什麼？",
+      "options": [
+        "胰島素",
+        "膠原蛋白",
+        "白蛋白",
+        "血紅素 (Hemoglobin)"
+      ],
+      "correctIndex": 3,
+      "explanation": "血紅素（Hemoglobin，又稱血紅蛋白）是紅血球內含鐵的攜氧結合蛋白，其結構中央的亞鐵離子可逆地結合氧分子，負責將氧氣由肺部輸送至全身。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-260-g6pq",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2020 年上映、由許承傑執導，陳淑芳、謝盈萱與徐若瑄領銜主演，描述台南林秀英阿嬤操辦丈夫後事的家庭親情電影，並讓陳淑芳奪下第 57 屆金馬獎「最佳女主角」的國片是哪一部？",
+      "options": [
+        "孤味",
+        "親愛的房客",
+        "陽光普照",
+        "消失的情人節"
+      ],
+      "correctIndex": 0,
+      "explanation": "《孤味》於 2020 年上映，票房突破 1.9 億元，81 歲的「國民阿嬤」陳淑芳於第 57 屆金馬獎憑《孤味》榮獲最佳女主角，並同時以《親愛的房客》獲得最佳女配角，創下金馬史上首位同屆包辦雙料演技獎紀錄。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-261-p1j1",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家堀越耕平創作的超人氣熱血少年漫畫《我的英雄學院》中，主角綠谷出久原本是毫無超能力的少年，後來繼承了第一名英雄「歐爾麥特」代代相傳的哪一個「個性」？",
+      "options": [
+        "人人為我 (All For One)",
+        "半冷半燃",
+        "我為人人 (One For All)",
+        "爆破"
+      ],
+      "correctIndex": 2,
+      "explanation": "綠谷出久繼承自歐爾麥特的個性名為「我為人人（One For All）」，是能夠儲蓄力量並透過意志代代傳承的強大能力；「人人為我（All For One）」則為宿敵反派的能力。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-262-k0dt",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在分散式快取與負載均衡架構中，將伺服器節點與資料鍵值同時映射至一個環狀雜湊空間（Hash Ring），使得單一節點增減時僅需遷移鄰近少數資料的經典演算法為何？",
+      "options": [
+        "雜湊碰撞 (Hash Collision)",
+        "一致性雜湊 (Consistent Hashing)",
+        "布隆過濾器 (Bloom Filter)",
+        "二元搜尋 (Binary Search)"
+      ],
+      "correctIndex": 1,
+      "explanation": "一致性雜湊（Consistent Hashing）由 David Karger 等人於 1997 年提出，透過雜湊環映射資料與節點，解決傳統取餘數雜湊在節點擴縮容時導致大規模快取失效（Cache Miss）的問題。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-263-1p15",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "發源自台中市四維街（前身為「陽羨茶行」）、1980 年代以雪克杯手搖泡沫紅茶起家並於 1987 年推出經典飲品「珍珠奶茶」的台灣知名連鎖茶館為何？",
+      "options": [
+        "五十嵐",
+        "清心福全",
+        "春水堂",
+        "天仁茗茶"
+      ],
+      "correctIndex": 2,
+      "explanation": "春水堂人文茶館創立於 1983 年（原名陽羨茶行），率先以雪克杯研發泡沫紅茶並於 1987 年將傳統粉圓加入奶茶推出「珍珠奶茶」，成為台灣手搖茶文化的重要發源代表之一。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-264-4gss",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "馬來西亞籍華語情歌天后梁靜茹於 2000 年發行第二張中文專輯，其中由光良作曲、瑞業作詞並成為台灣 KTV 告白必唱經典的同名代表作是哪一首？",
+      "options": [
+        "勇氣",
+        "分手快樂",
+        "可惜不是你",
+        "寧夏"
+      ],
+      "correctIndex": 0,
+      "explanation": "〈勇氣〉由光良作曲、瑞業填詞，收錄於梁靜茹 2000 年發行的同名專輯《勇氣》，全亞洲銷量達 120 萬張並讓梁靜茹迅速走紅，成為華語情歌經典。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-265-r6gm",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本漫畫家空知英秋創作、將江戶時代與外星人「天人」科幻搞笑元素結合的《週刊少年 Jump》人氣作品《銀魂》中，主角坂田銀時所經營、只要付錢什麼委託都接的自由業小團隊名稱為何？",
+      "options": [
+        "真選組",
+        "鬼兵隊",
+        "快援隊",
+        "萬事屋"
+      ],
+      "correctIndex": 3,
+      "explanation": "「萬事屋（萬事屋阿銀）」由坂田銀時創立，成員包含志村新八、神樂與巨犬定春，標榜只要有委託費無論尋貓或保衛江戶都接案；真選組則為江戶武裝警察組織。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-266-riwi",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣「抗癌拳后」陳念琴於 2024 年巴黎奧運克服過往病痛一路闖進四強，最終在女子拳擊哪一個量級奪下銅牌，並以賽後「比愛心」與開朗笑容圈粉無數？",
+      "options": [
+        "57 公斤級",
+        "66 公斤級",
+        "60 公斤級",
+        "50 公斤級"
+      ],
+      "correctIndex": 1,
+      "explanation": "陳念琴於 2024 年巴黎奧運出戰女子拳擊 66 公斤級（次中量級）賽事奪得銅牌；同屆女子 57 公斤級金牌為林郁婷、60 公斤級銅牌為吳詩儀。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-267-1qgw",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在電腦科學與巨量資料檢索領域中，由 Burton Howard Bloom 於 1970 年提出、利用位元陣列與多個雜湊函式來高效率判斷元素是否存在於集合中（具假陽性但絕無假陰性）的機率型資料結構為何？",
+      "options": [
+        "布隆過濾器 (Bloom Filter)",
+        "紅黑樹 (Red-Black Tree)",
+        "前綴樹 (Trie)",
+        "並查集 (Disjoint Set)"
+      ],
+      "correctIndex": 0,
+      "explanation": "布隆過濾器（Bloom Filter）以極小記憶體空間實現 O(k) 快速成員查詢；若回傳不存在則「一定不在集合中」，若回傳存在則「可能在集合中」，廣泛應用於資料庫與快取穿透防護。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-268-lypl",
+      "subject": "自然",
+      "stage": "國小",
+      "question": "在太陽系八大行星之中，體積與質量最大、且大氣層表面擁有著名巨型反氣旋風暴「大紅斑」的氣態行星是哪一顆？",
+      "options": [
+        "土星",
+        "木星",
+        "天王星",
+        "海王星"
+      ],
+      "correctIndex": 1,
+      "explanation": "木星（Jupiter）為太陽系體積與質量最大的行星，其南半球大氣層擁有持續觀測逾數百年的標誌性反氣旋風暴「大紅斑」。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-269-7auo",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣傳統雜貨店（柑仔店）與夜市常見的懷舊玻璃瓶裝碳酸飲料，瓶口內含一顆透明玻璃珠靠瓶內氣壓頂住防止漏氣、須向下按壓彈珠才能喝的飲品是什麼？",
+      "options": [
+        "沙士",
+        "麥根沙士",
+        "蘋果西打",
+        "彈珠汽水"
+      ],
+      "correctIndex": 3,
+      "explanation": "「彈珠汽水」（日語：ラムネ，Ramune）玻璃瓶口設有塑膠環與玻璃珠，靠二氧化碳氣壓頂住瓶口密封，瓶頸內凹設計讓壓入瓶內的彈珠不會掉進瓶底。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-270-ms1n",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2016 年由韓國導演延尚昊執導、孔劉與馬東石主演，描述首爾開往釜山的 KTX 高速列車上爆發喪屍病毒危機並創下台灣韓片票房奇蹟的災難電影是哪一部？",
+      "options": [
+        "屍速列車 (Train to Busan)",
+        "與神同行",
+        "寄生上流",
+        "破墓"
+      ],
+      "correctIndex": 0,
+      "explanation": "《屍速列車》（Train to Busan）於 2016 年上映，為韓國影史首部大型喪屍災難長片，以高速列車封閉空間刻劃人性掙扎與父女親情，在台創下現象級票房紀錄。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-271-7o1e",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "日本作家川原礫創作的人氣輕小說與動畫《刀劍神域》（Sword Art Online）中，主角桐人等一萬名玩家在遊戲開服日被困在名為「艾恩葛朗特」的巨大浮游城內，必須攻略至第幾層才能通關登出？",
+      "options": [
+        "第 50 層",
+        "第 75 層",
+        "第 100 層",
+        "第 120 層"
+      ],
+      "correctIndex": 2,
+      "explanation": "在《刀劍神域》艾恩葛朗特篇中，開發者茅場晶彥宣布浮游城「艾恩葛朗特」共 100 層，玩家唯有打倒第 100 層頭目通關才能解除強制登出限制，且遊戲內死亡等同現實死亡。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-272-g5hd",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在 Unix 與 Linux 作業系統檔案權限管理中，若對檔案執行 chmod 755 指令，代表檔案擁有者具備讀寫執行權限（7），而同群組與其他使用者具備的數字 5 權限代表哪兩種權限的組合？",
+      "options": [
+        "讀取與寫入 (rw-)",
+        "讀取與執行 (r-x)",
+        "寫入與執行 (-wx)",
+        "僅限寫入 (-w-)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Linux 八進位權限由讀取（r = 4）、寫入（w = 2）、執行（x = 1）相加而成，因此數字 5（4 + 0 + 1）代表「讀取與執行（r-x）」權限。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-273-swnc",
+      "subject": "國文",
+      "stage": "國小",
+      "question": "成語「亡羊補牢」出自《戰國策》，比喻發生錯誤或遭受損失後及時設法補救還不算太晚，請問成語中的「牢」原本指的是什麼？",
+      "options": [
+        "堅固的監獄",
+        "農夫的工具箱",
+        "關牲畜的圈欄",
+        "儲存糧食的倉庫"
+      ],
+      "correctIndex": 2,
+      "explanation": "《戰國策·楚策四》記載「亡羊而補牢，未為遲也」，其中「牢」指的是關養牛羊等牲畜的圈欄，羊隻遺失後修補羊圈可防止再次損失。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-274-66c5",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣「情歌王子」張信哲於 1993 年發行專輯《心事》，其中由李宗盛填詞、黎沸揮作曲、鮑比達編曲，並成為傳唱三十餘年經典代表作的第一主打歌曲是哪一首？",
+      "options": [
+        "愛如潮水",
+        "過火",
+        "太想愛你",
+        "信仰"
+      ],
+      "correctIndex": 0,
+      "explanation": "〈愛如潮水〉收錄於張信哲 1993 年《心事》專輯，由李宗盛填詞、改編自黎沸揮〈愛你的餘溫〉，成為張信哲歌唱生涯的重要轉捩點與華語流行經典。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-275-wdhq",
+      "subject": "體育運動",
+      "stage": "國中",
+      "question": "在奧運與國際田徑總會規範的標準室外全天候田徑場跑道中，最內側第 1 跑道繞行一圈的標準總長度為多少公尺？",
+      "options": [
+        "200 公尺",
+        "400 公尺",
+        "500 公尺",
+        "800 公尺"
+      ],
+      "correctIndex": 1,
+      "explanation": "依據國際田總場地設施標準，標準室外田徑場最內側第 1 跑道一圈總長為 400 公尺，每條跑道寬 1.22 公尺，外側跑道會依前伸數設定錯列起跑線。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-276-pot5",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "2020 年由美國獨立遊戲工作室 Supergiant Games 推出、玩家扮演冥界王子「扎格柔斯」試圖逃離冥府並勇奪 TGA 2020「最佳動作遊戲」與「最佳獨立遊戲」的 Roguelike 名作是哪一款？",
+      "options": [
+        "死亡細胞 (Dead Cells)",
+        "空洞騎士 (Hollow Knight)",
+        "殺戮尖塔 (Slay the Spire)",
+        "黑帝斯 (Hades)"
+      ],
+      "correctIndex": 3,
+      "explanation": "《黑帝斯》（Hades）於 2020 年正式發售，結合希臘神話敘事與高爽度 Roguelike 砍殺玩法，橫掃遊戲大獎、英國學院遊戲獎與 D.I.C.E. 大獎等多項年度大獎。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-277-gyw1",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在分散式微服務高可用性架構中，「斷路器模式（Circuit Breaker Pattern）」會在下游依賴服務連續失敗達閾值時切換至哪一個狀態，立即快速失敗（Fail Fast）以防止系統雪崩？",
+      "options": [
+        "關閉狀態 (Closed)",
+        "開啟狀態 (Open)",
+        "半開狀態 (Half-Open)",
+        "待命狀態 (Standby)"
+      ],
+      "correctIndex": 1,
+      "explanation": "斷路器在正常時處於「關閉（Closed）」狀態；當錯誤次數達閾值則跳閘進入「開啟（Open）」狀態，直接拒絕後續請求而不轉發給故障服務；冷卻期後進入「半開（Half-Open）」嘗試探測恢復。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-278-m2k6",
+      "subject": "自然",
+      "stage": "國小",
+      "question": "地球繞著地軸每天自轉一圈，讓我們看到太陽日復一日地從東邊升起、西邊落下。請問從赤道上空觀察，地球自轉的方向是哪一種？",
+      "options": [
+        "由東向西",
+        "由西向東",
+        "由南向北",
+        "由北向南"
+      ],
+      "correctIndex": 1,
+      "explanation": "地球每日由西向東自轉（若從北極上空俯瞰為逆時針方向），因此地面上的我們才會觀察到太陽、月亮與星星每日東升西落的視運動現象。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-279-fjj8",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2021 年上映、由殷振豪執導，邱澤與許瑋甯領銜主演「阿成」與「浩婷」，搭配茄子蛋台語主題曲〈愛情你比我想的閣較偉大〉並創下全台逾 4 億元票房的浪漫愛情台片是哪一部？",
+      "options": [
+        "孤味",
+        "消失的情人節",
+        "刻在你心底的名字",
+        "當男人戀愛時"
+      ],
+      "correctIndex": 3,
+      "explanation": "《當男人戀愛時》於 2021 年 4 月上映，改編自韓國電影《不標準情人》，在台創下超過 4 億元台幣票房佳績，片中台詞「啥款」也成為年度流行語。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-280-30ia",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "2021 年由瑞典霧影工作室（Hazelight Studios）開發、不支援單人遊玩而必須雙人合作破關，並勇奪該年度 The Game Awards（TGA）「年度最佳遊戲（GOTY）」的動作冒險遊戲是哪一款？",
+      "options": [
+        "雙人成行 (It Takes Two)",
+        "惡靈古堡 村莊",
+        "密特羅德 生存恐懼",
+        "死亡循環 (Deathloop)"
+      ],
+      "correctIndex": 0,
+      "explanation": "《雙人成行》（It Takes Two）描述一對面臨離婚的夫妻被變成玩偶後攜手合作的冒險故事，憑藉充滿巧思的雙人協力關卡奪下 TGA 2021 年度最佳遊戲，全球銷量突破 2,000 萬套。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-281-g4vo",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "「台灣柔道男神」楊勇緯於 2020 東京奧運（2021 年舉辦）男子柔道項目一路殺進金牌戰最終奪得銀牌，不僅為中華代表團摘下該屆奧運首面獎牌，更締造台灣奧運史上第一面柔道獎牌，他參加的是哪一個量級？",
+      "options": [
+        "52 公斤級",
+        "57 公斤級",
+        "60 公斤級",
+        "66 公斤級"
+      ],
+      "correctIndex": 2,
+      "explanation": "排灣族柔道好手楊勇緯主攻男子 60 公斤級，於 2020 東京奧運勇奪銀牌，創下台灣奧運史上首面柔道獎牌紀錄，隨後也於 2021 年登上該量級世界排名第一。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-282-416j",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在分散式系統與 Web API 設計中，為了確保用戶端因網路逾時而重試（Retry）同一筆扣款或訂單請求時，伺服器執行一次與執行多次對系統狀態產生的結果完全一致，該介面設計應具備哪一種特性？",
+      "options": [
+        "多型性 (Polymorphism)",
+        "冪等性 (Idempotency)",
+        "封裝性 (Encapsulation)",
+        "非同步性 (Asynchrony)"
+      ],
+      "correctIndex": 1,
+      "explanation": "冪等性（Idempotency）指同一操作執行一次或連續重複執行多次，對系統狀態產生的副作用與最終結果皆相同；實務上常透過 Idempotency-Key 搭配狀態鎖來確保金流與訂單安全。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-283-j2pl",
+      "subject": "社會",
+      "stage": "國小",
+      "question": "台灣本島四面環海，在所有「縣」級行政區之中，唯一完全不靠海的內陸縣是哪一個？",
+      "options": [
+        "苗栗縣",
+        "彰化縣",
+        "南投縣",
+        "嘉義縣"
+      ],
+      "correctIndex": 2,
+      "explanation": "南投縣位於台灣本島正中央，為台灣唯一不靠海的縣份，境內擁有日月潭與台灣最高峰玉山。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-284-dkiz",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "台灣創作歌手張懸（焦安溥）於 2007 年發行專輯《親愛的...我還不知道》，其中歌詞唱道「在所有人事已非的景色裡，我最喜歡你」的首波主打代表作是哪一首？",
+      "options": [
+        "喜歡",
+        "寶貝",
+        "模樣",
+        "兒歌"
+      ],
+      "correctIndex": 0,
+      "explanation": "〈喜歡〉由張懸親自包辦詞曲與編曲，收錄於 2007 年《親愛的...我還不知道》專輯，是台灣吉他社團與文青樂迷傳唱多年的經典之作。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-285-vbin",
+      "subject": "數學",
+      "stage": "國中",
+      "question": "在平面幾何學中，任何一個邊數大於或等於 3 的簡單凸多邊形（不論是三角形、五邊形或十邊形），其所有「外角」的度數總和恆等於多少度？",
+      "options": [
+        "90 度",
+        "180 度",
+        "270 度",
+        "360 度"
+      ],
+      "correctIndex": 3,
+      "explanation": "任何簡單凸多邊形的外角和恆等於 360 度；內角和則隨邊數 n 增加而依 (n - 2) × 180° 遞增。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-286-ic11",
+      "subject": "時事冷知識",
+      "stage": "高中",
+      "question": "2017 年由白金工作室開發、橫尾太郎擔任總監的動作角色扮演遊戲，玩家操作人造人「寄葉二號 B 型（2B）」與「9S」為奪回地球而與外星機械生物戰鬥，該作名稱為何？",
+      "options": [
+        "最終幻想 XV",
+        "尼爾：自動人形 (NieR:Automata)",
+        "魔兵驚天錄 2",
+        "異界鎖鏈 (Astral Chain)"
+      ],
+      "correctIndex": 1,
+      "explanation": "《尼爾：自動人形》（NieR:Automata）由橫尾太郎編劇與執導、白金工作室開發，以多周目敘事、哲學反思與高人氣主角 2B 聞名，全球累計出貨量突破 1,000 萬套。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-287-y7wu",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在網頁應用程式安全領域中，攻擊者誘騙已登入目標網站的使用者瀏覽第三方惡意頁面，藉瀏覽器自動夾帶身分憑證（如 Cookie）而發送非本意操作的攻擊手法簡稱為何？",
+      "options": [
+        "XSS",
+        "SQLi",
+        "CSRF",
+        "DDoS"
+      ],
+      "correctIndex": 2,
+      "explanation": "CSRF（Cross-Site Request Forgery，跨站請求偽造）利用網站對使用者瀏覽器憑證的信任，誘導瀏覽器在不知情下執行轉帳或變更設定等非本意請求，常透過 CSRF Token 與 SameSite Cookie 防禦。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-288-xbfj",
+      "subject": "國文",
+      "stage": "國小",
+      "question": "在古典名著《西遊記》中，孫悟空向東海龍王索討的兵器「如意金箍棒」，書中記載它原本是哪一位上古傳說人物治水時遺留下的「定海神珍鐵」？",
+      "options": [
+        "盤古",
+        "大禹",
+        "神農",
+        "伏羲"
+      ],
+      "correctIndex": 1,
+      "explanation": "《西遊記》記載如意金箍棒原為大禹治水時遺下的「天河定底神珍鐵」，重一萬三千五百斤，存放於東海。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-289-890n",
+      "subject": "自然",
+      "stage": "國中",
+      "question": "在舞台表演與低溫物流中常被用來製造白色煙霧效果的「乾冰」，其實是哪一種氣體在常壓、極低溫下的固態形式？",
+      "options": [
+        "氮氣",
+        "氧氣",
+        "氫氣",
+        "二氧化碳"
+      ],
+      "correctIndex": 3,
+      "explanation": "乾冰是固態的二氧化碳，在常壓下於攝氏負 78.5 度左右會直接從固態昇華為氣態，不會經過液態階段。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-290-663h",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "2001 年改編自日本漫畫《花樣男子》、由徐熙媛（大 S）與 F4 主演，被台灣媒體譽為「台灣偶像劇鼻祖」並席捲全亞洲的青春校園劇是哪一部？",
+      "options": [
+        "流星花園",
+        "惡作劇之吻",
+        "王子變青蛙",
+        "命中注定我愛你"
+      ],
+      "correctIndex": 0,
+      "explanation": "《流星花園》於 2001 年在華視播出，開創台灣偶像劇熱潮，並讓飾演 F4 的言承旭、周渝民、吳建豪與朱孝天紅遍亞洲。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-291-jdze",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣「舉重女神」郭婞淳在 2020 東京奧運舉重女子 59 公斤級比賽中，以抓舉 103 公斤、挺舉 133 公斤奪得中華台北代表團該屆首金，她所創下的奧運紀錄總成績是多少公斤？",
+      "options": [
+        "226 公斤",
+        "231 公斤",
+        "236 公斤",
+        "241 公斤"
+      ],
+      "correctIndex": 2,
+      "explanation": "郭婞淳於 2021 年 7 月 27 日東京奧運以抓舉 103 公斤、挺舉 133 公斤、總成績 236 公斤刷新三項奧運紀錄並摘下金牌。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-292-vb2m",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在關聯式資料庫管理系統（DBMS）中，確保交易（Transaction）正確可靠的四大特性簡稱為「ACID」，其中的字母「I」代表什麼特性？",
+      "options": [
+        "一致性 (Consistency)",
+        "隔離性 (Isolation)",
+        "不可變性 (Immutability)",
+        "索引性 (Indexing)"
+      ],
+      "correctIndex": 1,
+      "explanation": "ACID 代表原子性（Atomicity）、一致性（Consistency）、隔離性（Isolation）與持久性（Durability），其中隔離性可防止多個併發事務交叉執行時造成資料不一致。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-293-o0m6",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣懷舊經典飲料「彈珠汽水」之所以能密封不漏氣，主要是利用瓶內哪一種氣體的壓力將玻璃彈珠頂住瓶口？",
+      "options": [
+        "氧氣",
+        "氮氣",
+        "二氧化碳",
+        "氫氣"
+      ],
+      "correctIndex": 2,
+      "explanation": "彈珠汽水瓶口的玻璃珠是靠瓶內二氧化碳氣體的壓力頂住瓶口塑膠環，進而達到密封防止漏氣的效果。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-294-919o",
+      "subject": "數學",
+      "stage": "國中",
+      "question": "著名的「費氏數列（Fibonacci sequence）」每一項都是前兩項之和，若前六項依序為 1、1、2、3、5、8，請問第七項數字是多少？",
+      "options": [
+        "11",
+        "13",
+        "15",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "費氏數列的遞迴規則為前兩數相加等於下一數，因此第七項為 5 + 8 = 13。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-295-fvbh",
+      "subject": "流行音樂",
+      "stage": "國中",
+      "question": "榮獲第 18 屆金曲獎「最佳樂團獎」，並以收錄於《小宇宙》專輯的代表作〈小情歌〉奪得「最佳作曲人獎」的台灣樂團是哪一支？",
+      "options": [
+        "茄子蛋",
+        "宇宙人",
+        "滅火器",
+        "蘇打綠"
+      ],
+      "correctIndex": 3,
+      "explanation": "蘇打綠於 2006 年發行第二張專輯《小宇宙》，並於 2007 年第 18 屆金曲獎榮獲最佳樂團獎與最佳作曲人獎（小情歌）。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-296-niek",
+      "subject": "社會",
+      "stage": "高中",
+      "question": "1895 年《馬關條約》簽訂後，台灣仕紳與民眾反抗日本接收而成立「台灣民主國」，並以藍地黃虎旗為國旗，當時被推舉為首任大總統的是誰？",
+      "options": [
+        "唐景崧",
+        "劉永福",
+        "邱逢甲",
+        "沈葆楨"
+      ],
+      "correctIndex": 0,
+      "explanation": "1895 年 5 月台灣仕紳邱逢甲等人奉原台灣巡撫唐景崧為台灣民主國大總統，建元「永清」，唐景崧離台後再由劉永福繼任。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-297-t0yu",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "2023 年榮獲 The Game Awards（TGA）「年度最佳遊戲（GOTY）」、由拉瑞安工作室（Larian Studios）開發並採用《龍與地下城》第五版規則的角色扮演遊戲鉅作是哪一款？",
+      "options": [
+        "薩爾達傳說 王國之淚",
+        "星空 (Starfield)",
+        "柏德之門 3 (Baldur's Gate 3)",
+        "心靈殺手 2 (Alan Wake 2)"
+      ],
+      "correctIndex": 2,
+      "explanation": "《柏德之門 3》（Baldur's Gate 3）基於《龍與地下城》5e 規則與 D20 擲骰機制，憑藉極高自由度與敘事深度成為首款同時囊括五大主要遊戲獎項年度遊戲的作品。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-298-dcnx",
+      "subject": "時事冷知識",
+      "stage": "國小",
+      "question": "台灣首創結合倒數計時與動態行走動畫的行人專用號誌「小綠人」，於 1999 年 3 月率先在哪一個城市的路口正式啟用？",
+      "options": [
+        "台北市",
+        "新北市",
+        "台中市",
+        "高雄市"
+      ],
+      "correctIndex": 0,
+      "explanation": "全球首座動態式「小綠人」行人專用號誌於 1999 年 3 月 18 日在台北市松智路與松壽路口正式啟用，之後普及全台並獲多國引進。",
+      "difficulty": "簡單"
+    },
+    {
+      "id": "custom-1797063902930-299-uusw",
+      "subject": "自然",
+      "stage": "國中",
+      "question": "在人體血液的各種細胞成分中，主要含有血紅素並負責將氧氣從肺部輸送到全身組織細胞的是哪一種血球？",
+      "options": [
+        "白血球",
+        "紅血球",
+        "血小板",
+        "淋巴球"
+      ],
+      "correctIndex": 1,
+      "explanation": "紅血球內充滿含鐵的血紅素，能在肺部與氧氣結合並運送至全身組織；白血球主要負責免疫防禦，血小板則協助凝血。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-300-rbf8",
+      "subject": "時事冷知識",
+      "stage": "國中",
+      "question": "1999 年在台灣上映、由王小棣執導並結合祖孫情感與台灣民間信仰，以「把阿媽賣掉」成為跨世代經典台詞的台灣動畫電影是哪一部？",
+      "options": [
+        "紅孩兒：決戰火焰山",
+        "靠岸",
+        "幸福路上",
+        "魔法阿媽"
+      ],
+      "correctIndex": 3,
+      "explanation": "《魔法阿媽》於 1999 年上映，由王小棣執導、麥仁杰設計造型與分鏡、文英阿姨配音，是台灣極具代表性的本土原創動畫電影。",
+      "difficulty": "普通"
+    },
+    {
+      "id": "custom-1797063902930-301-334w",
+      "subject": "體育運動",
+      "stage": "高中",
+      "question": "台灣拳擊好手林郁婷於 2024 年巴黎奧運決賽以 5:0 擊敗波蘭選手塞琳梅塔，奪得台灣史上首面奧運拳擊金牌，她參加的是哪一個量級？",
+      "options": [
+        "女子 50 公斤級",
+        "女子 54 公斤級",
+        "女子 57 公斤級",
+        "女子 60 公斤級"
+      ],
+      "correctIndex": 2,
+      "explanation": "林郁婷於 2024 巴黎奧運參加女子羽量級（57 公斤級）拳擊賽事並勇奪金牌，寫下台灣體壇在奧運拳擊項目首金的歷史里程碑。",
+      "difficulty": "困難"
+    },
+    {
+      "id": "custom-1797063902930-302-xcnk",
+      "subject": "時事冷知識",
+      "stage": "大學",
+      "question": "在分散式計算系統領域中，由艾里克·布魯爾（Eric Brewer）提出的「CAP 定理」指出分散式系統最多只能同時滿足哪三項特性中的兩項？",
+      "options": [
+        "機密性、可用性、擴展性",
+        "一致性、可用性、分割區容錯性",
+        "原子性、一致性、持久性",
+        "並行性、非同步性、容錯性"
+      ],
+      "correctIndex": 1,
+      "explanation": "CAP 定理（布魯爾定理）指出分散式系統無法同時保證一致性（Consistency）、可用性（Availability）與分割區容錯性（Partition tolerance），網路分區發生時必須在 C 與 A 間權衡。",
+      "difficulty": "困難"
     }
   ]
 }

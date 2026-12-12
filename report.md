@@ -201,6 +201,15 @@
    * 執行自動化 Node 驗證腳本確認 `public/questions.json` 與 `dist/questions.json` 內容一致、35 題與 `DEFAULT_QUESTIONS` 雙向還原無損、且 `1~4`／`A~D` 答案解析與 14 學科皆正確通過。
    * 同步更新 `RELEASE_NOTES.md`（`v2.8.0`），提交變更並推送至遠端 GitHub 倉庫（`origin/main`），同步發布官方 Release `v2.8.0`。
 
+### 2.18 官方全體同步題庫擴充至 301 題 (v2.8.1)
+1. **題庫版本與內容統計**：
+   * 使用者透過 CMS 更新匯出並覆蓋 `public/questions.json`（版本號：`2026.12.12.1625`，`updatedAt`：`2026-12-12T08:25:43.907Z`），總題數由 35 題擴充至 **301 題**（0 筆格式錯誤、0 筆重複 ID）。
+   * 學程分布：國小 64 題、國中 71 題、高中 104 題、大學 62 題。
+   * 學科分布：時事冷知識 174 題、體育運動 43 題、流行音樂 34 題、自然 17 題、社會 13 題、國文 11 題、數學 9 題。
+2. **驗證與發布結果**：
+   * 執行 `npm run build`（`vue-tsc && vite build`）通過（Exit code 0，84 modules transformed）。
+   * 同步更新 `RELEASE_NOTES.md`（`v2.8.1`），提交並推送至遠端 GitHub 倉庫（`origin/main`），同步發布官方 Release `v2.8.1`。
+
 ---
 
 ## 3. 開發過程中遇到的問題與解決方案

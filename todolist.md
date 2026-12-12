@@ -322,6 +322,13 @@
 - [x] 更新 `RELEASE_NOTES.md` (`v2.8.0`)，提交變更並推送至遠端 GitHub 倉庫，同步發布 GitHub 官方 Release `v2.8.0`
 - [x] 產出本地開發日誌至 `log/20261212_2.md`
 
+## 階段四十一：官方題庫大擴充至 301 題與 Release v2.8.1 發布
+- [x] 檢驗更新後之 `public/questions.json`（版本 `2026.12.12.1625`，共 301 題，0 筆格式錯誤、0 筆重複 ID）
+- [x] 執行本地 `npm run build` 編譯驗證通過
+- [x] 更新 `RELEASE_NOTES.md` (`v2.8.1`) 與 `report.md`
+- [x] 提交並推送至遠端 GitHub 倉庫 (`origin/main`)，同步發布 GitHub 官方 Release `v2.8.1`
+- [x] 產出本地開發日誌至 `log/20261212_3.md`
+
 
 
 
